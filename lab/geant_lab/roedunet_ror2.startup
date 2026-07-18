@@ -1,0 +1,14 @@
+ip addr add 15.0.0.2/30 dev eth0
+ip -6 addr add 0:15::2/64 dev eth0
+ip addr add 15.0.255.254/32 dev lo
+ip -6 addr add 0:15:ffff:ffff::2/128 dev lo
+
+touch /var/log/frr.log
+chmod 777 /var/log/frr.log
+systemctl start frr
+
+
+python3 /shared/dataPull.py &
+
+# make the shared directory accessible
+chmod 777 -R /shared

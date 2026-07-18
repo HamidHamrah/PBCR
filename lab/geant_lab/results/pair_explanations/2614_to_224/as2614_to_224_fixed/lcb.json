@@ -1,0 +1,605 @@
+{
+  "policy": "lcb",
+  "source_as": "2614",
+  "destination_as": "224",
+  "destination_prefix": "0:35::/64",
+  "destination_host": "0:35::2",
+  "source_r2": "roedunet_ror2",
+  "source_r1": "roedunet_ror1",
+  "latency_avg": 4.718,
+  "effective_as_path": [
+    "2614",
+    "9199",
+    "12687",
+    "9112",
+    "680",
+    "1835",
+    "224"
+  ],
+  "path_hops": 6,
+  "tcim": 2272,
+  "cim_chain": [
+    "224:37",
+    "680:194",
+    "1835:89",
+    "9112:551",
+    "9199:401",
+    "12687:1000"
+  ],
+  "top_level_reason": "LCB sets local-preference = 10000 - tcim, so the lowest total carbon path wins.",
+  "top_level_winner": {
+    "peer": "0:0:e:f::1",
+    "prefix": "0:35::/64",
+    "as_path": [
+      "6802",
+      "57961",
+      "137",
+      "559",
+      "680",
+      "1835",
+      "224"
+    ],
+    "path_hops": 7,
+    "dst_as": "224",
+    "tcim": 1858,
+    "cim_chain": [
+      "137:183",
+      "224:37",
+      "559:85",
+      "680:194",
+      "1835:89",
+      "6802:270",
+      "57961:1000"
+    ],
+    "nexthops": [
+      "0:0:e:f::1",
+      "fe80::4001:24ff:fe14:274d"
+    ],
+    "local_pref": 8142,
+    "rank": 1,
+    "chosen": true
+  },
+  "top_level_candidates": [
+    {
+      "peer": "0:0:e:f::1",
+      "prefix": "0:35::/64",
+      "as_path": [
+        "6802",
+        "57961",
+        "137",
+        "559",
+        "680",
+        "1835",
+        "224"
+      ],
+      "path_hops": 7,
+      "dst_as": "224",
+      "tcim": 1858,
+      "cim_chain": [
+        "137:183",
+        "224:37",
+        "559:85",
+        "680:194",
+        "1835:89",
+        "6802:270",
+        "57961:1000"
+      ],
+      "nexthops": [
+        "0:0:e:f::1",
+        "fe80::4001:24ff:fe14:274d"
+      ],
+      "local_pref": 8142,
+      "rank": 1,
+      "chosen": true
+    },
+    {
+      "peer": "0:0:d:f::1",
+      "prefix": "0:35::/64",
+      "as_path": [
+        "9199",
+        "12687",
+        "9112",
+        "680",
+        "1835",
+        "224"
+      ],
+      "path_hops": 6,
+      "dst_as": "224",
+      "tcim": 2272,
+      "cim_chain": [
+        "224:37",
+        "680:194",
+        "1835:89",
+        "9112:551",
+        "9199:401",
+        "12687:1000"
+      ],
+      "nexthops": [
+        "0:0:d:f::1",
+        "fe80::9058:acff:fe62:ed94"
+      ],
+      "local_pref": 7728,
+      "rank": 2,
+      "chosen": false
+    }
+  ],
+  "steps": [
+    {
+      "as": "2614",
+      "router": "roedunet_ror1",
+      "chosen_suffix_as_path": [
+        "2614",
+        "9199",
+        "12687",
+        "9112",
+        "680",
+        "1835",
+        "224"
+      ],
+      "chosen_tcim": 2272,
+      "chosen_hops": 6,
+      "reason": "LCB sets local-preference = 10000 - tcim, so the lowest total carbon path wins.",
+      "winner": {
+        "peer": "0:0:e:f::1",
+        "prefix": "0:35::/64",
+        "as_path": [
+          "6802",
+          "57961",
+          "137",
+          "559",
+          "680",
+          "1835",
+          "224"
+        ],
+        "path_hops": 7,
+        "dst_as": "224",
+        "tcim": 1858,
+        "cim_chain": [
+          "137:183",
+          "224:37",
+          "559:85",
+          "680:194",
+          "1835:89",
+          "6802:270",
+          "57961:1000"
+        ],
+        "nexthops": [
+          "0:0:e:f::1",
+          "fe80::4001:24ff:fe14:274d"
+        ],
+        "local_pref": 8142,
+        "rank": 1,
+        "chosen": true
+      },
+      "candidates": [
+        {
+          "peer": "0:0:e:f::1",
+          "prefix": "0:35::/64",
+          "as_path": [
+            "6802",
+            "57961",
+            "137",
+            "559",
+            "680",
+            "1835",
+            "224"
+          ],
+          "path_hops": 7,
+          "dst_as": "224",
+          "tcim": 1858,
+          "cim_chain": [
+            "137:183",
+            "224:37",
+            "559:85",
+            "680:194",
+            "1835:89",
+            "6802:270",
+            "57961:1000"
+          ],
+          "nexthops": [
+            "0:0:e:f::1",
+            "fe80::4001:24ff:fe14:274d"
+          ],
+          "local_pref": 8142,
+          "rank": 1,
+          "chosen": true
+        },
+        {
+          "peer": "0:0:d:f::1",
+          "prefix": "0:35::/64",
+          "as_path": [
+            "9199",
+            "12687",
+            "9112",
+            "680",
+            "1835",
+            "224"
+          ],
+          "path_hops": 6,
+          "dst_as": "224",
+          "tcim": 2272,
+          "cim_chain": [
+            "224:37",
+            "680:194",
+            "1835:89",
+            "9112:551",
+            "9199:401",
+            "12687:1000"
+          ],
+          "nexthops": [
+            "0:0:d:f::1",
+            "fe80::9058:acff:fe62:ed94"
+          ],
+          "local_pref": 7728,
+          "rank": 2,
+          "chosen": false
+        }
+      ]
+    },
+    {
+      "as": "9199",
+      "router": "renam_mdr1",
+      "chosen_suffix_as_path": [
+        "9199",
+        "12687",
+        "9112",
+        "680",
+        "1835",
+        "224"
+      ],
+      "chosen_tcim": 1871,
+      "chosen_hops": 5,
+      "reason": "LCB sets local-preference = 10000 - tcim, so the lowest total carbon path wins.",
+      "winner": {
+        "peer": "0:0:c:d::1",
+        "prefix": "0:35::/64",
+        "as_path": [
+          "12687",
+          "9112",
+          "680",
+          "1835",
+          "224"
+        ],
+        "path_hops": 5,
+        "dst_as": "224",
+        "tcim": 1871,
+        "cim_chain": [
+          "224:37",
+          "680:194",
+          "1835:89",
+          "9112:551",
+          "12687:1000"
+        ],
+        "nexthops": [
+          "0:0:c:d::1",
+          "fe80::88e3:f5ff:fea1:b4d2"
+        ],
+        "local_pref": 8129,
+        "rank": 1,
+        "chosen": true
+      },
+      "candidates": [
+        {
+          "peer": "0:0:c:d::1",
+          "prefix": "0:35::/64",
+          "as_path": [
+            "12687",
+            "9112",
+            "680",
+            "1835",
+            "224"
+          ],
+          "path_hops": 5,
+          "dst_as": "224",
+          "tcim": 1871,
+          "cim_chain": [
+            "224:37",
+            "680:194",
+            "1835:89",
+            "9112:551",
+            "12687:1000"
+          ],
+          "nexthops": [
+            "0:0:c:d::1",
+            "fe80::88e3:f5ff:fea1:b4d2"
+          ],
+          "local_pref": 8129,
+          "rank": 1,
+          "chosen": true
+        }
+      ]
+    },
+    {
+      "as": "12687",
+      "router": "uran_uar1",
+      "chosen_suffix_as_path": [
+        "12687",
+        "9112",
+        "680",
+        "1835",
+        "224"
+      ],
+      "chosen_tcim": 871,
+      "chosen_hops": 4,
+      "reason": "LCB sets local-preference = 10000 - tcim, so the lowest total carbon path wins.",
+      "winner": {
+        "peer": "0:0:5:c::1",
+        "prefix": "0:35::/64",
+        "as_path": [
+          "9112",
+          "680",
+          "1835",
+          "224"
+        ],
+        "path_hops": 4,
+        "dst_as": "224",
+        "tcim": 871,
+        "cim_chain": [
+          "224:37",
+          "680:194",
+          "1835:89",
+          "9112:551"
+        ],
+        "nexthops": [
+          "0:0:5:c::1",
+          "fe80::4085:91ff:fe3d:6465"
+        ],
+        "local_pref": 9129,
+        "rank": 1,
+        "chosen": true
+      },
+      "candidates": [
+        {
+          "peer": "0:0:5:c::1",
+          "prefix": "0:35::/64",
+          "as_path": [
+            "9112",
+            "680",
+            "1835",
+            "224"
+          ],
+          "path_hops": 4,
+          "dst_as": "224",
+          "tcim": 871,
+          "cim_chain": [
+            "224:37",
+            "680:194",
+            "1835:89",
+            "9112:551"
+          ],
+          "nexthops": [
+            "0:0:5:c::1",
+            "fe80::4085:91ff:fe3d:6465"
+          ],
+          "local_pref": 9129,
+          "rank": 1,
+          "chosen": true
+        }
+      ]
+    },
+    {
+      "as": "9112",
+      "router": "pozman_plr1",
+      "chosen_suffix_as_path": [
+        "9112",
+        "680",
+        "1835",
+        "224"
+      ],
+      "chosen_tcim": 320,
+      "chosen_hops": 3,
+      "reason": "LCB sets local-preference = 10000 - tcim, so the lowest total carbon path wins.",
+      "winner": {
+        "peer": "0:0:5:6::2",
+        "prefix": "0:35::/64",
+        "as_path": [
+          "680",
+          "1835",
+          "224"
+        ],
+        "path_hops": 3,
+        "dst_as": "224",
+        "tcim": 320,
+        "cim_chain": [
+          "224:37",
+          "680:194",
+          "1835:89"
+        ],
+        "nexthops": [
+          "0:0:5:6::2",
+          "fe80::60f2:4fff:fed9:e27c"
+        ],
+        "local_pref": 9680,
+        "rank": 1,
+        "chosen": true
+      },
+      "candidates": [
+        {
+          "peer": "0:0:5:6::2",
+          "prefix": "0:35::/64",
+          "as_path": [
+            "680",
+            "1835",
+            "224"
+          ],
+          "path_hops": 3,
+          "dst_as": "224",
+          "tcim": 320,
+          "cim_chain": [
+            "224:37",
+            "680:194",
+            "1835:89"
+          ],
+          "nexthops": [
+            "0:0:5:6::2",
+            "fe80::60f2:4fff:fed9:e27c"
+          ],
+          "local_pref": 9680,
+          "rank": 1,
+          "chosen": true
+        },
+        {
+          "peer": "0:0:5:7::2",
+          "prefix": "0:35::/64",
+          "as_path": [
+            "2852",
+            "680",
+            "1835",
+            "224"
+          ],
+          "path_hops": 4,
+          "dst_as": "224",
+          "tcim": 712,
+          "cim_chain": [
+            "224:37",
+            "680:194",
+            "1835:89",
+            "2852:392"
+          ],
+          "nexthops": [
+            "0:0:5:7::2",
+            "fe80::64fa:20ff:fe07:51a9"
+          ],
+          "local_pref": 9288,
+          "rank": 2,
+          "chosen": false
+        }
+      ]
+    },
+    {
+      "as": "680",
+      "router": "dfn_der1",
+      "chosen_suffix_as_path": [
+        "680",
+        "1835",
+        "224"
+      ],
+      "chosen_tcim": 126,
+      "chosen_hops": 2,
+      "reason": "LCB sets local-preference = 10000 - tcim, so the lowest total carbon path wins.",
+      "winner": {
+        "peer": "0:0:4:6::1",
+        "prefix": "0:35::/64",
+        "as_path": [
+          "1835",
+          "224"
+        ],
+        "path_hops": 2,
+        "dst_as": "224",
+        "tcim": 126,
+        "cim_chain": [
+          "224:37",
+          "1835:89"
+        ],
+        "nexthops": [
+          "0:0:4:6::1",
+          "fe80::f09a:65ff:fe1a:130e"
+        ],
+        "local_pref": 9874,
+        "rank": 1,
+        "chosen": true
+      },
+      "candidates": [
+        {
+          "peer": "0:0:4:6::1",
+          "prefix": "0:35::/64",
+          "as_path": [
+            "1835",
+            "224"
+          ],
+          "path_hops": 2,
+          "dst_as": "224",
+          "tcim": 126,
+          "cim_chain": [
+            "224:37",
+            "1835:89"
+          ],
+          "nexthops": [
+            "0:0:4:6::1",
+            "fe80::f09a:65ff:fe1a:130e"
+          ],
+          "local_pref": 9874,
+          "rank": 1,
+          "chosen": true
+        }
+      ]
+    },
+    {
+      "as": "1835",
+      "router": "fsknet_dkr1",
+      "chosen_suffix_as_path": [
+        "1835",
+        "224"
+      ],
+      "chosen_tcim": 37,
+      "chosen_hops": 1,
+      "reason": "LCB sets local-preference = 10000 - tcim, so the lowest total carbon path wins.",
+      "winner": {
+        "peer": "0:0:4:23::2",
+        "prefix": "0:35::/64",
+        "as_path": [
+          "224"
+        ],
+        "path_hops": 1,
+        "dst_as": "224",
+        "tcim": 37,
+        "cim_chain": [
+          "224:37"
+        ],
+        "nexthops": [
+          "0:0:4:23::2",
+          "fe80::24a7:83ff:fe03:7b62"
+        ],
+        "local_pref": 9963,
+        "rank": 1,
+        "chosen": true
+      },
+      "candidates": [
+        {
+          "peer": "0:0:4:23::2",
+          "prefix": "0:35::/64",
+          "as_path": [
+            "224"
+          ],
+          "path_hops": 1,
+          "dst_as": "224",
+          "tcim": 37,
+          "cim_chain": [
+            "224:37"
+          ],
+          "nexthops": [
+            "0:0:4:23::2",
+            "fe80::24a7:83ff:fe03:7b62"
+          ],
+          "local_pref": 9963,
+          "rank": 1,
+          "chosen": true
+        },
+        {
+          "peer": "0:0:4:25::2",
+          "prefix": "0:35::/64",
+          "as_path": [
+            "1741",
+            "2603",
+            "224"
+          ],
+          "path_hops": 3,
+          "dst_as": "224",
+          "tcim": 92,
+          "cim_chain": [
+            "224:37",
+            "1741:38",
+            "2603:17"
+          ],
+          "nexthops": [
+            "0:0:4:25::2",
+            "fe80::9c20:7cff:fee9:c524"
+          ],
+          "local_pref": 9908,
+          "rank": 2,
+          "chosen": false
+        }
+      ]
+    }
+  ]
+}

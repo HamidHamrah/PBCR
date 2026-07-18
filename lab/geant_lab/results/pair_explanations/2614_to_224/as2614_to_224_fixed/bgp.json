@@ -1,0 +1,565 @@
+{
+  "policy": "bgp",
+  "source_as": "2614",
+  "destination_as": "224",
+  "destination_prefix": "0:35::/64",
+  "destination_host": "0:35::2",
+  "source_r2": "roedunet_ror2",
+  "source_r1": "roedunet_ror1",
+  "latency_avg": 4.27,
+  "effective_as_path": [
+    "2614",
+    "9199",
+    "12687",
+    "9112",
+    "680",
+    "1835",
+    "224"
+  ],
+  "path_hops": 6,
+  "tcim": 2272,
+  "cim_chain": [
+    "224:37",
+    "680:194",
+    "1835:89",
+    "9112:551",
+    "9199:401",
+    "12687:1000"
+  ],
+  "top_level_reason": "FRR chose this path using its normal BGP best-path process (selectionReason=AS Path)",
+  "top_level_winner": {
+    "peer": "0:0:d:f::1",
+    "prefix": "0:35::/64",
+    "as_path": [
+      "9199",
+      "12687",
+      "9112",
+      "680",
+      "1835",
+      "224"
+    ],
+    "path_hops": 6,
+    "dst_as": "224",
+    "tcim": 2272,
+    "cim_chain": [
+      "224:37",
+      "680:194",
+      "1835:89",
+      "9112:551",
+      "9199:401",
+      "12687:1000"
+    ],
+    "nexthops": [
+      "0:0:d:f::1",
+      "fe80::a4f2:90ff:fe8c:a2eb"
+    ],
+    "chosen": true
+  },
+  "top_level_candidates": [
+    {
+      "peer": "0:0:d:f::1",
+      "prefix": "0:35::/64",
+      "as_path": [
+        "9199",
+        "12687",
+        "9112",
+        "680",
+        "1835",
+        "224"
+      ],
+      "path_hops": 6,
+      "dst_as": "224",
+      "tcim": 2272,
+      "cim_chain": [
+        "224:37",
+        "680:194",
+        "1835:89",
+        "9112:551",
+        "9199:401",
+        "12687:1000"
+      ],
+      "nexthops": [
+        "0:0:d:f::1",
+        "fe80::a4f2:90ff:fe8c:a2eb"
+      ],
+      "chosen": true
+    },
+    {
+      "peer": "0:0:e:f::1",
+      "prefix": "0:35::/64",
+      "as_path": [
+        "6802",
+        "57961",
+        "137",
+        "559",
+        "680",
+        "1835",
+        "224"
+      ],
+      "path_hops": 7,
+      "dst_as": "224",
+      "tcim": 1858,
+      "cim_chain": [
+        "137:183",
+        "224:37",
+        "559:85",
+        "680:194",
+        "1835:89",
+        "6802:270",
+        "57961:1000"
+      ],
+      "nexthops": [
+        "0:0:e:f::1",
+        "fe80::f4ed:36ff:fe0f:6824"
+      ],
+      "chosen": false
+    }
+  ],
+  "steps": [
+    {
+      "as": "2614",
+      "router": "roedunet_ror1",
+      "chosen_suffix_as_path": [
+        "2614",
+        "9199",
+        "12687",
+        "9112",
+        "680",
+        "1835",
+        "224"
+      ],
+      "chosen_tcim": 2272,
+      "chosen_hops": 6,
+      "reason": "FRR chose this path using its normal BGP best-path process (selectionReason=AS Path)",
+      "winner": {
+        "peer": "0:0:d:f::1",
+        "prefix": "0:35::/64",
+        "as_path": [
+          "9199",
+          "12687",
+          "9112",
+          "680",
+          "1835",
+          "224"
+        ],
+        "path_hops": 6,
+        "dst_as": "224",
+        "tcim": 2272,
+        "cim_chain": [
+          "224:37",
+          "680:194",
+          "1835:89",
+          "9112:551",
+          "9199:401",
+          "12687:1000"
+        ],
+        "nexthops": [
+          "0:0:d:f::1",
+          "fe80::a4f2:90ff:fe8c:a2eb"
+        ],
+        "chosen": true
+      },
+      "candidates": [
+        {
+          "peer": "0:0:d:f::1",
+          "prefix": "0:35::/64",
+          "as_path": [
+            "9199",
+            "12687",
+            "9112",
+            "680",
+            "1835",
+            "224"
+          ],
+          "path_hops": 6,
+          "dst_as": "224",
+          "tcim": 2272,
+          "cim_chain": [
+            "224:37",
+            "680:194",
+            "1835:89",
+            "9112:551",
+            "9199:401",
+            "12687:1000"
+          ],
+          "nexthops": [
+            "0:0:d:f::1",
+            "fe80::a4f2:90ff:fe8c:a2eb"
+          ],
+          "chosen": true
+        },
+        {
+          "peer": "0:0:e:f::1",
+          "prefix": "0:35::/64",
+          "as_path": [
+            "6802",
+            "57961",
+            "137",
+            "559",
+            "680",
+            "1835",
+            "224"
+          ],
+          "path_hops": 7,
+          "dst_as": "224",
+          "tcim": 1858,
+          "cim_chain": [
+            "137:183",
+            "224:37",
+            "559:85",
+            "680:194",
+            "1835:89",
+            "6802:270",
+            "57961:1000"
+          ],
+          "nexthops": [
+            "0:0:e:f::1",
+            "fe80::f4ed:36ff:fe0f:6824"
+          ],
+          "chosen": false
+        }
+      ]
+    },
+    {
+      "as": "9199",
+      "router": "renam_mdr1",
+      "chosen_suffix_as_path": [
+        "9199",
+        "12687",
+        "9112",
+        "680",
+        "1835",
+        "224"
+      ],
+      "chosen_tcim": 1871,
+      "chosen_hops": 5,
+      "reason": "FRR chose this path using its normal BGP best-path process (selectionReason=First path received)",
+      "winner": {
+        "peer": "0:0:c:d::1",
+        "prefix": "0:35::/64",
+        "as_path": [
+          "12687",
+          "9112",
+          "680",
+          "1835",
+          "224"
+        ],
+        "path_hops": 5,
+        "dst_as": "224",
+        "tcim": 1871,
+        "cim_chain": [
+          "224:37",
+          "680:194",
+          "1835:89",
+          "9112:551",
+          "12687:1000"
+        ],
+        "nexthops": [
+          "0:0:c:d::1",
+          "fe80::f038:94ff:fe43:9ab7"
+        ],
+        "chosen": true
+      },
+      "candidates": [
+        {
+          "peer": "0:0:c:d::1",
+          "prefix": "0:35::/64",
+          "as_path": [
+            "12687",
+            "9112",
+            "680",
+            "1835",
+            "224"
+          ],
+          "path_hops": 5,
+          "dst_as": "224",
+          "tcim": 1871,
+          "cim_chain": [
+            "224:37",
+            "680:194",
+            "1835:89",
+            "9112:551",
+            "12687:1000"
+          ],
+          "nexthops": [
+            "0:0:c:d::1",
+            "fe80::f038:94ff:fe43:9ab7"
+          ],
+          "chosen": true
+        }
+      ]
+    },
+    {
+      "as": "12687",
+      "router": "uran_uar1",
+      "chosen_suffix_as_path": [
+        "12687",
+        "9112",
+        "680",
+        "1835",
+        "224"
+      ],
+      "chosen_tcim": 871,
+      "chosen_hops": 4,
+      "reason": "FRR chose this path using its normal BGP best-path process (selectionReason=First path received)",
+      "winner": {
+        "peer": "0:0:5:c::1",
+        "prefix": "0:35::/64",
+        "as_path": [
+          "9112",
+          "680",
+          "1835",
+          "224"
+        ],
+        "path_hops": 4,
+        "dst_as": "224",
+        "tcim": 871,
+        "cim_chain": [
+          "224:37",
+          "680:194",
+          "1835:89",
+          "9112:551"
+        ],
+        "nexthops": [
+          "0:0:5:c::1",
+          "fe80::f2:4ff:fe72:21e7"
+        ],
+        "chosen": true
+      },
+      "candidates": [
+        {
+          "peer": "0:0:5:c::1",
+          "prefix": "0:35::/64",
+          "as_path": [
+            "9112",
+            "680",
+            "1835",
+            "224"
+          ],
+          "path_hops": 4,
+          "dst_as": "224",
+          "tcim": 871,
+          "cim_chain": [
+            "224:37",
+            "680:194",
+            "1835:89",
+            "9112:551"
+          ],
+          "nexthops": [
+            "0:0:5:c::1",
+            "fe80::f2:4ff:fe72:21e7"
+          ],
+          "chosen": true
+        }
+      ]
+    },
+    {
+      "as": "9112",
+      "router": "pozman_plr1",
+      "chosen_suffix_as_path": [
+        "9112",
+        "680",
+        "1835",
+        "224"
+      ],
+      "chosen_tcim": 320,
+      "chosen_hops": 3,
+      "reason": "FRR chose this path using its normal BGP best-path process (selectionReason=AS Path)",
+      "winner": {
+        "peer": "0:0:5:6::2",
+        "prefix": "0:35::/64",
+        "as_path": [
+          "680",
+          "1835",
+          "224"
+        ],
+        "path_hops": 3,
+        "dst_as": "224",
+        "tcim": 320,
+        "cim_chain": [
+          "224:37",
+          "680:194",
+          "1835:89"
+        ],
+        "nexthops": [
+          "0:0:5:6::2",
+          "fe80::883a:95ff:fecb:11d6"
+        ],
+        "chosen": true
+      },
+      "candidates": [
+        {
+          "peer": "0:0:5:6::2",
+          "prefix": "0:35::/64",
+          "as_path": [
+            "680",
+            "1835",
+            "224"
+          ],
+          "path_hops": 3,
+          "dst_as": "224",
+          "tcim": 320,
+          "cim_chain": [
+            "224:37",
+            "680:194",
+            "1835:89"
+          ],
+          "nexthops": [
+            "0:0:5:6::2",
+            "fe80::883a:95ff:fecb:11d6"
+          ],
+          "chosen": true
+        },
+        {
+          "peer": "0:0:5:7::2",
+          "prefix": "0:35::/64",
+          "as_path": [
+            "2852",
+            "680",
+            "1835",
+            "224"
+          ],
+          "path_hops": 4,
+          "dst_as": "224",
+          "tcim": 712,
+          "cim_chain": [
+            "224:37",
+            "680:194",
+            "1835:89",
+            "2852:392"
+          ],
+          "nexthops": [
+            "0:0:5:7::2",
+            "fe80::7084:d5ff:fe87:b8f4"
+          ],
+          "chosen": false
+        }
+      ]
+    },
+    {
+      "as": "680",
+      "router": "dfn_der1",
+      "chosen_suffix_as_path": [
+        "680",
+        "1835",
+        "224"
+      ],
+      "chosen_tcim": 126,
+      "chosen_hops": 2,
+      "reason": "FRR chose this path using its normal BGP best-path process (selectionReason=First path received)",
+      "winner": {
+        "peer": "0:0:4:6::1",
+        "prefix": "0:35::/64",
+        "as_path": [
+          "1835",
+          "224"
+        ],
+        "path_hops": 2,
+        "dst_as": "224",
+        "tcim": 126,
+        "cim_chain": [
+          "224:37",
+          "1835:89"
+        ],
+        "nexthops": [
+          "0:0:4:6::1",
+          "fe80::8a5:7dff:fe7b:e371"
+        ],
+        "chosen": true
+      },
+      "candidates": [
+        {
+          "peer": "0:0:4:6::1",
+          "prefix": "0:35::/64",
+          "as_path": [
+            "1835",
+            "224"
+          ],
+          "path_hops": 2,
+          "dst_as": "224",
+          "tcim": 126,
+          "cim_chain": [
+            "224:37",
+            "1835:89"
+          ],
+          "nexthops": [
+            "0:0:4:6::1",
+            "fe80::8a5:7dff:fe7b:e371"
+          ],
+          "chosen": true
+        }
+      ]
+    },
+    {
+      "as": "1835",
+      "router": "fsknet_dkr1",
+      "chosen_suffix_as_path": [
+        "1835",
+        "224"
+      ],
+      "chosen_tcim": 37,
+      "chosen_hops": 1,
+      "reason": "FRR chose this path using its normal BGP best-path process (selectionReason=AS Path)",
+      "winner": {
+        "peer": "0:0:4:23::2",
+        "prefix": "0:35::/64",
+        "as_path": [
+          "224"
+        ],
+        "path_hops": 1,
+        "dst_as": "224",
+        "tcim": 37,
+        "cim_chain": [
+          "224:37"
+        ],
+        "nexthops": [
+          "0:0:4:23::2",
+          "fe80::b4ab:c9ff:fe3a:503a"
+        ],
+        "chosen": true
+      },
+      "candidates": [
+        {
+          "peer": "0:0:4:23::2",
+          "prefix": "0:35::/64",
+          "as_path": [
+            "224"
+          ],
+          "path_hops": 1,
+          "dst_as": "224",
+          "tcim": 37,
+          "cim_chain": [
+            "224:37"
+          ],
+          "nexthops": [
+            "0:0:4:23::2",
+            "fe80::b4ab:c9ff:fe3a:503a"
+          ],
+          "chosen": true
+        },
+        {
+          "peer": "0:0:4:25::2",
+          "prefix": "0:35::/64",
+          "as_path": [
+            "1741",
+            "2603",
+            "224"
+          ],
+          "path_hops": 3,
+          "dst_as": "224",
+          "tcim": 92,
+          "cim_chain": [
+            "224:37",
+            "1741:38",
+            "2603:17"
+          ],
+          "nexthops": [
+            "0:0:4:25::2",
+            "fe80::50f2:52ff:fe28:1a13"
+          ],
+          "chosen": false
+        }
+      ]
+    }
+  ]
+}

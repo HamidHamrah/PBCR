@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<meta charset="utf-8">
+
+<style>
+  div.tooltip {
+  position: absolute;
+  text-align: center;
+  padding: 6px;
+  font: 12px sans-serif;
+  background: greenyellow;
+  pointer-events: none;
+  }
+
+  div.node-tooltip {
+  position: absolute;
+  text-align: center;
+  padding: 6px;
+  font: 12px sans-serif;
+  background: blueviolet;
+  pointer-events: none;
+  }
+
+  .link.physical.internal {
+  stroke: black;
+  stroke-width: 3.5;
+  }
+
+  .link.physical.bgp {
+  stroke: blue;
+  stroke-width: 2.5;
+  }
+
+  .link.routed {
+  stroke-width: 4;
+  stroke: red;
+  }
+
+  .node {
+  /* fill: #69b3a2; */
+  z-index: 100;
+  }
+
+  .edgepath {
+      stroke: green;
+      stroke-width: 2.5;
+      fill: none;
+  }
+
+  .ethlabel{
+    font: 16px sans-serif;
+  }
+
+  .node.selected{
+      fill: hsl(0, 100%, 50%);
+  }
+
+  .div-hidden{
+    width:fit-content;
+    display:none;
+    margin:auto;
+  }
+
+  .div-visible{
+    width:fit-content;
+    display:block;
+    margin:auto;
+  }
+
+  .scrollabletextbox {
+    width:200px;
+    overflow:scroll;
+  }
+
+  .link.attached{
+    stroke: red;
+    stroke-width: 3;
+  }
+</style>
+
+<body>
+
+<!-- load the d3.js library -->
+<script src="https://d3js.org/d3.v7.min.js"></script>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+<script src="data_controller.js"></script>
+<script>
+
+// code sourced from https://gist.github.com/0x263b/2bdd90886c2036a1ad5bcf06d6e6fb37
+String.prototype.toHSL = function(opts) {
+  var h, s, l;
+  opts = opts || {};
+  opts.hue = opts.hue || [0, 360];
+  opts.sat = opts.sat || [75, 100];
+  opts.lit = opts.lit || [40, 60];
+
+  var range = function(hash, min, max) {
+      var diff = max - min;
+      var x = ((hash % diff) + diff) % diff;
+      return x + min;
+  }
+
+  var hash = 0;
+  if (this.length === 0) return hash;
+  for (var i = 0; i < this.length; i++) {
+      hash = this.charCodeAt(i) + ((hash << 5) - hash);
+      hash = hash & hash;
+  }
+
+  h = range(hash, opts.hue[0], opts.hue[1]);
+  s = range(hash, opts.sat[0], opts.sat[1]);
+  l = range(hash, opts.lit[0], opts.lit[1]);
+
+  return `hsl(${h}, ${s}%, ${l}%)`;
+}
+
+function getTextWidth(text, font) {
+  // re-use canvas object for better performance
+  const canvas = getTextWidth.canvas || (getTextWidth.canvas = document.createElement("canvas"));
+  const context = canvas.getContext("2d");
+  const metrics = context.measureText(text);
+  return metrics.width;
+}
+
+let interval;
+
+// set the dimensions and margins of the graph
+let margin = {top: 20, right: 50, bottom: 100, left: 50},
+    width = $(window).width() - margin.left - margin.right,
+    height = $(window).height() - margin.top - margin.bottom;
+
+let tooltip = d3.select("body").append("div")
+    .attr("class", "tooltip")
+    .style("opacity", 0);
+
+function ForceGraph({
+  nodes, // an iterable of node objects (typically [{id}, …])
+  links, // an iterable of link objects (typically [{source, target}, …])
+  lab // an iterable of networks (the labConfig.json file)
+}) {
+
+  let selectedNode = null;
+  let selectedLink = null;
+
+  const simulation = d3.forceSimulation(nodes)
+    .force("link", d3.forceLink()
+      .id(function(d) { return d.id; })
+      .links(links)
+    )
+    .force("center", d3.forceCenter())
+    .force("charge", d3.forceManyBody().strength(-400))
+    .on("tick", ticked);
+  
+
+  let svg = d3.select("body").append("svg")
+    .attr("width", width)
+    .attr("height", height)
+    .attr("viewBox", [-width / 2, -height / 2, width, height])
+    .attr("style", "border:1px solid black;display:block;margin:auto;")
+    .append("g")
+      .attr("transform",
+          "translate(" + margin.left + "," + margin.top + ")");
+
+  svg.append("g").attr("id", "backgrounds")
+  svg.append("g").attr("id", "links")
+  svg.append("g").attr("id", "nodes")
+
+  link = svg
+    .selectAll("#link")
+    .data(links)
+    .join(function(enter){
+        return enter
+        .append("line")
+        .attr("group", "netcon")
+        .attr("class", d => "link physical " + d.type)
+    })
+    .on("mouseover", function(event,d) {
+        tooltip.transition()
+            .duration(200)
+            .style("opacity", .9);
+        tooltip.html(d.subnet)
+            .style("left", (event.pageX) + "px")
+            .style("top", (event.pageY) + "px");
+    })
+    .on("mouseout", function(d) {
+        tooltip.transition()
+            .duration(500)
+            .style("opacity", 0);
+    })
+    .on("click", function(event,d) {
+      if(selectedNode && selectedLink){
+        // nodelinkSelect()
+      }
+      else{
+        selectedLink = null
+        clearInterval(interval)
+        if(d3.select(this).attr("class") !== "link routed"){
+          selectedLink = d3.select(this)
+          resetEdgeColours()
+          removePaths()
+          d3.select(this).attr("class", "link routed")
+          addPaths(onClick(d.subnet, {nodes, links}))
+          let subnet = d.subnet
+          interval = setInterval(function(){updatePaths(d.subnet);console.log("interval")}, 5000)
+        }
+        else{
+          // d3.select(this).attr("class", "link physical")
+          removePaths()
+          resetEdgeColours()
+        }
+      }
+    });
+
+  router = svg
+    .selectAll("#node")
+    .data(nodes)
+    .join(
+        function(enter){
+          return enter
+            .append("rect")
+            .attr("group", "netdev")
+            .attr("class", "node")
+            .attr("width", d => d.group == "subnetHelper" ? 0 : 30)
+            .attr("height",30)
+            .attr("rx",d => d.type == "router" ? 0 : 100)
+            .attr("ry",d => d.type == "router" ? 0 : 100)
+            .attr("netColour", d => getNodeNetColour(d.netName))
+            .style("fill", d => getNodeNetColour(d.netName))
+            .call(drag(simulation))
+        }
+    )
+    .on("mouseover", function(event,d) {
+        tooltip.transition()
+            .duration(200)
+            .style("opacity", .9);
+
+        let label = "";
+        
+        if(d.group == "linkHelper"){
+            label = "Helper Node"
+        }
+        else{
+            label = d.name+"<br/>AS: "+d.asn+"<br/>IGP: "+d.igp+"<br/>Type: "+d.group
+        }
+        tooltip.html(label)
+          .style("left", (event.pageX) + "px")
+          .style("top", (event.pageY) + "px");
+      })
+    .on("mouseout", function(d) {
+      if (d3.select(this).attr("class") !== "node selected"){
+        tooltip.transition()
+          .duration(500)
+          .style("opacity", 0);
+      }
+    });
+
+    edgepath = svg.selectAll(".edgepath")
+
+    ethlabel = svg.selectAll(".ethlabel")
+
+    ascentre = svg.selectAll(".ascentre")
+    asedgepoint = svg.selectAll(".asedgepoint")
+  
+    host = svg
+    // .select("#nodes")
+    .selectAll("rect")
+    .filter(function(d) {
+      if(d.group == "host" || d.group == "ans" || d.group == "rns"){
+        return d
+      }
+    })
+    .attr("rx", 0)
+    .attr("ry", 0);
+
+  function addEthLabel(l){
+    lx = (l.source.x + l.target.x)/2
+    ly = (l.source.y + l.target.y)/2
+
+    if(l.state == "down"){
+      text = l.subnet + " - down"
+    }
+    else{
+      text = l.subnet
+    }
+
+    svg.append("text")
+    .attr("y", ly)
+    .attr("x", lx)
+    .attr("class", "ethlabel")
+    .text(text)
+
+    dropdata.push(l)
+
+  }
+
+  function ticked() {
+
+    link
+      .attr("x1", d => d.source.x)
+      .attr("y1", d => d.source.y)
+      .attr("x2", d => d.target.x)
+      .attr("y2", d => d.target.y);
+
+    router
+      .attr("x", d => d.x-15)
+      .attr("y", d => d.y-15);
+    
+    edgepath
+      .attr("d", function(d) {
+              var dr = 100
+              return "M" + d.source.x + "," + d.source.y + "A" + dr + "," + dr + ",0,0,1," + d.target.x + "," + d.target.y;
+          })
+    drawASLabels()
+
+  }
+
+  let zoom = d3.zoom()
+	.scaleExtent([0,2])
+	.on('zoom', handleZoom);
+
+  function initZoom() {
+    d3.select('svg')
+      .call(zoom);
+  }
+
+  function handleZoom(e) {
+    d3.select('svg g')
+      .attr('transform', e.transform);
+  }
+
+  initZoom();
+
+  function drawASLabels(){
+    let midpoints = []
+    for(let network of lab){
+
+      let nodeCount = 0
+      let sumx = 0
+      let sumy = 0
+
+      svg
+      .select("#backgrounds")
+      .selectAll("."+network["name"]+"edgepoints").remove()
+
+      let points = []
+
+      svg
+      // .select("#nodes")
+      .selectAll(".node")
+      .filter(function(d) {
+        if(d.netName == network["name"]){
+          sumx += d.x
+          sumy += d.y
+          nodeCount += 1
+        }
+      })
+
+      mx = sumx/nodeCount
+      my = sumy/nodeCount
+
+      midpoint = {
+          "id": network["asn"],
+          "x": mx,
+          "y": my
+        }
+      
+      // set pd (point distance)
+      pd = 5
+      
+      svg
+      // .select("#nodes")
+      .selectAll(".node")
+      .filter(function(d) {
+        if(d.netName == network["name"]){
+          if(d.x<mx){
+            // on the left
+            px = d.x - ((mx-d.x)*0.3)
+          }
+          else{
+            // on the right
+            px = d.x + ((d.x-mx)*0.3)
+          }
+          if(d.y<my){
+            // below
+            py = d.y - ((my-d.y)*0.3)
+          }
+          else{
+            // above
+            py = d.y + ((d.y-my)*0.3)
+          }
+
+          points.push([d.x,d.y])
+          // points.push({"x": px, "y": py})
+
+        }
+      })
+
+      if(points.length>2){
+        
+        let lineGenerator = d3.line().curve(d3.curveCardinal);
+
+        let pathData = lineGenerator(d3.polygonHull(points))
+        
+        asedgepoint = svg
+        .select("#backgrounds")
+        .selectAll("."+network["name"]+"edgepoints")
+        .data(points)
+        .enter()
+        .append("path")
+        .attr("class", network["name"]+"edgepoints")
+        .attr("d", pathData)
+        .attr("fill", getNodeNetColour(network["name"]))
+        .attr("opacity", 0.05)
+      }
+
+      midpoints.push(midpoint)
+    }
+
+    svg.selectAll(".ascentre").remove()
+
+    ascentre = svg.selectAll(".ascentre")
+      .data(midpoints)
+      .enter()
+      .append("text")
+      .text(d=>"AS"+d.id)
+      .attr("x", d=>d.x-(getTextWidth("AS"+d.id)/2))
+      .attr("y", d=>d.y)
+      .attr("class", "ascentre")
+
+  }
+
+  svg.append("path")
+
+  function drag(simulation) {
+    function dragstarted(event) {
+      if (!event.active) simulation.alphaTarget(0.3).restart();
+      event.subject.fx = event.subject.x;
+      event.subject.fy = event.subject.y;
+    }
+    
+    function dragged(event) {
+      event.subject.fx = event.x;
+      event.subject.fy = event.y;
+    }
+    
+    function dragended(event) {
+      if (!event.active) simulation.alphaTarget(0);
+      event.subject.fx = null;
+      event.subject.fy = null;
+    }
+    
+    return d3.drag()
+      .on("start", dragstarted)
+      .on("drag", dragged)
+      .on("end", dragended);
+  }
+
+    function resetNodeColours(){
+      svg
+      // .select("#nodes")
+      .selectAll("rect")
+        .attr("class", "node")
+        .style("fill", d => getNodeNetColour(d.netName))
+      tooltip.transition()
+          .duration(500)
+          .style("opacity", 0);
+    }
+
+    function resetEdgeColours(){
+      svg
+      .selectAll("line")
+        .attr("class", d => "link physical " + d.type)
+      svg.selectAll(".ethlabel").remove()
+    }
+
+    function getNodeNetColour(netName){
+      if(netName){
+        return stringToColour(netName.toHSL())
+      }
+      return "hsl(0, 100%, 50%)"
+    }
+
+    var arrow = [{ name: 'arrow', path: 'M 0,0 m -5,-5 L 5,0 L -5,5 Z', viewbox: '-5 -5 10 10' }]
+
+    var defs = svg.append('svg:defs')
+
+    var marker = defs.selectAll('marker')
+        .data(arrow)
+        .enter()
+        .append('svg:marker')
+        .attr('id', 'marker_arrow')
+        .attr('markerHeight', 5)
+        .attr('markerWidth', 5)
+        .attr('markerUnits', 'strokeWidth')
+        .attr('orient', 'auto')
+        .attr('refX', 15)
+        .attr('refY', -2)
+        .attr('viewBox', function(d){ return d.viewbox })
+        .append('svg:path')
+            .attr('d', function(d){ return d.path })
+            .attr('fill', "black");
+
+    function addPaths(connections){
+
+      edgepath = svg.selectAll(".edgepath")
+          .data(connections)
+          .enter().append("path")
+          .attr("class", "edgepath")
+          .attr('marker-end', function(d,i){ return 'url(#marker_arrow)' })
+          .attr("d", function(d) {
+              var dr = 100
+              return "M" + d.source.x + "," + d.source.y + "A" + dr + "," + dr + ",0,0,1," + d.target.x + "," + d.target.y;
+          })
+    }
+
+    function removePaths(){
+        svg.selectAll(".edgepath")
+            .remove()
+    }
+
+    function updatePaths(subnet){
+        removePaths()
+        addPaths(onClick(subnet, {nodes, links}))
+    }
+
+    function stringToColour(str) {
+      let hash = 0;
+      for (let i = 0; i < str.length; i++) {
+        hash = str.charCodeAt(i) + ((hash << 5) - hash);
+      }
+      let colour = '#';
+      for (let i = 0; i < 3; i++) {
+        let value = (hash >> (i * 8)) & 0xFF;
+        colour += ('00' + value.toString(16)).substr(-2);
+      }
+      return colour;
+    }
+
+}
+
+d3.json("http://localhost:3001/getVis").then(function(data, error) {
+    if (error) {
+        return console.warn(error);
+    }
+
+    ForceGraph(data);
+
+});
+
+</script>
+</body>

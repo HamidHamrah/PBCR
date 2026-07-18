@@ -1,0 +1,16 @@
+# Ignore environment files
+.env
+# Ignore log files
+*.log
+*.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.python-version
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Node
+node_modules/

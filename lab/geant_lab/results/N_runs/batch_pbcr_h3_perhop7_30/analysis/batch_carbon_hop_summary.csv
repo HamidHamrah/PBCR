@@ -1,0 +1,4 @@
+Policy,Runs Used,Total TCIM Across Runs,Carbon Reduction vs BGP (%),Average Path Hops,Hop Increase vs BGP (%),Hop Increase vs BGP (hops)
+Traditional BGP,30,19869731.0,0.0,3.7018,0.0,0.0
+Low-Carb BGP,30,15655174.0,21.2109,4.0147,8.4536,0.3129
+PBCR,30,15673119.0,21.1206,3.8841,4.9253,0.1823

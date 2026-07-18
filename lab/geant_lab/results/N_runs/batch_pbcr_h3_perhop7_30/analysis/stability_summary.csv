@@ -1,0 +1,3 @@
+policy_key,policy_label,stable_n,available_runs,latest_cumulative_mean_reduction_pct,latest_relative_change,latest_cumulative_cv
+lcb,Low-Carb BGP,5,30,21.207962373118093,0.001011261488493972,0.018757058940403495
+pbcr,PBCR,5,30,21.117163132503922,0.001391842645418062,0.02113996629295927

@@ -1,0 +1,14 @@
+{
+  "max_runs": 30,
+  "min_runs": 30,
+  "baseline_wait": 120,
+  "policy_wait": 90,
+  "change_threshold": 0.01,
+  "cv_threshold": 0.05,
+  "patience": 1,
+  "pbcr_max_extra_hops": 3,
+  "pbcr_one_hop_gain": null,
+  "pbcr_two_hop_gain": null,
+  "pbcr_per_hop_gain": 0.07,
+  "pbcr_hop_regret_weight": null
+}

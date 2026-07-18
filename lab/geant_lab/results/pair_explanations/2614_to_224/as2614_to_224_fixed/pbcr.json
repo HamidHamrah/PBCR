@@ -1,0 +1,767 @@
+{
+  "policy": "pbcr",
+  "source_as": "2614",
+  "destination_as": "224",
+  "destination_prefix": "0:35::/64",
+  "destination_host": "0:35::2",
+  "source_r2": "roedunet_ror2",
+  "source_r1": "roedunet_ror1",
+  "latency_avg": 4.881,
+  "effective_as_path": [
+    "2614",
+    "9199",
+    "12687",
+    "9112",
+    "680",
+    "1835",
+    "224"
+  ],
+  "path_hops": 6,
+  "tcim": 2272,
+  "cim_chain": [
+    "224:37",
+    "680:194",
+    "1835:89",
+    "9112:551",
+    "9199:401",
+    "12687:1000"
+  ],
+  "top_level_reason": "PBCR filters dominated routes, enforces a hop budget and carbon-gain threshold, then picks the route with the lowest regret score.",
+  "top_level_winner": {
+    "peer": "0:0:e:f::1",
+    "prefix": "0:35::/64",
+    "as_path": [
+      "6802",
+      "57961",
+      "137",
+      "559",
+      "680",
+      "1835",
+      "224"
+    ],
+    "path_hops": 7,
+    "dst_as": "224",
+    "tcim": 1858,
+    "cim_chain": [
+      "137:183",
+      "224:37",
+      "559:85",
+      "680:194",
+      "1835:89",
+      "6802:270",
+      "57961:1000"
+    ],
+    "nexthops": [
+      "0:0:e:f::1",
+      "fe80::3c18:ffff:fe1e:da68"
+    ],
+    "dominated": false,
+    "within_hop_budget": true,
+    "passed_carbon_rule": true,
+    "chosen": true,
+    "hop_extra": 1,
+    "carbon_gain_vs_shortest": 0.182218,
+    "carbon_regret": 0.684451,
+    "hop_regret": 0.5,
+    "pbcr_score": 0.684451,
+    "rank": 1,
+    "local_pref": 10000
+  },
+  "top_level_candidates": [
+    {
+      "peer": "0:0:e:f::1",
+      "prefix": "0:35::/64",
+      "as_path": [
+        "6802",
+        "57961",
+        "137",
+        "559",
+        "680",
+        "1835",
+        "224"
+      ],
+      "path_hops": 7,
+      "dst_as": "224",
+      "tcim": 1858,
+      "cim_chain": [
+        "137:183",
+        "224:37",
+        "559:85",
+        "680:194",
+        "1835:89",
+        "6802:270",
+        "57961:1000"
+      ],
+      "nexthops": [
+        "0:0:e:f::1",
+        "fe80::3c18:ffff:fe1e:da68"
+      ],
+      "dominated": false,
+      "within_hop_budget": true,
+      "passed_carbon_rule": true,
+      "chosen": true,
+      "hop_extra": 1,
+      "carbon_gain_vs_shortest": 0.182218,
+      "carbon_regret": 0.684451,
+      "hop_regret": 0.5,
+      "pbcr_score": 0.684451,
+      "rank": 1,
+      "local_pref": 10000
+    },
+    {
+      "peer": "0:0:f:17::2",
+      "prefix": "0:35::/64",
+      "as_path": [
+        "1955",
+        "2607",
+        "1853",
+        "137",
+        "559",
+        "680",
+        "1835",
+        "224"
+      ],
+      "path_hops": 8,
+      "dst_as": "224",
+      "tcim": 960,
+      "cim_chain": [
+        "137:183",
+        "224:37",
+        "559:85",
+        "680:194",
+        "1835:89",
+        "1853:89",
+        "1955:121",
+        "2607:162"
+      ],
+      "nexthops": [
+        "0:0:f:17::2",
+        "fe80::c8f7:89ff:fe02:e6bc"
+      ],
+      "dominated": false,
+      "within_hop_budget": true,
+      "passed_carbon_rule": true,
+      "chosen": false,
+      "hop_extra": 2,
+      "carbon_gain_vs_shortest": 0.577465,
+      "carbon_regret": 0.0,
+      "hop_regret": 1.0,
+      "pbcr_score": 0.9,
+      "rank": 2,
+      "local_pref": 9999
+    },
+    {
+      "peer": "0:0:d:f::1",
+      "prefix": "0:35::/64",
+      "as_path": [
+        "9199",
+        "12687",
+        "9112",
+        "680",
+        "1835",
+        "224"
+      ],
+      "path_hops": 6,
+      "dst_as": "224",
+      "tcim": 2272,
+      "cim_chain": [
+        "224:37",
+        "680:194",
+        "1835:89",
+        "9112:551",
+        "9199:401",
+        "12687:1000"
+      ],
+      "nexthops": [
+        "0:0:d:f::1",
+        "fe80::989e:41ff:fe4f:9654"
+      ],
+      "dominated": false,
+      "within_hop_budget": true,
+      "passed_carbon_rule": true,
+      "chosen": false,
+      "hop_extra": 0,
+      "carbon_gain_vs_shortest": 0.0,
+      "carbon_regret": 1.0,
+      "hop_regret": 0.0,
+      "pbcr_score": 1.0,
+      "rank": 3,
+      "local_pref": 9998
+    }
+  ],
+  "steps": [
+    {
+      "as": "2614",
+      "router": "roedunet_ror1",
+      "chosen_suffix_as_path": [
+        "2614",
+        "9199",
+        "12687",
+        "9112",
+        "680",
+        "1835",
+        "224"
+      ],
+      "chosen_tcim": 2272,
+      "chosen_hops": 6,
+      "reason": "PBCR filters dominated routes, enforces a hop budget and carbon-gain threshold, then picks the route with the lowest regret score.",
+      "winner": {
+        "peer": "0:0:e:f::1",
+        "prefix": "0:35::/64",
+        "as_path": [
+          "6802",
+          "57961",
+          "137",
+          "559",
+          "680",
+          "1835",
+          "224"
+        ],
+        "path_hops": 7,
+        "dst_as": "224",
+        "tcim": 1858,
+        "cim_chain": [
+          "137:183",
+          "224:37",
+          "559:85",
+          "680:194",
+          "1835:89",
+          "6802:270",
+          "57961:1000"
+        ],
+        "nexthops": [
+          "0:0:e:f::1",
+          "fe80::3c18:ffff:fe1e:da68"
+        ],
+        "dominated": false,
+        "within_hop_budget": true,
+        "passed_carbon_rule": true,
+        "chosen": true,
+        "hop_extra": 1,
+        "carbon_gain_vs_shortest": 0.182218,
+        "carbon_regret": 0.684451,
+        "hop_regret": 0.5,
+        "pbcr_score": 0.684451,
+        "rank": 1,
+        "local_pref": 10000
+      },
+      "candidates": [
+        {
+          "peer": "0:0:e:f::1",
+          "prefix": "0:35::/64",
+          "as_path": [
+            "6802",
+            "57961",
+            "137",
+            "559",
+            "680",
+            "1835",
+            "224"
+          ],
+          "path_hops": 7,
+          "dst_as": "224",
+          "tcim": 1858,
+          "cim_chain": [
+            "137:183",
+            "224:37",
+            "559:85",
+            "680:194",
+            "1835:89",
+            "6802:270",
+            "57961:1000"
+          ],
+          "nexthops": [
+            "0:0:e:f::1",
+            "fe80::3c18:ffff:fe1e:da68"
+          ],
+          "dominated": false,
+          "within_hop_budget": true,
+          "passed_carbon_rule": true,
+          "chosen": true,
+          "hop_extra": 1,
+          "carbon_gain_vs_shortest": 0.182218,
+          "carbon_regret": 0.684451,
+          "hop_regret": 0.5,
+          "pbcr_score": 0.684451,
+          "rank": 1,
+          "local_pref": 10000
+        },
+        {
+          "peer": "0:0:f:17::2",
+          "prefix": "0:35::/64",
+          "as_path": [
+            "1955",
+            "2607",
+            "1853",
+            "137",
+            "559",
+            "680",
+            "1835",
+            "224"
+          ],
+          "path_hops": 8,
+          "dst_as": "224",
+          "tcim": 960,
+          "cim_chain": [
+            "137:183",
+            "224:37",
+            "559:85",
+            "680:194",
+            "1835:89",
+            "1853:89",
+            "1955:121",
+            "2607:162"
+          ],
+          "nexthops": [
+            "0:0:f:17::2",
+            "fe80::c8f7:89ff:fe02:e6bc"
+          ],
+          "dominated": false,
+          "within_hop_budget": true,
+          "passed_carbon_rule": true,
+          "chosen": false,
+          "hop_extra": 2,
+          "carbon_gain_vs_shortest": 0.577465,
+          "carbon_regret": 0.0,
+          "hop_regret": 1.0,
+          "pbcr_score": 0.9,
+          "rank": 2,
+          "local_pref": 9999
+        },
+        {
+          "peer": "0:0:d:f::1",
+          "prefix": "0:35::/64",
+          "as_path": [
+            "9199",
+            "12687",
+            "9112",
+            "680",
+            "1835",
+            "224"
+          ],
+          "path_hops": 6,
+          "dst_as": "224",
+          "tcim": 2272,
+          "cim_chain": [
+            "224:37",
+            "680:194",
+            "1835:89",
+            "9112:551",
+            "9199:401",
+            "12687:1000"
+          ],
+          "nexthops": [
+            "0:0:d:f::1",
+            "fe80::989e:41ff:fe4f:9654"
+          ],
+          "dominated": false,
+          "within_hop_budget": true,
+          "passed_carbon_rule": true,
+          "chosen": false,
+          "hop_extra": 0,
+          "carbon_gain_vs_shortest": 0.0,
+          "carbon_regret": 1.0,
+          "hop_regret": 0.0,
+          "pbcr_score": 1.0,
+          "rank": 3,
+          "local_pref": 9998
+        }
+      ]
+    },
+    {
+      "as": "9199",
+      "router": "renam_mdr1",
+      "chosen_suffix_as_path": [
+        "9199",
+        "12687",
+        "9112",
+        "680",
+        "1835",
+        "224"
+      ],
+      "chosen_tcim": 1871,
+      "chosen_hops": 5,
+      "reason": "PBCR filters dominated routes, enforces a hop budget and carbon-gain threshold, then picks the route with the lowest regret score.",
+      "winner": {
+        "peer": "0:0:c:d::1",
+        "prefix": "0:35::/64",
+        "as_path": [
+          "12687",
+          "9112",
+          "680",
+          "1835",
+          "224"
+        ],
+        "path_hops": 5,
+        "dst_as": "224",
+        "tcim": 1871,
+        "cim_chain": [
+          "224:37",
+          "680:194",
+          "1835:89",
+          "9112:551",
+          "12687:1000"
+        ],
+        "nexthops": [
+          "0:0:c:d::1",
+          "fe80::bc86:a6ff:fe8a:794c"
+        ],
+        "dominated": false,
+        "within_hop_budget": true,
+        "passed_carbon_rule": true,
+        "chosen": true,
+        "hop_extra": 0,
+        "carbon_gain_vs_shortest": 0.0,
+        "carbon_regret": 0.0,
+        "hop_regret": 0.0,
+        "pbcr_score": 0.0,
+        "rank": 1,
+        "local_pref": 10000
+      },
+      "candidates": [
+        {
+          "peer": "0:0:c:d::1",
+          "prefix": "0:35::/64",
+          "as_path": [
+            "12687",
+            "9112",
+            "680",
+            "1835",
+            "224"
+          ],
+          "path_hops": 5,
+          "dst_as": "224",
+          "tcim": 1871,
+          "cim_chain": [
+            "224:37",
+            "680:194",
+            "1835:89",
+            "9112:551",
+            "12687:1000"
+          ],
+          "nexthops": [
+            "0:0:c:d::1",
+            "fe80::bc86:a6ff:fe8a:794c"
+          ],
+          "dominated": false,
+          "within_hop_budget": true,
+          "passed_carbon_rule": true,
+          "chosen": true,
+          "hop_extra": 0,
+          "carbon_gain_vs_shortest": 0.0,
+          "carbon_regret": 0.0,
+          "hop_regret": 0.0,
+          "pbcr_score": 0.0,
+          "rank": 1,
+          "local_pref": 10000
+        }
+      ]
+    },
+    {
+      "as": "12687",
+      "router": "uran_uar1",
+      "chosen_suffix_as_path": [
+        "12687",
+        "9112",
+        "680",
+        "1835",
+        "224"
+      ],
+      "chosen_tcim": 871,
+      "chosen_hops": 4,
+      "reason": "PBCR filters dominated routes, enforces a hop budget and carbon-gain threshold, then picks the route with the lowest regret score.",
+      "winner": {
+        "peer": "0:0:5:c::1",
+        "prefix": "0:35::/64",
+        "as_path": [
+          "9112",
+          "680",
+          "1835",
+          "224"
+        ],
+        "path_hops": 4,
+        "dst_as": "224",
+        "tcim": 871,
+        "cim_chain": [
+          "224:37",
+          "680:194",
+          "1835:89",
+          "9112:551"
+        ],
+        "nexthops": [
+          "0:0:5:c::1",
+          "fe80::ccb7:15ff:fe4d:3049"
+        ],
+        "dominated": false,
+        "within_hop_budget": true,
+        "passed_carbon_rule": true,
+        "chosen": true,
+        "hop_extra": 0,
+        "carbon_gain_vs_shortest": 0.0,
+        "carbon_regret": 0.0,
+        "hop_regret": 0.0,
+        "pbcr_score": 0.0,
+        "rank": 1,
+        "local_pref": 10000
+      },
+      "candidates": [
+        {
+          "peer": "0:0:5:c::1",
+          "prefix": "0:35::/64",
+          "as_path": [
+            "9112",
+            "680",
+            "1835",
+            "224"
+          ],
+          "path_hops": 4,
+          "dst_as": "224",
+          "tcim": 871,
+          "cim_chain": [
+            "224:37",
+            "680:194",
+            "1835:89",
+            "9112:551"
+          ],
+          "nexthops": [
+            "0:0:5:c::1",
+            "fe80::ccb7:15ff:fe4d:3049"
+          ],
+          "dominated": false,
+          "within_hop_budget": true,
+          "passed_carbon_rule": true,
+          "chosen": true,
+          "hop_extra": 0,
+          "carbon_gain_vs_shortest": 0.0,
+          "carbon_regret": 0.0,
+          "hop_regret": 0.0,
+          "pbcr_score": 0.0,
+          "rank": 1,
+          "local_pref": 10000
+        }
+      ]
+    },
+    {
+      "as": "9112",
+      "router": "pozman_plr1",
+      "chosen_suffix_as_path": [
+        "9112",
+        "680",
+        "1835",
+        "224"
+      ],
+      "chosen_tcim": 320,
+      "chosen_hops": 3,
+      "reason": "PBCR filters dominated routes, enforces a hop budget and carbon-gain threshold, then picks the route with the lowest regret score.",
+      "winner": {
+        "peer": "0:0:5:6::2",
+        "prefix": "0:35::/64",
+        "as_path": [
+          "680",
+          "1835",
+          "224"
+        ],
+        "path_hops": 3,
+        "dst_as": "224",
+        "tcim": 320,
+        "cim_chain": [
+          "224:37",
+          "680:194",
+          "1835:89"
+        ],
+        "nexthops": [
+          "0:0:5:6::2",
+          "fe80::9cd0:1fff:fe2c:ef08"
+        ],
+        "dominated": false,
+        "within_hop_budget": true,
+        "passed_carbon_rule": true,
+        "chosen": true,
+        "hop_extra": 0,
+        "carbon_gain_vs_shortest": 0.0,
+        "carbon_regret": 0.0,
+        "hop_regret": 0.0,
+        "pbcr_score": 0.0,
+        "rank": 1,
+        "local_pref": 10000
+      },
+      "candidates": [
+        {
+          "peer": "0:0:5:6::2",
+          "prefix": "0:35::/64",
+          "as_path": [
+            "680",
+            "1835",
+            "224"
+          ],
+          "path_hops": 3,
+          "dst_as": "224",
+          "tcim": 320,
+          "cim_chain": [
+            "224:37",
+            "680:194",
+            "1835:89"
+          ],
+          "nexthops": [
+            "0:0:5:6::2",
+            "fe80::9cd0:1fff:fe2c:ef08"
+          ],
+          "dominated": false,
+          "within_hop_budget": true,
+          "passed_carbon_rule": true,
+          "chosen": true,
+          "hop_extra": 0,
+          "carbon_gain_vs_shortest": 0.0,
+          "carbon_regret": 0.0,
+          "hop_regret": 0.0,
+          "pbcr_score": 0.0,
+          "rank": 1,
+          "local_pref": 10000
+        }
+      ]
+    },
+    {
+      "as": "680",
+      "router": "dfn_der1",
+      "chosen_suffix_as_path": [
+        "680",
+        "1835",
+        "224"
+      ],
+      "chosen_tcim": 126,
+      "chosen_hops": 2,
+      "reason": "PBCR filters dominated routes, enforces a hop budget and carbon-gain threshold, then picks the route with the lowest regret score.",
+      "winner": {
+        "peer": "0:0:4:6::1",
+        "prefix": "0:35::/64",
+        "as_path": [
+          "1835",
+          "224"
+        ],
+        "path_hops": 2,
+        "dst_as": "224",
+        "tcim": 126,
+        "cim_chain": [
+          "224:37",
+          "1835:89"
+        ],
+        "nexthops": [
+          "0:0:4:6::1",
+          "fe80::9835:75ff:fe81:f17b"
+        ],
+        "dominated": false,
+        "within_hop_budget": true,
+        "passed_carbon_rule": true,
+        "chosen": true,
+        "hop_extra": 0,
+        "carbon_gain_vs_shortest": 0.0,
+        "carbon_regret": 0.0,
+        "hop_regret": 0.0,
+        "pbcr_score": 0.0,
+        "rank": 1,
+        "local_pref": 10000
+      },
+      "candidates": [
+        {
+          "peer": "0:0:4:6::1",
+          "prefix": "0:35::/64",
+          "as_path": [
+            "1835",
+            "224"
+          ],
+          "path_hops": 2,
+          "dst_as": "224",
+          "tcim": 126,
+          "cim_chain": [
+            "224:37",
+            "1835:89"
+          ],
+          "nexthops": [
+            "0:0:4:6::1",
+            "fe80::9835:75ff:fe81:f17b"
+          ],
+          "dominated": false,
+          "within_hop_budget": true,
+          "passed_carbon_rule": true,
+          "chosen": true,
+          "hop_extra": 0,
+          "carbon_gain_vs_shortest": 0.0,
+          "carbon_regret": 0.0,
+          "hop_regret": 0.0,
+          "pbcr_score": 0.0,
+          "rank": 1,
+          "local_pref": 10000
+        }
+      ]
+    },
+    {
+      "as": "1835",
+      "router": "fsknet_dkr1",
+      "chosen_suffix_as_path": [
+        "1835",
+        "224"
+      ],
+      "chosen_tcim": 37,
+      "chosen_hops": 1,
+      "reason": "PBCR filters dominated routes, enforces a hop budget and carbon-gain threshold, then picks the route with the lowest regret score.",
+      "winner": {
+        "peer": "0:0:4:23::2",
+        "prefix": "0:35::/64",
+        "as_path": [
+          "224"
+        ],
+        "path_hops": 1,
+        "dst_as": "224",
+        "tcim": 37,
+        "cim_chain": [
+          "224:37"
+        ],
+        "nexthops": [
+          "0:0:4:23::2",
+          "fe80::2c04:a4ff:fedb:e4a0"
+        ],
+        "dominated": false,
+        "within_hop_budget": true,
+        "passed_carbon_rule": true,
+        "chosen": true,
+        "hop_extra": 0,
+        "carbon_gain_vs_shortest": 0.0,
+        "carbon_regret": 0.0,
+        "hop_regret": 0.0,
+        "pbcr_score": 0.0,
+        "rank": 1,
+        "local_pref": 10000
+      },
+      "candidates": [
+        {
+          "peer": "0:0:4:23::2",
+          "prefix": "0:35::/64",
+          "as_path": [
+            "224"
+          ],
+          "path_hops": 1,
+          "dst_as": "224",
+          "tcim": 37,
+          "cim_chain": [
+            "224:37"
+          ],
+          "nexthops": [
+            "0:0:4:23::2",
+            "fe80::2c04:a4ff:fedb:e4a0"
+          ],
+          "dominated": false,
+          "within_hop_budget": true,
+          "passed_carbon_rule": true,
+          "chosen": true,
+          "hop_extra": 0,
+          "carbon_gain_vs_shortest": 0.0,
+          "carbon_regret": 0.0,
+          "hop_regret": 0.0,
+          "pbcr_score": 0.0,
+          "rank": 1,
+          "local_pref": 10000
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+policy_key,policy_label,runs_used,average_total_tcim,average_baseline_total_tcim,average_tcim_change_vs_bgp_pct,average_carbon_reduction_pct,average_path_hops,average_baseline_path_hops,average_path_hops_change_vs_bgp
+bgp,Traditional BGP,5,662690.2,662690.2,0.0,0.0,3.7017543859649122,3.7017543859649122,0.0
+lcb,Low-Carb BGP,5,522734.0,662690.2,-21.11673364148504,21.11673364148504,4.026990553306343,3.7017543859649122,0.3252361673414305
+pbcr,PBCR,5,525445.4,662690.2,-20.704826993942,20.704826993942,3.8956815114709853,3.7017543859649122,0.19392712550607297

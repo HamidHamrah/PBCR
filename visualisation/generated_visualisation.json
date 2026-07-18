@@ -1,0 +1,7333 @@
+{
+  "nodes": [
+    {
+      "id": 1,
+      "group": "router",
+      "name": "surfnet_nlr1",
+      "ipAddresses": [
+        "1.0.0.1/30",
+        "1.34.0.1/30",
+        "1.6.0.1/30",
+        "1.3.0.1/30"
+      ],
+      "asn": 1103,
+      "igp": "isis",
+      "pullData": true,
+      "networkEdgeDevices": [
+        "surfnet_nlr1"
+      ],
+      "netName": "surfnet_nl"
+    },
+    {
+      "id": 2,
+      "group": "router",
+      "name": "surfnet_nlr2",
+      "ipAddresses": [
+        "1.0.0.2/30"
+      ],
+      "asn": 1103,
+      "igp": "isis",
+      "pullData": true,
+      "networkEdgeDevices": [
+        "surfnet_nlr1"
+      ],
+      "netName": "surfnet_nl"
+    },
+    {
+      "id": 3,
+      "group": "router",
+      "name": "rash_alr1",
+      "ipAddresses": [
+        "2.0.0.1/30",
+        "2.11.0.1/30",
+        "2.17.0.1/30",
+        "2.22.0.1/30",
+        "2.14.0.1/30"
+      ],
+      "asn": 57961,
+      "igp": "isis",
+      "pullData": true,
+      "networkEdgeDevices": [
+        "rash_alr1"
+      ],
+      "netName": "rash_al"
+    },
+    {
+      "id": 4,
+      "group": "router",
+      "name": "rash_alr2",
+      "ipAddresses": [
+        "2.0.0.2/30"
+      ],
+      "asn": 57961,
+      "igp": "isis",
+      "pullData": true,
+      "networkEdgeDevices": [
+        "rash_alr1"
+      ],
+      "netName": "rash_al"
+    },
+    {
+      "id": 5,
+      "group": "router",
+      "name": "belnet_ber1",
+      "ipAddresses": [
+        "3.0.0.1/30",
+        "3.9.0.1/30",
+        "3.8.0.1/30",
+        "1.3.0.2/30"
+      ],
+      "asn": 2611,
+      "igp": "isis",
+      "pullData": true,
+      "networkEdgeDevices": [
+        "belnet_ber1"
+      ],
+      "netName": "belnet_be"
+    },
+    {
+      "id": 6,
+      "group": "router",
+      "name": "belnet_ber2",
+      "ipAddresses": [
+        "3.0.0.2/30"
+      ],
+      "asn": 2611,
+      "igp": "isis",
+      "pullData": true,
+      "networkEdgeDevices": [
+        "belnet_ber1"
+      ],
+      "netName": "belnet_be"
+    },
+    {
+      "id": 7,
+      "group": "router",
+      "name": "fsknet_dkr1",
+      "ipAddresses": [
+        "4.0.0.1/30",
+        "4.35.0.1/30",
+        "4.32.0.1/30",
+        "4.37.0.1/30",
+        "4.6.0.1/30"
+      ],
+      "asn": 1835,
+      "igp": "isis",
+      "pullData": true,
+      "networkEdgeDevices": [
+        "fsknet_dkr1"
+      ],
+      "netName": "fsknet_dk"
+    },
+    {
+      "id": 8,
+      "group": "router",
+      "name": "fsknet_dkr2",
+      "ipAddresses": [
+        "4.0.0.2/30"
+      ],
+      "asn": 1835,
+      "igp": "isis",
+      "pullData": true,
+      "networkEdgeDevices": [
+        "fsknet_dkr1"
+      ],
+      "netName": "fsknet_dk"
+    },
+    {
+      "id": 9,
+      "group": "router",
+      "name": "pozman_plr1",
+      "ipAddresses": [
+        "5.0.0.1/30",
+        "5.12.0.1/30",
+        "5.6.0.1/30",
+        "5.7.0.1/30",
+        "5.31.0.1/30"
+      ],
+      "asn": 9112,
+      "igp": "isis",
+      "pullData": true,
+      "networkEdgeDevices": [
+        "pozman_plr1"
+      ],
+      "netName": "pozman_pl"
+    },
+    {
+      "id": 10,
+      "group": "router",
+      "name": "pozman_plr2",
+      "ipAddresses": [
+        "5.0.0.2/30"
+      ],
+      "asn": 9112,
+      "igp": "isis",
+      "pullData": true,
+      "networkEdgeDevices": [
+        "pozman_plr1"
+      ],
+      "netName": "pozman_pl"
+    },
+    {
+      "id": 11,
+      "group": "router",
+      "name": "dfn_der1",
+      "ipAddresses": [
+        "6.0.0.1/30",
+        "6.10.0.1/30",
+        "6.8.0.1/30",
+        "6.7.0.1/30",
+        "1.6.0.2/30",
+        "4.6.0.2/30",
+        "5.6.0.2/30"
+      ],
+      "asn": 680,
+      "igp": "isis",
+      "pullData": true,
+      "networkEdgeDevices": [
+        "dfn_der1"
+      ],
+      "netName": "dfn_de"
+    },
+    {
+      "id": 12,
+      "group": "router",
+      "name": "dfn_der2",
+      "ipAddresses": [
+        "6.0.0.2/30"
+      ],
+      "asn": 680,
+      "igp": "isis",
+      "pullData": true,
+      "networkEdgeDevices": [
+        "dfn_der1"
+      ],
+      "netName": "dfn_de"
+    },
+    {
+      "id": 13,
+      "group": "router",
+      "name": "cesnet2_czr1",
+      "ipAddresses": [
+        "7.0.0.1/30",
+        "5.7.0.2/30",
+        "6.7.0.2/30"
+      ],
+      "asn": 2852,
+      "igp": "isis",
+      "pullData": true,
+      "networkEdgeDevices": [
+        "cesnet2_czr1"
+      ],
+      "netName": "cesnet2_cz"
+    },
+    {
+      "id": 14,
+      "group": "router",
+      "name": "cesnet2_czr2",
+      "ipAddresses": [
+        "7.0.0.2/30"
+      ],
+      "asn": 2852,
+      "igp": "isis",
+      "pullData": true,
+      "networkEdgeDevices": [
+        "cesnet2_czr1"
+      ],
+      "netName": "cesnet2_cz"
+    },
+    {
+      "id": 15,
+      "group": "router",
+      "name": "restena_lur1",
+      "ipAddresses": [
+        "8.0.0.1/30",
+        "3.8.0.2/30",
+        "6.8.0.2/30"
+      ],
+      "asn": 2602,
+      "igp": "isis",
+      "pullData": true,
+      "networkEdgeDevices": [
+        "restena_lur1"
+      ],
+      "netName": "restena_lu"
+    },
+    {
+      "id": 16,
+      "group": "router",
+      "name": "restena_lur2",
+      "ipAddresses": [
+        "8.0.0.2/30"
+      ],
+      "asn": 2602,
+      "igp": "isis",
+      "pullData": true,
+      "networkEdgeDevices": [
+        "restena_lur1"
+      ],
+      "netName": "restena_lu"
+    },
+    {
+      "id": 17,
+      "group": "router",
+      "name": "renater_frr1",
+      "ipAddresses": [
+        "9.0.0.1/30",
+        "9.34.0.1/30",
+        "9.33.0.1/30",
+        "9.10.0.1/30",
+        "9.26.0.1/30",
+        "9.18.0.1/30",
+        "9.19.0.1/30",
+        "9.20.0.1/30",
+        "9.11.0.1/30",
+        "3.9.0.2/30"
+      ],
+      "asn": 2200,
+      "igp": "isis",
+      "pullData": true,
+      "networkEdgeDevices": [
+        "renater_frr1"
+      ],
+      "netName": "renater_fr"
+    },
+    {
+      "id": 18,
+      "group": "router",
+      "name": "renater_frr2",
+      "ipAddresses": [
+        "9.0.0.2/30"
+      ],
+      "asn": 2200,
+      "igp": "isis",
+      "pullData": true,
+      "networkEdgeDevices": [
+        "renater_frr1"
+      ],
+      "netName": "renater_fr"
+    },
+    {
+      "id": 19,
+      "group": "router",
+      "name": "switch_chr1",
+      "ipAddresses": [
+        "10.0.0.1/30",
+        "10.11.0.1/30",
+        "6.10.0.2/30",
+        "9.10.0.2/30"
+      ],
+      "asn": 559,
+      "igp": "isis",
+      "pullData": true,
+      "networkEdgeDevices": [
+        "switch_chr1"
+      ],
+      "netName": "switch_ch"
+    },
+    {
+      "id": 20,
+      "group": "router",
+      "name": "switch_chr2",
+      "ipAddresses": [
+        "10.0.0.2/30"
+      ],
+      "asn": 559,
+      "igp": "isis",
+      "pullData": true,
+      "networkEdgeDevices": [
+        "switch_chr1"
+      ],
+      "netName": "switch_ch"
+    },
+    {
+      "id": 21,
+      "group": "router",
+      "name": "garr_itr1",
+      "ipAddresses": [
+        "11.0.0.1/30",
+        "11.30.0.1/30",
+        "11.29.0.1/30",
+        "11.19.0.1/30",
+        "11.17.0.1/30",
+        "11.20.0.1/30",
+        "2.11.0.2/30",
+        "9.11.0.2/30",
+        "10.11.0.2/30"
+      ],
+      "asn": 137,
+      "igp": "isis",
+      "pullData": true,
+      "networkEdgeDevices": [
+        "garr_itr1"
+      ],
+      "netName": "garr_it"
+    },
+    {
+      "id": 22,
+      "group": "router",
+      "name": "garr_itr2",
+      "ipAddresses": [
+        "11.0.0.2/30"
+      ],
+      "asn": 137,
+      "igp": "isis",
+      "pullData": true,
+      "networkEdgeDevices": [
+        "garr_itr1"
+      ],
+      "netName": "garr_it"
+    },
+    {
+      "id": 23,
+      "group": "router",
+      "name": "uran_uar1",
+      "ipAddresses": [
+        "12.0.0.1/30",
+        "12.13.0.1/30",
+        "5.12.0.2/30"
+      ],
+      "asn": 12687,
+      "igp": "isis",
+      "pullData": true,
+      "networkEdgeDevices": [
+        "uran_uar1"
+      ],
+      "netName": "uran_ua"
+    },
+    {
+      "id": 24,
+      "group": "router",
+      "name": "uran_uar2",
+      "ipAddresses": [
+        "12.0.0.2/30"
+      ],
+      "asn": 12687,
+      "igp": "isis",
+      "pullData": true,
+      "networkEdgeDevices": [
+        "uran_uar1"
+      ],
+      "netName": "uran_ua"
+    },
+    {
+      "id": 25,
+      "group": "router",
+      "name": "renam_mdr1",
+      "ipAddresses": [
+        "13.0.0.1/30",
+        "13.15.0.1/30",
+        "12.13.0.2/30"
+      ],
+      "asn": 9199,
+      "igp": "isis",
+      "pullData": true,
+      "networkEdgeDevices": [
+        "renam_mdr1"
+      ],
+      "netName": "renam_md"
+    },
+    {
+      "id": 26,
+      "group": "router",
+      "name": "renam_mdr2",
+      "ipAddresses": [
+        "13.0.0.2/30"
+      ],
+      "asn": 9199,
+      "igp": "isis",
+      "pullData": true,
+      "networkEdgeDevices": [
+        "renam_mdr1"
+      ],
+      "netName": "renam_md"
+    },
+    {
+      "id": 27,
+      "group": "router",
+      "name": "unicom_bgr1",
+      "ipAddresses": [
+        "14.0.0.1/30",
+        "14.27.0.1/30",
+        "14.17.0.1/30",
+        "14.21.0.1/30",
+        "14.16.0.1/30",
+        "14.15.0.1/30",
+        "2.14.0.2/30"
+      ],
+      "asn": 6802,
+      "igp": "isis",
+      "pullData": true,
+      "networkEdgeDevices": [
+        "unicom_bgr1"
+      ],
+      "netName": "unicom_bg"
+    },
+    {
+      "id": 28,
+      "group": "router",
+      "name": "unicom_bgr2",
+      "ipAddresses": [
+        "14.0.0.2/30"
+      ],
+      "asn": 6802,
+      "igp": "isis",
+      "pullData": true,
+      "networkEdgeDevices": [
+        "unicom_bgr1"
+      ],
+      "netName": "unicom_bg"
+    },
+    {
+      "id": 29,
+      "group": "router",
+      "name": "roedunet_ror1",
+      "ipAddresses": [
+        "15.0.0.1/30",
+        "15.23.0.1/30",
+        "13.15.0.2/30",
+        "14.15.0.2/30"
+      ],
+      "asn": 2614,
+      "igp": "isis",
+      "pullData": true,
+      "networkEdgeDevices": [
+        "roedunet_ror1"
+      ],
+      "netName": "roedunet_ro"
+    },
+    {
+      "id": 30,
+      "group": "router",
+      "name": "roedunet_ror2",
+      "ipAddresses": [
+        "15.0.0.2/30"
+      ],
+      "asn": 2614,
+      "igp": "isis",
+      "pullData": true,
+      "networkEdgeDevices": [
+        "roedunet_ror1"
+      ],
+      "netName": "roedunet_ro"
+    },
+    {
+      "id": 31,
+      "group": "router",
+      "name": "metunet_trr1",
+      "ipAddresses": [
+        "16.0.0.1/30",
+        "16.17.0.1/30",
+        "14.16.0.2/30"
+      ],
+      "asn": 1967,
+      "igp": "isis",
+      "pullData": true,
+      "networkEdgeDevices": [
+        "metunet_trr1"
+      ],
+      "netName": "metunet_tr"
+    },
+    {
+      "id": 32,
+      "group": "router",
+      "name": "metunet_trr2",
+      "ipAddresses": [
+        "16.0.0.2/30"
+      ],
+      "asn": 1967,
+      "igp": "isis",
+      "pullData": true,
+      "networkEdgeDevices": [
+        "metunet_trr1"
+      ],
+      "netName": "metunet_tr"
+    },
+    {
+      "id": 33,
+      "group": "router",
+      "name": "grnet_grr1",
+      "ipAddresses": [
+        "17.0.0.1/30",
+        "17.18.0.1/30",
+        "17.21.0.1/30",
+        "2.17.0.2/30",
+        "11.17.0.2/30",
+        "14.17.0.2/30",
+        "16.17.0.2/30"
+      ],
+      "asn": 5408,
+      "igp": "isis",
+      "pullData": true,
+      "networkEdgeDevices": [
+        "grnet_grr1"
+      ],
+      "netName": "grnet_gr"
+    },
+    {
+      "id": 34,
+      "group": "router",
+      "name": "grnet_grr2",
+      "ipAddresses": [
+        "17.0.0.2/30"
+      ],
+      "asn": 5408,
+      "igp": "isis",
+      "pullData": true,
+      "networkEdgeDevices": [
+        "grnet_grr1"
+      ],
+      "netName": "grnet_gr"
+    },
+    {
+      "id": 35,
+      "group": "router",
+      "name": "cynet_cyr1",
+      "ipAddresses": [
+        "18.0.0.1/30",
+        "9.18.0.2/30",
+        "17.18.0.2/30"
+      ],
+      "asn": 3268,
+      "igp": "isis",
+      "pullData": true,
+      "networkEdgeDevices": [
+        "cynet_cyr1"
+      ],
+      "netName": "cynet_cy"
+    },
+    {
+      "id": 36,
+      "group": "router",
+      "name": "cynet_cyr2",
+      "ipAddresses": [
+        "18.0.0.2/30"
+      ],
+      "asn": 3268,
+      "igp": "isis",
+      "pullData": true,
+      "networkEdgeDevices": [
+        "cynet_cyr1"
+      ],
+      "netName": "cynet_cy"
+    },
+    {
+      "id": 37,
+      "group": "router",
+      "name": "machba_ilr1",
+      "ipAddresses": [
+        "19.0.0.1/30",
+        "9.19.0.2/30",
+        "11.19.0.2/30"
+      ],
+      "asn": 378,
+      "igp": "isis",
+      "pullData": true,
+      "networkEdgeDevices": [
+        "machba_ilr1"
+      ],
+      "netName": "machba_il"
+    },
+    {
+      "id": 38,
+      "group": "router",
+      "name": "machba_ilr2",
+      "ipAddresses": [
+        "19.0.0.2/30"
+      ],
+      "asn": 378,
+      "igp": "isis",
+      "pullData": true,
+      "networkEdgeDevices": [
+        "machba_ilr1"
+      ],
+      "netName": "machba_il"
+    },
+    {
+      "id": 39,
+      "group": "router",
+      "name": "uom_mtr1",
+      "ipAddresses": [
+        "20.0.0.1/30",
+        "9.20.0.2/30",
+        "11.20.0.2/30"
+      ],
+      "asn": 12046,
+      "igp": "isis",
+      "pullData": true,
+      "networkEdgeDevices": [
+        "uom_mtr1"
+      ],
+      "netName": "uom_mt"
+    },
+    {
+      "id": 40,
+      "group": "router",
+      "name": "uom_mtr2",
+      "ipAddresses": [
+        "20.0.0.2/30"
+      ],
+      "asn": 12046,
+      "igp": "isis",
+      "pullData": true,
+      "networkEdgeDevices": [
+        "uom_mtr1"
+      ],
+      "netName": "uom_mt"
+    },
+    {
+      "id": 41,
+      "group": "router",
+      "name": "ukim_mkr1",
+      "ipAddresses": [
+        "21.0.0.1/30",
+        "14.21.0.2/30",
+        "17.21.0.2/30"
+      ],
+      "asn": 5379,
+      "igp": "isis",
+      "pullData": true,
+      "networkEdgeDevices": [
+        "ukim_mkr1"
+      ],
+      "netName": "ukim_mk"
+    },
+    {
+      "id": 42,
+      "group": "router",
+      "name": "ukim_mkr2",
+      "ipAddresses": [
+        "21.0.0.2/30"
+      ],
+      "asn": 5379,
+      "igp": "isis",
+      "pullData": true,
+      "networkEdgeDevices": [
+        "ukim_mkr1"
+      ],
+      "netName": "ukim_mk"
+    },
+    {
+      "id": 43,
+      "group": "router",
+      "name": "mren_mer1",
+      "ipAddresses": [
+        "22.0.0.1/30",
+        "22.27.0.1/30",
+        "2.22.0.2/30"
+      ],
+      "asn": 40981,
+      "igp": "isis",
+      "pullData": true,
+      "networkEdgeDevices": [
+        "mren_mer1"
+      ],
+      "netName": "mren_me"
+    },
+    {
+      "id": 44,
+      "group": "router",
+      "name": "mren_mer2",
+      "ipAddresses": [
+        "22.0.0.2/30"
+      ],
+      "asn": 40981,
+      "igp": "isis",
+      "pullData": true,
+      "networkEdgeDevices": [
+        "mren_mer1"
+      ],
+      "netName": "mren_me"
+    },
+    {
+      "id": 45,
+      "group": "router",
+      "name": "kifu_hur1",
+      "ipAddresses": [
+        "23.0.0.1/30",
+        "23.28.0.1/30",
+        "23.24.0.1/30",
+        "15.23.0.2/30"
+      ],
+      "asn": 1955,
+      "igp": "isis",
+      "pullData": true,
+      "networkEdgeDevices": [
+        "kifu_hur1"
+      ],
+      "netName": "kifu_hu"
+    },
+    {
+      "id": 46,
+      "group": "router",
+      "name": "kifu_hur2",
+      "ipAddresses": [
+        "23.0.0.2/30"
+      ],
+      "asn": 1955,
+      "igp": "isis",
+      "pullData": true,
+      "networkEdgeDevices": [
+        "kifu_hur1"
+      ],
+      "netName": "kifu_hu"
+    },
+    {
+      "id": 47,
+      "group": "router",
+      "name": "sanet_skr1",
+      "ipAddresses": [
+        "24.0.0.1/30",
+        "24.30.0.1/30",
+        "23.24.0.2/30"
+      ],
+      "asn": 2607,
+      "igp": "isis",
+      "pullData": true,
+      "networkEdgeDevices": [
+        "sanet_skr1"
+      ],
+      "netName": "sanet_sk"
+    },
+    {
+      "id": 48,
+      "group": "router",
+      "name": "sanet_skr2",
+      "ipAddresses": [
+        "24.0.0.2/30"
+      ],
+      "asn": 2607,
+      "igp": "isis",
+      "pullData": true,
+      "networkEdgeDevices": [
+        "sanet_skr1"
+      ],
+      "netName": "sanet_sk"
+    },
+    {
+      "id": 49,
+      "group": "router",
+      "name": "fccn_ptr1",
+      "ipAddresses": [
+        "25.0.0.1/30",
+        "25.26.0.1/30"
+      ],
+      "asn": 1930,
+      "igp": "isis",
+      "pullData": true,
+      "networkEdgeDevices": [
+        "fccn_ptr1"
+      ],
+      "netName": "fccn_pt"
+    },
+    {
+      "id": 50,
+      "group": "router",
+      "name": "fccn_ptr2",
+      "ipAddresses": [
+        "25.0.0.2/30"
+      ],
+      "asn": 1930,
+      "igp": "isis",
+      "pullData": true,
+      "networkEdgeDevices": [
+        "fccn_ptr1"
+      ],
+      "netName": "fccn_pt"
+    },
+    {
+      "id": 51,
+      "group": "router",
+      "name": "rediris_esr1",
+      "ipAddresses": [
+        "26.0.0.1/30",
+        "9.26.0.2/30",
+        "25.26.0.2/30"
+      ],
+      "asn": 766,
+      "igp": "isis",
+      "pullData": true,
+      "networkEdgeDevices": [
+        "rediris_esr1"
+      ],
+      "netName": "rediris_es"
+    },
+    {
+      "id": 52,
+      "group": "router",
+      "name": "rediris_esr2",
+      "ipAddresses": [
+        "26.0.0.2/30"
+      ],
+      "asn": 766,
+      "igp": "isis",
+      "pullData": true,
+      "networkEdgeDevices": [
+        "rediris_esr1"
+      ],
+      "netName": "rediris_es"
+    },
+    {
+      "id": 53,
+      "group": "router",
+      "name": "amres_rsr1",
+      "ipAddresses": [
+        "27.0.0.1/30",
+        "27.28.0.1/30",
+        "14.27.0.2/30",
+        "22.27.0.2/30"
+      ],
+      "asn": 13092,
+      "igp": "isis",
+      "pullData": true,
+      "networkEdgeDevices": [
+        "amres_rsr1"
+      ],
+      "netName": "amres_rs"
+    },
+    {
+      "id": 54,
+      "group": "router",
+      "name": "amres_rsr2",
+      "ipAddresses": [
+        "27.0.0.2/30"
+      ],
+      "asn": 13092,
+      "igp": "isis",
+      "pullData": true,
+      "networkEdgeDevices": [
+        "amres_rsr1"
+      ],
+      "netName": "amres_rs"
+    },
+    {
+      "id": 55,
+      "group": "router",
+      "name": "carnet_hrr1",
+      "ipAddresses": [
+        "28.0.0.1/30",
+        "28.29.0.1/30",
+        "23.28.0.2/30",
+        "27.28.0.2/30"
+      ],
+      "asn": 2108,
+      "igp": "isis",
+      "pullData": true,
+      "networkEdgeDevices": [
+        "carnet_hrr1"
+      ],
+      "netName": "carnet_hr"
+    },
+    {
+      "id": 56,
+      "group": "router",
+      "name": "carnet_hrr2",
+      "ipAddresses": [
+        "28.0.0.2/30"
+      ],
+      "asn": 2108,
+      "igp": "isis",
+      "pullData": true,
+      "networkEdgeDevices": [
+        "carnet_hrr1"
+      ],
+      "netName": "carnet_hr"
+    },
+    {
+      "id": 57,
+      "group": "router",
+      "name": "arnes_sir1",
+      "ipAddresses": [
+        "29.0.0.1/30",
+        "11.29.0.2/30",
+        "28.29.0.2/30"
+      ],
+      "asn": 2107,
+      "igp": "isis",
+      "pullData": true,
+      "networkEdgeDevices": [
+        "arnes_sir1"
+      ],
+      "netName": "arnes_si"
+    },
+    {
+      "id": 58,
+      "group": "router",
+      "name": "arnes_sir2",
+      "ipAddresses": [
+        "29.0.0.2/30"
+      ],
+      "asn": 2107,
+      "igp": "isis",
+      "pullData": true,
+      "networkEdgeDevices": [
+        "arnes_sir1"
+      ],
+      "netName": "arnes_si"
+    },
+    {
+      "id": 59,
+      "group": "router",
+      "name": "aconet_atr1",
+      "ipAddresses": [
+        "30.0.0.1/30",
+        "11.30.0.2/30",
+        "24.30.0.2/30"
+      ],
+      "asn": 1853,
+      "igp": "isis",
+      "pullData": true,
+      "networkEdgeDevices": [
+        "aconet_atr1"
+      ],
+      "netName": "aconet_at"
+    },
+    {
+      "id": 60,
+      "group": "router",
+      "name": "aconet_atr2",
+      "ipAddresses": [
+        "30.0.0.2/30"
+      ],
+      "asn": 1853,
+      "igp": "isis",
+      "pullData": true,
+      "networkEdgeDevices": [
+        "aconet_atr1"
+      ],
+      "netName": "aconet_at"
+    },
+    {
+      "id": 61,
+      "group": "router",
+      "name": "litnet_ltr1",
+      "ipAddresses": [
+        "31.0.0.1/30",
+        "31.39.0.1/30",
+        "5.31.0.2/30"
+      ],
+      "asn": 2847,
+      "igp": "isis",
+      "pullData": true,
+      "networkEdgeDevices": [
+        "litnet_ltr1"
+      ],
+      "netName": "litnet_lt"
+    },
+    {
+      "id": 62,
+      "group": "router",
+      "name": "litnet_ltr2",
+      "ipAddresses": [
+        "31.0.0.2/30"
+      ],
+      "asn": 2847,
+      "igp": "isis",
+      "pullData": true,
+      "networkEdgeDevices": [
+        "litnet_ltr1"
+      ],
+      "netName": "litnet_lt"
+    },
+    {
+      "id": 63,
+      "group": "router",
+      "name": "rhnet_isr1",
+      "ipAddresses": [
+        "32.0.0.1/30",
+        "4.32.0.2/30"
+      ],
+      "asn": 15474,
+      "igp": "isis",
+      "pullData": true,
+      "networkEdgeDevices": [
+        "rhnet_isr1"
+      ],
+      "netName": "rhnet_is"
+    },
+    {
+      "id": 64,
+      "group": "router",
+      "name": "rhnet_isr2",
+      "ipAddresses": [
+        "32.0.0.2/30"
+      ],
+      "asn": 15474,
+      "igp": "isis",
+      "pullData": true,
+      "networkEdgeDevices": [
+        "rhnet_isr1"
+      ],
+      "netName": "rhnet_is"
+    },
+    {
+      "id": 65,
+      "group": "router",
+      "name": "heanet_ier1",
+      "ipAddresses": [
+        "33.0.0.1/30",
+        "33.34.0.1/30",
+        "9.33.0.2/30"
+      ],
+      "asn": 1213,
+      "igp": "isis",
+      "pullData": true,
+      "networkEdgeDevices": [
+        "heanet_ier1"
+      ],
+      "netName": "heanet_ie"
+    },
+    {
+      "id": 66,
+      "group": "router",
+      "name": "heanet_ier2",
+      "ipAddresses": [
+        "33.0.0.2/30"
+      ],
+      "asn": 1213,
+      "igp": "isis",
+      "pullData": true,
+      "networkEdgeDevices": [
+        "heanet_ier1"
+      ],
+      "netName": "heanet_ie"
+    },
+    {
+      "id": 67,
+      "group": "router",
+      "name": "janet_gbr1",
+      "ipAddresses": [
+        "34.0.0.1/30",
+        "1.34.0.2/30",
+        "9.34.0.2/30",
+        "33.34.0.2/30"
+      ],
+      "asn": 786,
+      "igp": "isis",
+      "pullData": true,
+      "networkEdgeDevices": [
+        "janet_gbr1"
+      ],
+      "netName": "janet_gb"
+    },
+    {
+      "id": 68,
+      "group": "router",
+      "name": "janet_gbr2",
+      "ipAddresses": [
+        "34.0.0.2/30"
+      ],
+      "asn": 786,
+      "igp": "isis",
+      "pullData": true,
+      "networkEdgeDevices": [
+        "janet_gbr1"
+      ],
+      "netName": "janet_gb"
+    },
+    {
+      "id": 69,
+      "group": "router",
+      "name": "uninett_nor1",
+      "ipAddresses": [
+        "35.0.0.1/30",
+        "35.36.0.1/30",
+        "4.35.0.2/30"
+      ],
+      "asn": 224,
+      "igp": "isis",
+      "pullData": true,
+      "networkEdgeDevices": [
+        "uninett_nor1"
+      ],
+      "netName": "uninett_no"
+    },
+    {
+      "id": 70,
+      "group": "router",
+      "name": "uninett_nor2",
+      "ipAddresses": [
+        "35.0.0.2/30"
+      ],
+      "asn": 224,
+      "igp": "isis",
+      "pullData": true,
+      "networkEdgeDevices": [
+        "uninett_nor1"
+      ],
+      "netName": "uninett_no"
+    },
+    {
+      "id": 71,
+      "group": "router",
+      "name": "nordunet_ser1",
+      "ipAddresses": [
+        "36.0.0.1/30",
+        "36.37.0.1/30",
+        "35.36.0.2/30"
+      ],
+      "asn": 2603,
+      "igp": "isis",
+      "pullData": true,
+      "networkEdgeDevices": [
+        "nordunet_ser1"
+      ],
+      "netName": "nordunet_se"
+    },
+    {
+      "id": 72,
+      "group": "router",
+      "name": "nordunet_ser2",
+      "ipAddresses": [
+        "36.0.0.2/30"
+      ],
+      "asn": 2603,
+      "igp": "isis",
+      "pullData": true,
+      "networkEdgeDevices": [
+        "nordunet_ser1"
+      ],
+      "netName": "nordunet_se"
+    },
+    {
+      "id": 73,
+      "group": "router",
+      "name": "funet_fir1",
+      "ipAddresses": [
+        "37.0.0.1/30",
+        "37.38.0.1/30",
+        "4.37.0.2/30",
+        "36.37.0.2/30"
+      ],
+      "asn": 1741,
+      "igp": "isis",
+      "pullData": true,
+      "networkEdgeDevices": [
+        "funet_fir1"
+      ],
+      "netName": "funet_fi"
+    },
+    {
+      "id": 74,
+      "group": "router",
+      "name": "funet_fir2",
+      "ipAddresses": [
+        "37.0.0.2/30"
+      ],
+      "asn": 1741,
+      "igp": "isis",
+      "pullData": true,
+      "networkEdgeDevices": [
+        "funet_fir1"
+      ],
+      "netName": "funet_fi"
+    },
+    {
+      "id": 75,
+      "group": "router",
+      "name": "eenet_eer1",
+      "ipAddresses": [
+        "38.0.0.1/30",
+        "38.39.0.1/30",
+        "37.38.0.2/30"
+      ],
+      "asn": 3221,
+      "igp": "isis",
+      "pullData": true,
+      "networkEdgeDevices": [
+        "eenet_eer1"
+      ],
+      "netName": "eenet_ee"
+    },
+    {
+      "id": 76,
+      "group": "router",
+      "name": "eenet_eer2",
+      "ipAddresses": [
+        "38.0.0.2/30"
+      ],
+      "asn": 3221,
+      "igp": "isis",
+      "pullData": true,
+      "networkEdgeDevices": [
+        "eenet_eer1"
+      ],
+      "netName": "eenet_ee"
+    },
+    {
+      "id": 77,
+      "group": "router",
+      "name": "sigmanet_lvr1",
+      "ipAddresses": [
+        "39.0.0.1/30",
+        "31.39.0.2/30",
+        "38.39.0.2/30"
+      ],
+      "asn": 5538,
+      "igp": "isis",
+      "pullData": true,
+      "networkEdgeDevices": [
+        "sigmanet_lvr1"
+      ],
+      "netName": "sigmanet_lv"
+    },
+    {
+      "id": 78,
+      "group": "router",
+      "name": "sigmanet_lvr2",
+      "ipAddresses": [
+        "39.0.0.2/30"
+      ],
+      "asn": 5538,
+      "igp": "isis",
+      "pullData": true,
+      "networkEdgeDevices": [
+        "sigmanet_lvr1"
+      ],
+      "netName": "sigmanet_lv"
+    }
+  ],
+  "links": [
+    {
+      "source": 1,
+      "target": 2,
+      "subnet": "1.0.0.0/30",
+      "state": "up",
+      "type": "internal"
+    },
+    {
+      "source": 1,
+      "target": 67,
+      "subnet": "1.34.0.0/30",
+      "state": "up",
+      "type": "bgp"
+    },
+    {
+      "source": 1,
+      "target": 11,
+      "subnet": "1.6.0.0/30",
+      "state": "up",
+      "type": "bgp"
+    },
+    {
+      "source": 1,
+      "target": 5,
+      "subnet": "1.3.0.0/30",
+      "state": "up",
+      "type": "bgp"
+    },
+    {
+      "source": 3,
+      "target": 4,
+      "subnet": "2.0.0.0/30",
+      "state": "up",
+      "type": "internal"
+    },
+    {
+      "source": 3,
+      "target": 21,
+      "subnet": "2.11.0.0/30",
+      "state": "up",
+      "type": "bgp"
+    },
+    {
+      "source": 3,
+      "target": 33,
+      "subnet": "2.17.0.0/30",
+      "state": "up",
+      "type": "bgp"
+    },
+    {
+      "source": 3,
+      "target": 43,
+      "subnet": "2.22.0.0/30",
+      "state": "up",
+      "type": "bgp"
+    },
+    {
+      "source": 3,
+      "target": 27,
+      "subnet": "2.14.0.0/30",
+      "state": "up",
+      "type": "bgp"
+    },
+    {
+      "source": 5,
+      "target": 6,
+      "subnet": "3.0.0.0/30",
+      "state": "up",
+      "type": "internal"
+    },
+    {
+      "source": 5,
+      "target": 17,
+      "subnet": "3.9.0.0/30",
+      "state": "up",
+      "type": "bgp"
+    },
+    {
+      "source": 5,
+      "target": 15,
+      "subnet": "3.8.0.0/30",
+      "state": "up",
+      "type": "bgp"
+    },
+    {
+      "source": 7,
+      "target": 8,
+      "subnet": "4.0.0.0/30",
+      "state": "up",
+      "type": "internal"
+    },
+    {
+      "source": 7,
+      "target": 69,
+      "subnet": "4.35.0.0/30",
+      "state": "up",
+      "type": "bgp"
+    },
+    {
+      "source": 7,
+      "target": 63,
+      "subnet": "4.32.0.0/30",
+      "state": "up",
+      "type": "bgp"
+    },
+    {
+      "source": 7,
+      "target": 73,
+      "subnet": "4.37.0.0/30",
+      "state": "up",
+      "type": "bgp"
+    },
+    {
+      "source": 7,
+      "target": 11,
+      "subnet": "4.6.0.0/30",
+      "state": "up",
+      "type": "bgp"
+    },
+    {
+      "source": 9,
+      "target": 10,
+      "subnet": "5.0.0.0/30",
+      "state": "up",
+      "type": "internal"
+    },
+    {
+      "source": 9,
+      "target": 23,
+      "subnet": "5.12.0.0/30",
+      "state": "up",
+      "type": "bgp"
+    },
+    {
+      "source": 9,
+      "target": 11,
+      "subnet": "5.6.0.0/30",
+      "state": "up",
+      "type": "bgp"
+    },
+    {
+      "source": 9,
+      "target": 13,
+      "subnet": "5.7.0.0/30",
+      "state": "up",
+      "type": "bgp"
+    },
+    {
+      "source": 9,
+      "target": 61,
+      "subnet": "5.31.0.0/30",
+      "state": "up",
+      "type": "bgp"
+    },
+    {
+      "source": 11,
+      "target": 12,
+      "subnet": "6.0.0.0/30",
+      "state": "up",
+      "type": "internal"
+    },
+    {
+      "source": 11,
+      "target": 19,
+      "subnet": "6.10.0.0/30",
+      "state": "up",
+      "type": "bgp"
+    },
+    {
+      "source": 11,
+      "target": 15,
+      "subnet": "6.8.0.0/30",
+      "state": "up",
+      "type": "bgp"
+    },
+    {
+      "source": 11,
+      "target": 13,
+      "subnet": "6.7.0.0/30",
+      "state": "up",
+      "type": "bgp"
+    },
+    {
+      "source": 13,
+      "target": 14,
+      "subnet": "7.0.0.0/30",
+      "state": "up",
+      "type": "internal"
+    },
+    {
+      "source": 15,
+      "target": 16,
+      "subnet": "8.0.0.0/30",
+      "state": "up",
+      "type": "internal"
+    },
+    {
+      "source": 17,
+      "target": 18,
+      "subnet": "9.0.0.0/30",
+      "state": "up",
+      "type": "internal"
+    },
+    {
+      "source": 17,
+      "target": 67,
+      "subnet": "9.34.0.0/30",
+      "state": "up",
+      "type": "bgp"
+    },
+    {
+      "source": 17,
+      "target": 65,
+      "subnet": "9.33.0.0/30",
+      "state": "up",
+      "type": "bgp"
+    },
+    {
+      "source": 17,
+      "target": 19,
+      "subnet": "9.10.0.0/30",
+      "state": "up",
+      "type": "bgp"
+    },
+    {
+      "source": 17,
+      "target": 51,
+      "subnet": "9.26.0.0/30",
+      "state": "up",
+      "type": "bgp"
+    },
+    {
+      "source": 17,
+      "target": 35,
+      "subnet": "9.18.0.0/30",
+      "state": "up",
+      "type": "bgp"
+    },
+    {
+      "source": 17,
+      "target": 37,
+      "subnet": "9.19.0.0/30",
+      "state": "up",
+      "type": "bgp"
+    },
+    {
+      "source": 17,
+      "target": 39,
+      "subnet": "9.20.0.0/30",
+      "state": "up",
+      "type": "bgp"
+    },
+    {
+      "source": 17,
+      "target": 21,
+      "subnet": "9.11.0.0/30",
+      "state": "up",
+      "type": "bgp"
+    },
+    {
+      "source": 19,
+      "target": 20,
+      "subnet": "10.0.0.0/30",
+      "state": "up",
+      "type": "internal"
+    },
+    {
+      "source": 19,
+      "target": 21,
+      "subnet": "10.11.0.0/30",
+      "state": "up",
+      "type": "bgp"
+    },
+    {
+      "source": 21,
+      "target": 22,
+      "subnet": "11.0.0.0/30",
+      "state": "up",
+      "type": "internal"
+    },
+    {
+      "source": 21,
+      "target": 59,
+      "subnet": "11.30.0.0/30",
+      "state": "up",
+      "type": "bgp"
+    },
+    {
+      "source": 21,
+      "target": 57,
+      "subnet": "11.29.0.0/30",
+      "state": "up",
+      "type": "bgp"
+    },
+    {
+      "source": 21,
+      "target": 37,
+      "subnet": "11.19.0.0/30",
+      "state": "up",
+      "type": "bgp"
+    },
+    {
+      "source": 21,
+      "target": 33,
+      "subnet": "11.17.0.0/30",
+      "state": "up",
+      "type": "bgp"
+    },
+    {
+      "source": 21,
+      "target": 39,
+      "subnet": "11.20.0.0/30",
+      "state": "up",
+      "type": "bgp"
+    },
+    {
+      "source": 23,
+      "target": 24,
+      "subnet": "12.0.0.0/30",
+      "state": "up",
+      "type": "internal"
+    },
+    {
+      "source": 23,
+      "target": 25,
+      "subnet": "12.13.0.0/30",
+      "state": "up",
+      "type": "bgp"
+    },
+    {
+      "source": 25,
+      "target": 26,
+      "subnet": "13.0.0.0/30",
+      "state": "up",
+      "type": "internal"
+    },
+    {
+      "source": 25,
+      "target": 29,
+      "subnet": "13.15.0.0/30",
+      "state": "up",
+      "type": "bgp"
+    },
+    {
+      "source": 27,
+      "target": 28,
+      "subnet": "14.0.0.0/30",
+      "state": "up",
+      "type": "internal"
+    },
+    {
+      "source": 27,
+      "target": 53,
+      "subnet": "14.27.0.0/30",
+      "state": "up",
+      "type": "bgp"
+    },
+    {
+      "source": 27,
+      "target": 33,
+      "subnet": "14.17.0.0/30",
+      "state": "up",
+      "type": "bgp"
+    },
+    {
+      "source": 27,
+      "target": 41,
+      "subnet": "14.21.0.0/30",
+      "state": "up",
+      "type": "bgp"
+    },
+    {
+      "source": 27,
+      "target": 31,
+      "subnet": "14.16.0.0/30",
+      "state": "up",
+      "type": "bgp"
+    },
+    {
+      "source": 27,
+      "target": 29,
+      "subnet": "14.15.0.0/30",
+      "state": "up",
+      "type": "bgp"
+    },
+    {
+      "source": 29,
+      "target": 30,
+      "subnet": "15.0.0.0/30",
+      "state": "up",
+      "type": "internal"
+    },
+    {
+      "source": 29,
+      "target": 45,
+      "subnet": "15.23.0.0/30",
+      "state": "up",
+      "type": "bgp"
+    },
+    {
+      "source": 31,
+      "target": 32,
+      "subnet": "16.0.0.0/30",
+      "state": "up",
+      "type": "internal"
+    },
+    {
+      "source": 31,
+      "target": 33,
+      "subnet": "16.17.0.0/30",
+      "state": "up",
+      "type": "bgp"
+    },
+    {
+      "source": 33,
+      "target": 34,
+      "subnet": "17.0.0.0/30",
+      "state": "up",
+      "type": "internal"
+    },
+    {
+      "source": 33,
+      "target": 35,
+      "subnet": "17.18.0.0/30",
+      "state": "up",
+      "type": "bgp"
+    },
+    {
+      "source": 33,
+      "target": 41,
+      "subnet": "17.21.0.0/30",
+      "state": "up",
+      "type": "bgp"
+    },
+    {
+      "source": 35,
+      "target": 36,
+      "subnet": "18.0.0.0/30",
+      "state": "up",
+      "type": "internal"
+    },
+    {
+      "source": 37,
+      "target": 38,
+      "subnet": "19.0.0.0/30",
+      "state": "up",
+      "type": "internal"
+    },
+    {
+      "source": 39,
+      "target": 40,
+      "subnet": "20.0.0.0/30",
+      "state": "up",
+      "type": "internal"
+    },
+    {
+      "source": 41,
+      "target": 42,
+      "subnet": "21.0.0.0/30",
+      "state": "up",
+      "type": "internal"
+    },
+    {
+      "source": 43,
+      "target": 44,
+      "subnet": "22.0.0.0/30",
+      "state": "up",
+      "type": "internal"
+    },
+    {
+      "source": 43,
+      "target": 53,
+      "subnet": "22.27.0.0/30",
+      "state": "up",
+      "type": "bgp"
+    },
+    {
+      "source": 45,
+      "target": 46,
+      "subnet": "23.0.0.0/30",
+      "state": "up",
+      "type": "internal"
+    },
+    {
+      "source": 45,
+      "target": 55,
+      "subnet": "23.28.0.0/30",
+      "state": "up",
+      "type": "bgp"
+    },
+    {
+      "source": 45,
+      "target": 47,
+      "subnet": "23.24.0.0/30",
+      "state": "up",
+      "type": "bgp"
+    },
+    {
+      "source": 47,
+      "target": 48,
+      "subnet": "24.0.0.0/30",
+      "state": "up",
+      "type": "internal"
+    },
+    {
+      "source": 47,
+      "target": 59,
+      "subnet": "24.30.0.0/30",
+      "state": "up",
+      "type": "bgp"
+    },
+    {
+      "source": 49,
+      "target": 50,
+      "subnet": "25.0.0.0/30",
+      "state": "up",
+      "type": "internal"
+    },
+    {
+      "source": 49,
+      "target": 51,
+      "subnet": "25.26.0.0/30",
+      "state": "up",
+      "type": "bgp"
+    },
+    {
+      "source": 51,
+      "target": 52,
+      "subnet": "26.0.0.0/30",
+      "state": "up",
+      "type": "internal"
+    },
+    {
+      "source": 53,
+      "target": 54,
+      "subnet": "27.0.0.0/30",
+      "state": "up",
+      "type": "internal"
+    },
+    {
+      "source": 53,
+      "target": 55,
+      "subnet": "27.28.0.0/30",
+      "state": "up",
+      "type": "bgp"
+    },
+    {
+      "source": 55,
+      "target": 56,
+      "subnet": "28.0.0.0/30",
+      "state": "up",
+      "type": "internal"
+    },
+    {
+      "source": 55,
+      "target": 57,
+      "subnet": "28.29.0.0/30",
+      "state": "up",
+      "type": "bgp"
+    },
+    {
+      "source": 57,
+      "target": 58,
+      "subnet": "29.0.0.0/30",
+      "state": "up",
+      "type": "internal"
+    },
+    {
+      "source": 59,
+      "target": 60,
+      "subnet": "30.0.0.0/30",
+      "state": "up",
+      "type": "internal"
+    },
+    {
+      "source": 61,
+      "target": 62,
+      "subnet": "31.0.0.0/30",
+      "state": "up",
+      "type": "internal"
+    },
+    {
+      "source": 61,
+      "target": 77,
+      "subnet": "31.39.0.0/30",
+      "state": "up",
+      "type": "bgp"
+    },
+    {
+      "source": 63,
+      "target": 64,
+      "subnet": "32.0.0.0/30",
+      "state": "up",
+      "type": "internal"
+    },
+    {
+      "source": 65,
+      "target": 66,
+      "subnet": "33.0.0.0/30",
+      "state": "up",
+      "type": "internal"
+    },
+    {
+      "source": 65,
+      "target": 67,
+      "subnet": "33.34.0.0/30",
+      "state": "up",
+      "type": "bgp"
+    },
+    {
+      "source": 67,
+      "target": 68,
+      "subnet": "34.0.0.0/30",
+      "state": "up",
+      "type": "internal"
+    },
+    {
+      "source": 69,
+      "target": 70,
+      "subnet": "35.0.0.0/30",
+      "state": "up",
+      "type": "internal"
+    },
+    {
+      "source": 69,
+      "target": 71,
+      "subnet": "35.36.0.0/30",
+      "state": "up",
+      "type": "bgp"
+    },
+    {
+      "source": 71,
+      "target": 72,
+      "subnet": "36.0.0.0/30",
+      "state": "up",
+      "type": "internal"
+    },
+    {
+      "source": 71,
+      "target": 73,
+      "subnet": "36.37.0.0/30",
+      "state": "up",
+      "type": "bgp"
+    },
+    {
+      "source": 73,
+      "target": 74,
+      "subnet": "37.0.0.0/30",
+      "state": "up",
+      "type": "internal"
+    },
+    {
+      "source": 73,
+      "target": 75,
+      "subnet": "37.38.0.0/30",
+      "state": "up",
+      "type": "bgp"
+    },
+    {
+      "source": 75,
+      "target": 76,
+      "subnet": "38.0.0.0/30",
+      "state": "up",
+      "type": "internal"
+    },
+    {
+      "source": 75,
+      "target": 77,
+      "subnet": "38.39.0.0/30",
+      "state": "up",
+      "type": "bgp"
+    },
+    {
+      "source": 77,
+      "target": 78,
+      "subnet": "39.0.0.0/30",
+      "state": "up",
+      "type": "internal"
+    }
+  ],
+  "lab": [
+    {
+      "id": 1,
+      "name": "surfnet_nl",
+      "asn": 1103,
+      "prefix": "1.0.0.0/16",
+      "v6prefix": "0:1::/64",
+      "hostMask": "0.0.255.255",
+      "subnets": [
+        "1.0.0.0/30"
+      ],
+      "v6subnets": [
+        "0:1::/64"
+      ],
+      "igp": "isis",
+      "bgp": true,
+      "extProp": "ibgp",
+      "edgeDevicesList": [
+        "surfnet_nlr1"
+      ],
+      "devices": [
+        {
+          "name": "surfnet_nlr1",
+          "type": "router",
+          "interfaces": [
+            {
+              "number": 0,
+              "domain": "surfnet_nldom1",
+              "subnet": "1.0.0.0/30",
+              "ip": "1.0.0.1/30",
+              "v6ip": "0:1::1/64",
+              "v6subnet": "0:1::/64",
+              "type": "internal"
+            },
+            {
+              "number": 1,
+              "domain": "net1net34bgp",
+              "subnet": "1.34.0.0/30",
+              "ip": "1.34.0.1/30",
+              "v6subnet": "0:0:1:22::/64",
+              "v6ip": "0:0:1:22::1/64",
+              "type": "bgp"
+            },
+            {
+              "number": 2,
+              "domain": "net1net6bgp",
+              "subnet": "1.6.0.0/30",
+              "ip": "1.6.0.1/30",
+              "v6subnet": "0:0:1:6::/64",
+              "v6ip": "0:0:1:6::1/64",
+              "type": "bgp"
+            },
+            {
+              "number": 3,
+              "domain": "net1net3bgp",
+              "subnet": "1.3.0.0/30",
+              "ip": "1.3.0.1/30",
+              "v6subnet": "0:0:1:3::/64",
+              "v6ip": "0:0:1:3::1/64",
+              "type": "bgp"
+            }
+          ],
+          "loopback": "1.0.255.255",
+          "v6loopback": "0:1:ffff:ffff::1",
+          "nsap": "49.0001.0010.0025.5255.00",
+          "neighbors": [
+            {
+              "remote-id": 34,
+              "remote-name": "janet_gb",
+              "remote-asn": 786,
+              "remote-ip": "1.34.0.2/30",
+              "remote-v6-ip": "0:0:1:22::2/64",
+              "remote-prefix": "34.0.0.0/16",
+              "remote-v6-prefix": "0:34::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            },
+            {
+              "remote-id": 6,
+              "remote-name": "dfn_de",
+              "remote-asn": 680,
+              "remote-ip": "1.6.0.2/30",
+              "remote-v6-ip": "0:0:1:6::2/64",
+              "remote-prefix": "6.0.0.0/16",
+              "remote-v6-prefix": "0:6::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            },
+            {
+              "remote-id": 3,
+              "remote-name": "belnet_be",
+              "remote-asn": 2611,
+              "remote-ip": "1.3.0.2/30",
+              "remote-v6-ip": "0:0:1:3::2/64",
+              "remote-prefix": "3.0.0.0/16",
+              "remote-v6-prefix": "0:3::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            }
+          ]
+        },
+        {
+          "name": "surfnet_nlr2",
+          "type": "router",
+          "interfaces": [
+            {
+              "number": 0,
+              "domain": "surfnet_nldom1",
+              "subnet": "1.0.0.0/30",
+              "ip": "1.0.0.2/30",
+              "v6ip": "0:1::2/64",
+              "v6subnet": "0:1::/64",
+              "type": "internal"
+            }
+          ],
+          "loopback": "1.0.255.254",
+          "v6loopback": "0:1:ffff:ffff::2",
+          "nsap": "49.0001.0010.0025.5254.00"
+        }
+      ],
+      "pullData": true,
+      "ixpConnections": {
+        "ixpPeers": [],
+        "ixpCustomers": [],
+        "ixpProviders": [],
+        "ixpNoRelationship": []
+      },
+      "routingSuite": "kathara/frr",
+      "extASes": [
+        "786",
+        "680",
+        "2611"
+      ],
+      "wazuhServerIP": "",
+      "ci_metric": 94
+    },
+    {
+      "id": 2,
+      "name": "rash_al",
+      "asn": 57961,
+      "prefix": "2.0.0.0/16",
+      "v6prefix": "0:2::/64",
+      "hostMask": "0.0.255.255",
+      "subnets": [
+        "2.0.0.0/30"
+      ],
+      "v6subnets": [
+        "0:2::/64"
+      ],
+      "igp": "isis",
+      "bgp": true,
+      "extProp": "ibgp",
+      "edgeDevicesList": [
+        "rash_alr1"
+      ],
+      "devices": [
+        {
+          "name": "rash_alr1",
+          "type": "router",
+          "interfaces": [
+            {
+              "number": 0,
+              "domain": "rash_aldom1",
+              "subnet": "2.0.0.0/30",
+              "ip": "2.0.0.1/30",
+              "v6ip": "0:2::1/64",
+              "v6subnet": "0:2::/64",
+              "type": "internal"
+            },
+            {
+              "number": 1,
+              "domain": "net2net11bgp",
+              "subnet": "2.11.0.0/30",
+              "ip": "2.11.0.1/30",
+              "v6subnet": "0:0:2:b::/64",
+              "v6ip": "0:0:2:b::1/64",
+              "type": "bgp"
+            },
+            {
+              "number": 2,
+              "domain": "net2net17bgp",
+              "subnet": "2.17.0.0/30",
+              "ip": "2.17.0.1/30",
+              "v6subnet": "0:0:2:11::/64",
+              "v6ip": "0:0:2:11::1/64",
+              "type": "bgp"
+            },
+            {
+              "number": 3,
+              "domain": "net2net22bgp",
+              "subnet": "2.22.0.0/30",
+              "ip": "2.22.0.1/30",
+              "v6subnet": "0:0:2:16::/64",
+              "v6ip": "0:0:2:16::1/64",
+              "type": "bgp"
+            },
+            {
+              "number": 4,
+              "domain": "net2net14bgp",
+              "subnet": "2.14.0.0/30",
+              "ip": "2.14.0.1/30",
+              "v6subnet": "0:0:2:e::/64",
+              "v6ip": "0:0:2:e::1/64",
+              "type": "bgp"
+            }
+          ],
+          "loopback": "2.0.255.255",
+          "v6loopback": "0:2:ffff:ffff::1",
+          "nsap": "49.0001.0020.0025.5255.00",
+          "neighbors": [
+            {
+              "remote-id": 11,
+              "remote-name": "garr_it",
+              "remote-asn": 137,
+              "remote-ip": "2.11.0.2/30",
+              "remote-v6-ip": "0:0:2:b::2/64",
+              "remote-prefix": "11.0.0.0/16",
+              "remote-v6-prefix": "0:11::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            },
+            {
+              "remote-id": 17,
+              "remote-name": "grnet_gr",
+              "remote-asn": 5408,
+              "remote-ip": "2.17.0.2/30",
+              "remote-v6-ip": "0:0:2:11::2/64",
+              "remote-prefix": "17.0.0.0/16",
+              "remote-v6-prefix": "0:17::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            },
+            {
+              "remote-id": 22,
+              "remote-name": "mren_me",
+              "remote-asn": 40981,
+              "remote-ip": "2.22.0.2/30",
+              "remote-v6-ip": "0:0:2:16::2/64",
+              "remote-prefix": "22.0.0.0/16",
+              "remote-v6-prefix": "0:22::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            },
+            {
+              "remote-id": 14,
+              "remote-name": "unicom_bg",
+              "remote-asn": 6802,
+              "remote-ip": "2.14.0.2/30",
+              "remote-v6-ip": "0:0:2:e::2/64",
+              "remote-prefix": "14.0.0.0/16",
+              "remote-v6-prefix": "0:14::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            }
+          ]
+        },
+        {
+          "name": "rash_alr2",
+          "type": "router",
+          "interfaces": [
+            {
+              "number": 0,
+              "domain": "rash_aldom1",
+              "subnet": "2.0.0.0/30",
+              "ip": "2.0.0.2/30",
+              "v6ip": "0:2::2/64",
+              "v6subnet": "0:2::/64",
+              "type": "internal"
+            }
+          ],
+          "loopback": "2.0.255.254",
+          "v6loopback": "0:2:ffff:ffff::2",
+          "nsap": "49.0001.0020.0025.5254.00"
+        }
+      ],
+      "pullData": true,
+      "ixpConnections": {
+        "ixpPeers": [],
+        "ixpCustomers": [],
+        "ixpProviders": [],
+        "ixpNoRelationship": []
+      },
+      "routingSuite": "kathara/frr",
+      "extASes": [
+        "137",
+        "5408",
+        "40981",
+        "6802"
+      ],
+      "wazuhServerIP": "",
+      "ci_metric": 1000
+    },
+    {
+      "id": 3,
+      "name": "belnet_be",
+      "asn": 2611,
+      "prefix": "3.0.0.0/16",
+      "v6prefix": "0:3::/64",
+      "hostMask": "0.0.255.255",
+      "subnets": [
+        "3.0.0.0/30"
+      ],
+      "v6subnets": [
+        "0:3::/64"
+      ],
+      "igp": "isis",
+      "bgp": true,
+      "extProp": "ibgp",
+      "edgeDevicesList": [
+        "belnet_ber1"
+      ],
+      "devices": [
+        {
+          "name": "belnet_ber1",
+          "type": "router",
+          "interfaces": [
+            {
+              "number": 0,
+              "domain": "belnet_bedom1",
+              "subnet": "3.0.0.0/30",
+              "ip": "3.0.0.1/30",
+              "v6ip": "0:3::1/64",
+              "v6subnet": "0:3::/64",
+              "type": "internal"
+            },
+            {
+              "number": 1,
+              "domain": "net3net9bgp",
+              "subnet": "3.9.0.0/30",
+              "ip": "3.9.0.1/30",
+              "v6subnet": "0:0:3:9::/64",
+              "v6ip": "0:0:3:9::1/64",
+              "type": "bgp"
+            },
+            {
+              "number": 2,
+              "domain": "net3net8bgp",
+              "subnet": "3.8.0.0/30",
+              "ip": "3.8.0.1/30",
+              "v6subnet": "0:0:3:8::/64",
+              "v6ip": "0:0:3:8::1/64",
+              "type": "bgp"
+            },
+            {
+              "number": 3,
+              "domain": "net1net3bgp",
+              "subnet": "1.3.0.0/30",
+              "ip": "1.3.0.2/30",
+              "v6subnet": "0:0:1:3::/64",
+              "v6ip": "0:0:1:3::2/64",
+              "type": "bgp"
+            }
+          ],
+          "loopback": "3.0.255.255",
+          "v6loopback": "0:3:ffff:ffff::1",
+          "nsap": "49.0001.0030.0025.5255.00",
+          "neighbors": [
+            {
+              "remote-id": 9,
+              "remote-name": "renater_fr",
+              "remote-asn": 2200,
+              "remote-ip": "3.9.0.2/30",
+              "remote-v6-ip": "0:0:3:9::2/64",
+              "remote-prefix": "9.0.0.0/16",
+              "remote-v6-prefix": "0:9::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            },
+            {
+              "remote-id": 8,
+              "remote-name": "restena_lu",
+              "remote-asn": 2602,
+              "remote-ip": "3.8.0.2/30",
+              "remote-v6-ip": "0:0:3:8::2/64",
+              "remote-prefix": "8.0.0.0/16",
+              "remote-v6-prefix": "0:8::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            },
+            {
+              "remote-id": 1,
+              "remote-name": "surfnet_nl",
+              "remote-asn": 1103,
+              "remote-ip": "1.3.0.1/30",
+              "remote-v6-ip": "0:0:1:3::1/64",
+              "remote-prefix": "1.0.0.0/16",
+              "remote-v6-prefix": "0:1::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            }
+          ]
+        },
+        {
+          "name": "belnet_ber2",
+          "type": "router",
+          "interfaces": [
+            {
+              "number": 0,
+              "domain": "belnet_bedom1",
+              "subnet": "3.0.0.0/30",
+              "ip": "3.0.0.2/30",
+              "v6ip": "0:3::2/64",
+              "v6subnet": "0:3::/64",
+              "type": "internal"
+            }
+          ],
+          "loopback": "3.0.255.254",
+          "v6loopback": "0:3:ffff:ffff::2",
+          "nsap": "49.0001.0030.0025.5254.00"
+        }
+      ],
+      "pullData": true,
+      "ixpConnections": {
+        "ixpPeers": [],
+        "ixpCustomers": [],
+        "ixpProviders": [],
+        "ixpNoRelationship": []
+      },
+      "routingSuite": "kathara/frr",
+      "extASes": [
+        "2200",
+        "2602",
+        "1103"
+      ],
+      "wazuhServerIP": "",
+      "ci_metric": 74
+    },
+    {
+      "id": 4,
+      "name": "fsknet_dk",
+      "asn": 1835,
+      "prefix": "4.0.0.0/16",
+      "v6prefix": "0:4::/64",
+      "hostMask": "0.0.255.255",
+      "subnets": [
+        "4.0.0.0/30"
+      ],
+      "v6subnets": [
+        "0:4::/64"
+      ],
+      "igp": "isis",
+      "bgp": true,
+      "extProp": "ibgp",
+      "edgeDevicesList": [
+        "fsknet_dkr1"
+      ],
+      "devices": [
+        {
+          "name": "fsknet_dkr1",
+          "type": "router",
+          "interfaces": [
+            {
+              "number": 0,
+              "domain": "fsknet_dkdom1",
+              "subnet": "4.0.0.0/30",
+              "ip": "4.0.0.1/30",
+              "v6ip": "0:4::1/64",
+              "v6subnet": "0:4::/64",
+              "type": "internal"
+            },
+            {
+              "number": 1,
+              "domain": "net4net35bgp",
+              "subnet": "4.35.0.0/30",
+              "ip": "4.35.0.1/30",
+              "v6subnet": "0:0:4:23::/64",
+              "v6ip": "0:0:4:23::1/64",
+              "type": "bgp"
+            },
+            {
+              "number": 2,
+              "domain": "net4net32bgp",
+              "subnet": "4.32.0.0/30",
+              "ip": "4.32.0.1/30",
+              "v6subnet": "0:0:4:20::/64",
+              "v6ip": "0:0:4:20::1/64",
+              "type": "bgp"
+            },
+            {
+              "number": 3,
+              "domain": "net4net37bgp",
+              "subnet": "4.37.0.0/30",
+              "ip": "4.37.0.1/30",
+              "v6subnet": "0:0:4:25::/64",
+              "v6ip": "0:0:4:25::1/64",
+              "type": "bgp"
+            },
+            {
+              "number": 4,
+              "domain": "net4net6bgp",
+              "subnet": "4.6.0.0/30",
+              "ip": "4.6.0.1/30",
+              "v6subnet": "0:0:4:6::/64",
+              "v6ip": "0:0:4:6::1/64",
+              "type": "bgp"
+            }
+          ],
+          "loopback": "4.0.255.255",
+          "v6loopback": "0:4:ffff:ffff::1",
+          "nsap": "49.0001.0040.0025.5255.00",
+          "neighbors": [
+            {
+              "remote-id": 35,
+              "remote-name": "uninett_no",
+              "remote-asn": 224,
+              "remote-ip": "4.35.0.2/30",
+              "remote-v6-ip": "0:0:4:23::2/64",
+              "remote-prefix": "35.0.0.0/16",
+              "remote-v6-prefix": "0:35::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            },
+            {
+              "remote-id": 32,
+              "remote-name": "rhnet_is",
+              "remote-asn": 15474,
+              "remote-ip": "4.32.0.2/30",
+              "remote-v6-ip": "0:0:4:20::2/64",
+              "remote-prefix": "32.0.0.0/16",
+              "remote-v6-prefix": "0:32::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            },
+            {
+              "remote-id": 37,
+              "remote-name": "funet_fi",
+              "remote-asn": 1741,
+              "remote-ip": "4.37.0.2/30",
+              "remote-v6-ip": "0:0:4:25::2/64",
+              "remote-prefix": "37.0.0.0/16",
+              "remote-v6-prefix": "0:37::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            },
+            {
+              "remote-id": 6,
+              "remote-name": "dfn_de",
+              "remote-asn": 680,
+              "remote-ip": "4.6.0.2/30",
+              "remote-v6-ip": "0:0:4:6::2/64",
+              "remote-prefix": "6.0.0.0/16",
+              "remote-v6-prefix": "0:6::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            }
+          ]
+        },
+        {
+          "name": "fsknet_dkr2",
+          "type": "router",
+          "interfaces": [
+            {
+              "number": 0,
+              "domain": "fsknet_dkdom1",
+              "subnet": "4.0.0.0/30",
+              "ip": "4.0.0.2/30",
+              "v6ip": "0:4::2/64",
+              "v6subnet": "0:4::/64",
+              "type": "internal"
+            }
+          ],
+          "loopback": "4.0.255.254",
+          "v6loopback": "0:4:ffff:ffff::2",
+          "nsap": "49.0001.0040.0025.5254.00"
+        }
+      ],
+      "pullData": true,
+      "ixpConnections": {
+        "ixpPeers": [],
+        "ixpCustomers": [],
+        "ixpProviders": [],
+        "ixpNoRelationship": []
+      },
+      "routingSuite": "kathara/frr",
+      "extASes": [
+        "224",
+        "15474",
+        "1741",
+        "680"
+      ],
+      "wazuhServerIP": "",
+      "ci_metric": 89
+    },
+    {
+      "id": 5,
+      "name": "pozman_pl",
+      "asn": 9112,
+      "prefix": "5.0.0.0/16",
+      "v6prefix": "0:5::/64",
+      "hostMask": "0.0.255.255",
+      "subnets": [
+        "5.0.0.0/30"
+      ],
+      "v6subnets": [
+        "0:5::/64"
+      ],
+      "igp": "isis",
+      "bgp": true,
+      "extProp": "ibgp",
+      "edgeDevicesList": [
+        "pozman_plr1"
+      ],
+      "devices": [
+        {
+          "name": "pozman_plr1",
+          "type": "router",
+          "interfaces": [
+            {
+              "number": 0,
+              "domain": "pozman_pldom1",
+              "subnet": "5.0.0.0/30",
+              "ip": "5.0.0.1/30",
+              "v6ip": "0:5::1/64",
+              "v6subnet": "0:5::/64",
+              "type": "internal"
+            },
+            {
+              "number": 1,
+              "domain": "net5net12bgp",
+              "subnet": "5.12.0.0/30",
+              "ip": "5.12.0.1/30",
+              "v6subnet": "0:0:5:c::/64",
+              "v6ip": "0:0:5:c::1/64",
+              "type": "bgp"
+            },
+            {
+              "number": 2,
+              "domain": "net5net6bgp",
+              "subnet": "5.6.0.0/30",
+              "ip": "5.6.0.1/30",
+              "v6subnet": "0:0:5:6::/64",
+              "v6ip": "0:0:5:6::1/64",
+              "type": "bgp"
+            },
+            {
+              "number": 3,
+              "domain": "net5net7bgp",
+              "subnet": "5.7.0.0/30",
+              "ip": "5.7.0.1/30",
+              "v6subnet": "0:0:5:7::/64",
+              "v6ip": "0:0:5:7::1/64",
+              "type": "bgp"
+            },
+            {
+              "number": 4,
+              "domain": "net5net31bgp",
+              "subnet": "5.31.0.0/30",
+              "ip": "5.31.0.1/30",
+              "v6subnet": "0:0:5:1f::/64",
+              "v6ip": "0:0:5:1f::1/64",
+              "type": "bgp"
+            }
+          ],
+          "loopback": "5.0.255.255",
+          "v6loopback": "0:5:ffff:ffff::1",
+          "nsap": "49.0001.0050.0025.5255.00",
+          "neighbors": [
+            {
+              "remote-id": 12,
+              "remote-name": "uran_ua",
+              "remote-asn": 12687,
+              "remote-ip": "5.12.0.2/30",
+              "remote-v6-ip": "0:0:5:c::2/64",
+              "remote-prefix": "12.0.0.0/16",
+              "remote-v6-prefix": "0:12::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            },
+            {
+              "remote-id": 6,
+              "remote-name": "dfn_de",
+              "remote-asn": 680,
+              "remote-ip": "5.6.0.2/30",
+              "remote-v6-ip": "0:0:5:6::2/64",
+              "remote-prefix": "6.0.0.0/16",
+              "remote-v6-prefix": "0:6::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            },
+            {
+              "remote-id": 7,
+              "remote-name": "cesnet2_cz",
+              "remote-asn": 2852,
+              "remote-ip": "5.7.0.2/30",
+              "remote-v6-ip": "0:0:5:7::2/64",
+              "remote-prefix": "7.0.0.0/16",
+              "remote-v6-prefix": "0:7::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            },
+            {
+              "remote-id": 31,
+              "remote-name": "litnet_lt",
+              "remote-asn": 2847,
+              "remote-ip": "5.31.0.2/30",
+              "remote-v6-ip": "0:0:5:1f::2/64",
+              "remote-prefix": "31.0.0.0/16",
+              "remote-v6-prefix": "0:31::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            }
+          ]
+        },
+        {
+          "name": "pozman_plr2",
+          "type": "router",
+          "interfaces": [
+            {
+              "number": 0,
+              "domain": "pozman_pldom1",
+              "subnet": "5.0.0.0/30",
+              "ip": "5.0.0.2/30",
+              "v6ip": "0:5::2/64",
+              "v6subnet": "0:5::/64",
+              "type": "internal"
+            }
+          ],
+          "loopback": "5.0.255.254",
+          "v6loopback": "0:5:ffff:ffff::2",
+          "nsap": "49.0001.0050.0025.5254.00"
+        }
+      ],
+      "pullData": true,
+      "ixpConnections": {
+        "ixpPeers": [],
+        "ixpCustomers": [],
+        "ixpProviders": [],
+        "ixpNoRelationship": []
+      },
+      "routingSuite": "kathara/frr",
+      "extASes": [
+        "12687",
+        "680",
+        "2852",
+        "2847"
+      ],
+      "wazuhServerIP": "",
+      "ci_metric": 551
+    },
+    {
+      "id": 6,
+      "name": "dfn_de",
+      "asn": 680,
+      "prefix": "6.0.0.0/16",
+      "v6prefix": "0:6::/64",
+      "hostMask": "0.0.255.255",
+      "subnets": [
+        "6.0.0.0/30"
+      ],
+      "v6subnets": [
+        "0:6::/64"
+      ],
+      "igp": "isis",
+      "bgp": true,
+      "extProp": "ibgp",
+      "edgeDevicesList": [
+        "dfn_der1"
+      ],
+      "devices": [
+        {
+          "name": "dfn_der1",
+          "type": "router",
+          "interfaces": [
+            {
+              "number": 0,
+              "domain": "dfn_dedom1",
+              "subnet": "6.0.0.0/30",
+              "ip": "6.0.0.1/30",
+              "v6ip": "0:6::1/64",
+              "v6subnet": "0:6::/64",
+              "type": "internal"
+            },
+            {
+              "number": 1,
+              "domain": "net6net10bgp",
+              "subnet": "6.10.0.0/30",
+              "ip": "6.10.0.1/30",
+              "v6subnet": "0:0:6:a::/64",
+              "v6ip": "0:0:6:a::1/64",
+              "type": "bgp"
+            },
+            {
+              "number": 2,
+              "domain": "net6net8bgp",
+              "subnet": "6.8.0.0/30",
+              "ip": "6.8.0.1/30",
+              "v6subnet": "0:0:6:8::/64",
+              "v6ip": "0:0:6:8::1/64",
+              "type": "bgp"
+            },
+            {
+              "number": 3,
+              "domain": "net6net7bgp",
+              "subnet": "6.7.0.0/30",
+              "ip": "6.7.0.1/30",
+              "v6subnet": "0:0:6:7::/64",
+              "v6ip": "0:0:6:7::1/64",
+              "type": "bgp"
+            },
+            {
+              "number": 4,
+              "domain": "net1net6bgp",
+              "subnet": "1.6.0.0/30",
+              "ip": "1.6.0.2/30",
+              "v6subnet": "0:0:1:6::/64",
+              "v6ip": "0:0:1:6::2/64",
+              "type": "bgp"
+            },
+            {
+              "number": 5,
+              "domain": "net4net6bgp",
+              "subnet": "4.6.0.0/30",
+              "ip": "4.6.0.2/30",
+              "v6subnet": "0:0:4:6::/64",
+              "v6ip": "0:0:4:6::2/64",
+              "type": "bgp"
+            },
+            {
+              "number": 6,
+              "domain": "net5net6bgp",
+              "subnet": "5.6.0.0/30",
+              "ip": "5.6.0.2/30",
+              "v6subnet": "0:0:5:6::/64",
+              "v6ip": "0:0:5:6::2/64",
+              "type": "bgp"
+            }
+          ],
+          "loopback": "6.0.255.255",
+          "v6loopback": "0:6:ffff:ffff::1",
+          "nsap": "49.0001.0060.0025.5255.00",
+          "neighbors": [
+            {
+              "remote-id": 10,
+              "remote-name": "switch_ch",
+              "remote-asn": 559,
+              "remote-ip": "6.10.0.2/30",
+              "remote-v6-ip": "0:0:6:a::2/64",
+              "remote-prefix": "10.0.0.0/16",
+              "remote-v6-prefix": "0:10::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            },
+            {
+              "remote-id": 8,
+              "remote-name": "restena_lu",
+              "remote-asn": 2602,
+              "remote-ip": "6.8.0.2/30",
+              "remote-v6-ip": "0:0:6:8::2/64",
+              "remote-prefix": "8.0.0.0/16",
+              "remote-v6-prefix": "0:8::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            },
+            {
+              "remote-id": 7,
+              "remote-name": "cesnet2_cz",
+              "remote-asn": 2852,
+              "remote-ip": "6.7.0.2/30",
+              "remote-v6-ip": "0:0:6:7::2/64",
+              "remote-prefix": "7.0.0.0/16",
+              "remote-v6-prefix": "0:7::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            },
+            {
+              "remote-id": 1,
+              "remote-name": "surfnet_nl",
+              "remote-asn": 1103,
+              "remote-ip": "1.6.0.1/30",
+              "remote-v6-ip": "0:0:1:6::1/64",
+              "remote-prefix": "1.0.0.0/16",
+              "remote-v6-prefix": "0:1::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            },
+            {
+              "remote-id": 4,
+              "remote-name": "fsknet_dk",
+              "remote-asn": 1835,
+              "remote-ip": "4.6.0.1/30",
+              "remote-v6-ip": "0:0:4:6::1/64",
+              "remote-prefix": "4.0.0.0/16",
+              "remote-v6-prefix": "0:4::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            },
+            {
+              "remote-id": 5,
+              "remote-name": "pozman_pl",
+              "remote-asn": 9112,
+              "remote-ip": "5.6.0.1/30",
+              "remote-v6-ip": "0:0:5:6::1/64",
+              "remote-prefix": "5.0.0.0/16",
+              "remote-v6-prefix": "0:5::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            }
+          ]
+        },
+        {
+          "name": "dfn_der2",
+          "type": "router",
+          "interfaces": [
+            {
+              "number": 0,
+              "domain": "dfn_dedom1",
+              "subnet": "6.0.0.0/30",
+              "ip": "6.0.0.2/30",
+              "v6ip": "0:6::2/64",
+              "v6subnet": "0:6::/64",
+              "type": "internal"
+            }
+          ],
+          "loopback": "6.0.255.254",
+          "v6loopback": "0:6:ffff:ffff::2",
+          "nsap": "49.0001.0060.0025.5254.00"
+        }
+      ],
+      "pullData": true,
+      "ixpConnections": {
+        "ixpPeers": [],
+        "ixpCustomers": [],
+        "ixpProviders": [],
+        "ixpNoRelationship": []
+      },
+      "routingSuite": "kathara/frr",
+      "extASes": [
+        "559",
+        "2602",
+        "2852",
+        "1103",
+        "1835",
+        "9112"
+      ],
+      "wazuhServerIP": "",
+      "ci_metric": 194
+    },
+    {
+      "id": 7,
+      "name": "cesnet2_cz",
+      "asn": 2852,
+      "prefix": "7.0.0.0/16",
+      "v6prefix": "0:7::/64",
+      "hostMask": "0.0.255.255",
+      "subnets": [
+        "7.0.0.0/30"
+      ],
+      "v6subnets": [
+        "0:7::/64"
+      ],
+      "igp": "isis",
+      "bgp": true,
+      "extProp": "ibgp",
+      "edgeDevicesList": [
+        "cesnet2_czr1"
+      ],
+      "devices": [
+        {
+          "name": "cesnet2_czr1",
+          "type": "router",
+          "interfaces": [
+            {
+              "number": 0,
+              "domain": "cesnet2_czdom1",
+              "subnet": "7.0.0.0/30",
+              "ip": "7.0.0.1/30",
+              "v6ip": "0:7::1/64",
+              "v6subnet": "0:7::/64",
+              "type": "internal"
+            },
+            {
+              "number": 1,
+              "domain": "net5net7bgp",
+              "subnet": "5.7.0.0/30",
+              "ip": "5.7.0.2/30",
+              "v6subnet": "0:0:5:7::/64",
+              "v6ip": "0:0:5:7::2/64",
+              "type": "bgp"
+            },
+            {
+              "number": 2,
+              "domain": "net6net7bgp",
+              "subnet": "6.7.0.0/30",
+              "ip": "6.7.0.2/30",
+              "v6subnet": "0:0:6:7::/64",
+              "v6ip": "0:0:6:7::2/64",
+              "type": "bgp"
+            }
+          ],
+          "loopback": "7.0.255.255",
+          "v6loopback": "0:7:ffff:ffff::1",
+          "nsap": "49.0001.0070.0025.5255.00",
+          "neighbors": [
+            {
+              "remote-id": 5,
+              "remote-name": "pozman_pl",
+              "remote-asn": 9112,
+              "remote-ip": "5.7.0.1/30",
+              "remote-v6-ip": "0:0:5:7::1/64",
+              "remote-prefix": "5.0.0.0/16",
+              "remote-v6-prefix": "0:5::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            },
+            {
+              "remote-id": 6,
+              "remote-name": "dfn_de",
+              "remote-asn": 680,
+              "remote-ip": "6.7.0.1/30",
+              "remote-v6-ip": "0:0:6:7::1/64",
+              "remote-prefix": "6.0.0.0/16",
+              "remote-v6-prefix": "0:6::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            }
+          ]
+        },
+        {
+          "name": "cesnet2_czr2",
+          "type": "router",
+          "interfaces": [
+            {
+              "number": 0,
+              "domain": "cesnet2_czdom1",
+              "subnet": "7.0.0.0/30",
+              "ip": "7.0.0.2/30",
+              "v6ip": "0:7::2/64",
+              "v6subnet": "0:7::/64",
+              "type": "internal"
+            }
+          ],
+          "loopback": "7.0.255.254",
+          "v6loopback": "0:7:ffff:ffff::2",
+          "nsap": "49.0001.0070.0025.5254.00"
+        }
+      ],
+      "pullData": true,
+      "ixpConnections": {
+        "ixpPeers": [],
+        "ixpCustomers": [],
+        "ixpProviders": [],
+        "ixpNoRelationship": []
+      },
+      "routingSuite": "kathara/frr",
+      "extASes": [
+        "9112",
+        "680"
+      ],
+      "wazuhServerIP": "",
+      "ci_metric": 392
+    },
+    {
+      "id": 8,
+      "name": "restena_lu",
+      "asn": 2602,
+      "prefix": "8.0.0.0/16",
+      "v6prefix": "0:8::/64",
+      "hostMask": "0.0.255.255",
+      "subnets": [
+        "8.0.0.0/30"
+      ],
+      "v6subnets": [
+        "0:8::/64"
+      ],
+      "igp": "isis",
+      "bgp": true,
+      "extProp": "ibgp",
+      "edgeDevicesList": [
+        "restena_lur1"
+      ],
+      "devices": [
+        {
+          "name": "restena_lur1",
+          "type": "router",
+          "interfaces": [
+            {
+              "number": 0,
+              "domain": "restena_ludom1",
+              "subnet": "8.0.0.0/30",
+              "ip": "8.0.0.1/30",
+              "v6ip": "0:8::1/64",
+              "v6subnet": "0:8::/64",
+              "type": "internal"
+            },
+            {
+              "number": 1,
+              "domain": "net3net8bgp",
+              "subnet": "3.8.0.0/30",
+              "ip": "3.8.0.2/30",
+              "v6subnet": "0:0:3:8::/64",
+              "v6ip": "0:0:3:8::2/64",
+              "type": "bgp"
+            },
+            {
+              "number": 2,
+              "domain": "net6net8bgp",
+              "subnet": "6.8.0.0/30",
+              "ip": "6.8.0.2/30",
+              "v6subnet": "0:0:6:8::/64",
+              "v6ip": "0:0:6:8::2/64",
+              "type": "bgp"
+            }
+          ],
+          "loopback": "8.0.255.255",
+          "v6loopback": "0:8:ffff:ffff::1",
+          "nsap": "49.0001.0080.0025.5255.00",
+          "neighbors": [
+            {
+              "remote-id": 3,
+              "remote-name": "belnet_be",
+              "remote-asn": 2611,
+              "remote-ip": "3.8.0.1/30",
+              "remote-v6-ip": "0:0:3:8::1/64",
+              "remote-prefix": "3.0.0.0/16",
+              "remote-v6-prefix": "0:3::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            },
+            {
+              "remote-id": 6,
+              "remote-name": "dfn_de",
+              "remote-asn": 680,
+              "remote-ip": "6.8.0.1/30",
+              "remote-v6-ip": "0:0:6:8::1/64",
+              "remote-prefix": "6.0.0.0/16",
+              "remote-v6-prefix": "0:6::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            }
+          ]
+        },
+        {
+          "name": "restena_lur2",
+          "type": "router",
+          "interfaces": [
+            {
+              "number": 0,
+              "domain": "restena_ludom1",
+              "subnet": "8.0.0.0/30",
+              "ip": "8.0.0.2/30",
+              "v6ip": "0:8::2/64",
+              "v6subnet": "0:8::/64",
+              "type": "internal"
+            }
+          ],
+          "loopback": "8.0.255.254",
+          "v6loopback": "0:8:ffff:ffff::2",
+          "nsap": "49.0001.0080.0025.5254.00"
+        }
+      ],
+      "pullData": true,
+      "ixpConnections": {
+        "ixpPeers": [],
+        "ixpCustomers": [],
+        "ixpProviders": [],
+        "ixpNoRelationship": []
+      },
+      "routingSuite": "kathara/frr",
+      "extASes": [
+        "2611",
+        "680"
+      ],
+      "wazuhServerIP": "",
+      "ci_metric": 149
+    },
+    {
+      "id": 9,
+      "name": "renater_fr",
+      "asn": 2200,
+      "prefix": "9.0.0.0/16",
+      "v6prefix": "0:9::/64",
+      "hostMask": "0.0.255.255",
+      "subnets": [
+        "9.0.0.0/30"
+      ],
+      "v6subnets": [
+        "0:9::/64"
+      ],
+      "igp": "isis",
+      "bgp": true,
+      "extProp": "ibgp",
+      "edgeDevicesList": [
+        "renater_frr1"
+      ],
+      "devices": [
+        {
+          "name": "renater_frr1",
+          "type": "router",
+          "interfaces": [
+            {
+              "number": 0,
+              "domain": "renater_frdom1",
+              "subnet": "9.0.0.0/30",
+              "ip": "9.0.0.1/30",
+              "v6ip": "0:9::1/64",
+              "v6subnet": "0:9::/64",
+              "type": "internal"
+            },
+            {
+              "number": 1,
+              "domain": "net9net34bgp",
+              "subnet": "9.34.0.0/30",
+              "ip": "9.34.0.1/30",
+              "v6subnet": "0:0:9:22::/64",
+              "v6ip": "0:0:9:22::1/64",
+              "type": "bgp"
+            },
+            {
+              "number": 2,
+              "domain": "net9net33bgp",
+              "subnet": "9.33.0.0/30",
+              "ip": "9.33.0.1/30",
+              "v6subnet": "0:0:9:21::/64",
+              "v6ip": "0:0:9:21::1/64",
+              "type": "bgp"
+            },
+            {
+              "number": 3,
+              "domain": "net9net10bgp",
+              "subnet": "9.10.0.0/30",
+              "ip": "9.10.0.1/30",
+              "v6subnet": "0:0:9:a::/64",
+              "v6ip": "0:0:9:a::1/64",
+              "type": "bgp"
+            },
+            {
+              "number": 4,
+              "domain": "net9net26bgp",
+              "subnet": "9.26.0.0/30",
+              "ip": "9.26.0.1/30",
+              "v6subnet": "0:0:9:1a::/64",
+              "v6ip": "0:0:9:1a::1/64",
+              "type": "bgp"
+            },
+            {
+              "number": 5,
+              "domain": "net9net18bgp",
+              "subnet": "9.18.0.0/30",
+              "ip": "9.18.0.1/30",
+              "v6subnet": "0:0:9:12::/64",
+              "v6ip": "0:0:9:12::1/64",
+              "type": "bgp"
+            },
+            {
+              "number": 6,
+              "domain": "net9net19bgp",
+              "subnet": "9.19.0.0/30",
+              "ip": "9.19.0.1/30",
+              "v6subnet": "0:0:9:13::/64",
+              "v6ip": "0:0:9:13::1/64",
+              "type": "bgp"
+            },
+            {
+              "number": 7,
+              "domain": "net9net20bgp",
+              "subnet": "9.20.0.0/30",
+              "ip": "9.20.0.1/30",
+              "v6subnet": "0:0:9:14::/64",
+              "v6ip": "0:0:9:14::1/64",
+              "type": "bgp"
+            },
+            {
+              "number": 8,
+              "domain": "net9net11bgp",
+              "subnet": "9.11.0.0/30",
+              "ip": "9.11.0.1/30",
+              "v6subnet": "0:0:9:b::/64",
+              "v6ip": "0:0:9:b::1/64",
+              "type": "bgp"
+            },
+            {
+              "number": 9,
+              "domain": "net3net9bgp",
+              "subnet": "3.9.0.0/30",
+              "ip": "3.9.0.2/30",
+              "v6subnet": "0:0:3:9::/64",
+              "v6ip": "0:0:3:9::2/64",
+              "type": "bgp"
+            }
+          ],
+          "loopback": "9.0.255.255",
+          "v6loopback": "0:9:ffff:ffff::1",
+          "nsap": "49.0001.0090.0025.5255.00",
+          "neighbors": [
+            {
+              "remote-id": 34,
+              "remote-name": "janet_gb",
+              "remote-asn": 786,
+              "remote-ip": "9.34.0.2/30",
+              "remote-v6-ip": "0:0:9:22::2/64",
+              "remote-prefix": "34.0.0.0/16",
+              "remote-v6-prefix": "0:34::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            },
+            {
+              "remote-id": 33,
+              "remote-name": "heanet_ie",
+              "remote-asn": 1213,
+              "remote-ip": "9.33.0.2/30",
+              "remote-v6-ip": "0:0:9:21::2/64",
+              "remote-prefix": "33.0.0.0/16",
+              "remote-v6-prefix": "0:33::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            },
+            {
+              "remote-id": 10,
+              "remote-name": "switch_ch",
+              "remote-asn": 559,
+              "remote-ip": "9.10.0.2/30",
+              "remote-v6-ip": "0:0:9:a::2/64",
+              "remote-prefix": "10.0.0.0/16",
+              "remote-v6-prefix": "0:10::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            },
+            {
+              "remote-id": 26,
+              "remote-name": "rediris_es",
+              "remote-asn": 766,
+              "remote-ip": "9.26.0.2/30",
+              "remote-v6-ip": "0:0:9:1a::2/64",
+              "remote-prefix": "26.0.0.0/16",
+              "remote-v6-prefix": "0:26::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            },
+            {
+              "remote-id": 18,
+              "remote-name": "cynet_cy",
+              "remote-asn": 3268,
+              "remote-ip": "9.18.0.2/30",
+              "remote-v6-ip": "0:0:9:12::2/64",
+              "remote-prefix": "18.0.0.0/16",
+              "remote-v6-prefix": "0:18::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            },
+            {
+              "remote-id": 19,
+              "remote-name": "machba_il",
+              "remote-asn": 378,
+              "remote-ip": "9.19.0.2/30",
+              "remote-v6-ip": "0:0:9:13::2/64",
+              "remote-prefix": "19.0.0.0/16",
+              "remote-v6-prefix": "0:19::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            },
+            {
+              "remote-id": 20,
+              "remote-name": "uom_mt",
+              "remote-asn": 12046,
+              "remote-ip": "9.20.0.2/30",
+              "remote-v6-ip": "0:0:9:14::2/64",
+              "remote-prefix": "20.0.0.0/16",
+              "remote-v6-prefix": "0:20::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            },
+            {
+              "remote-id": 11,
+              "remote-name": "garr_it",
+              "remote-asn": 137,
+              "remote-ip": "9.11.0.2/30",
+              "remote-v6-ip": "0:0:9:b::2/64",
+              "remote-prefix": "11.0.0.0/16",
+              "remote-v6-prefix": "0:11::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            },
+            {
+              "remote-id": 3,
+              "remote-name": "belnet_be",
+              "remote-asn": 2611,
+              "remote-ip": "3.9.0.1/30",
+              "remote-v6-ip": "0:0:3:9::1/64",
+              "remote-prefix": "3.0.0.0/16",
+              "remote-v6-prefix": "0:3::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            }
+          ]
+        },
+        {
+          "name": "renater_frr2",
+          "type": "router",
+          "interfaces": [
+            {
+              "number": 0,
+              "domain": "renater_frdom1",
+              "subnet": "9.0.0.0/30",
+              "ip": "9.0.0.2/30",
+              "v6ip": "0:9::2/64",
+              "v6subnet": "0:9::/64",
+              "type": "internal"
+            }
+          ],
+          "loopback": "9.0.255.254",
+          "v6loopback": "0:9:ffff:ffff::2",
+          "nsap": "49.0001.0090.0025.5254.00"
+        }
+      ],
+      "pullData": true,
+      "ixpConnections": {
+        "ixpPeers": [],
+        "ixpCustomers": [],
+        "ixpProviders": [],
+        "ixpNoRelationship": []
+      },
+      "routingSuite": "kathara/frr",
+      "extASes": [
+        "786",
+        "1213",
+        "559",
+        "766",
+        "3268",
+        "378",
+        "12046",
+        "137",
+        "2611"
+      ],
+      "wazuhServerIP": "",
+      "ci_metric": 27
+    },
+    {
+      "id": 10,
+      "name": "switch_ch",
+      "asn": 559,
+      "prefix": "10.0.0.0/16",
+      "v6prefix": "0:10::/64",
+      "hostMask": "0.0.255.255",
+      "subnets": [
+        "10.0.0.0/30"
+      ],
+      "v6subnets": [
+        "0:10::/64"
+      ],
+      "igp": "isis",
+      "bgp": true,
+      "extProp": "ibgp",
+      "edgeDevicesList": [
+        "switch_chr1"
+      ],
+      "devices": [
+        {
+          "name": "switch_chr1",
+          "type": "router",
+          "interfaces": [
+            {
+              "number": 0,
+              "domain": "switch_chdom1",
+              "subnet": "10.0.0.0/30",
+              "ip": "10.0.0.1/30",
+              "v6ip": "0:10::1/64",
+              "v6subnet": "0:10::/64",
+              "type": "internal"
+            },
+            {
+              "number": 1,
+              "domain": "net10net11bgp",
+              "subnet": "10.11.0.0/30",
+              "ip": "10.11.0.1/30",
+              "v6subnet": "0:0:a:b::/64",
+              "v6ip": "0:0:a:b::1/64",
+              "type": "bgp"
+            },
+            {
+              "number": 2,
+              "domain": "net6net10bgp",
+              "subnet": "6.10.0.0/30",
+              "ip": "6.10.0.2/30",
+              "v6subnet": "0:0:6:a::/64",
+              "v6ip": "0:0:6:a::2/64",
+              "type": "bgp"
+            },
+            {
+              "number": 3,
+              "domain": "net9net10bgp",
+              "subnet": "9.10.0.0/30",
+              "ip": "9.10.0.2/30",
+              "v6subnet": "0:0:9:a::/64",
+              "v6ip": "0:0:9:a::2/64",
+              "type": "bgp"
+            }
+          ],
+          "loopback": "10.0.255.255",
+          "v6loopback": "0:10:ffff:ffff::1",
+          "nsap": "49.0001.0100.0025.5255.00",
+          "neighbors": [
+            {
+              "remote-id": 11,
+              "remote-name": "garr_it",
+              "remote-asn": 137,
+              "remote-ip": "10.11.0.2/30",
+              "remote-v6-ip": "0:0:a:b::2/64",
+              "remote-prefix": "11.0.0.0/16",
+              "remote-v6-prefix": "0:11::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            },
+            {
+              "remote-id": 6,
+              "remote-name": "dfn_de",
+              "remote-asn": 680,
+              "remote-ip": "6.10.0.1/30",
+              "remote-v6-ip": "0:0:6:a::1/64",
+              "remote-prefix": "6.0.0.0/16",
+              "remote-v6-prefix": "0:6::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            },
+            {
+              "remote-id": 9,
+              "remote-name": "renater_fr",
+              "remote-asn": 2200,
+              "remote-ip": "9.10.0.1/30",
+              "remote-v6-ip": "0:0:9:a::1/64",
+              "remote-prefix": "9.0.0.0/16",
+              "remote-v6-prefix": "0:9::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            }
+          ]
+        },
+        {
+          "name": "switch_chr2",
+          "type": "router",
+          "interfaces": [
+            {
+              "number": 0,
+              "domain": "switch_chdom1",
+              "subnet": "10.0.0.0/30",
+              "ip": "10.0.0.2/30",
+              "v6ip": "0:10::2/64",
+              "v6subnet": "0:10::/64",
+              "type": "internal"
+            }
+          ],
+          "loopback": "10.0.255.254",
+          "v6loopback": "0:10:ffff:ffff::2",
+          "nsap": "49.0001.0100.0025.5254.00"
+        }
+      ],
+      "pullData": true,
+      "ixpConnections": {
+        "ixpPeers": [],
+        "ixpCustomers": [],
+        "ixpProviders": [],
+        "ixpNoRelationship": []
+      },
+      "routingSuite": "kathara/frr",
+      "extASes": [
+        "137",
+        "680",
+        "2200"
+      ],
+      "wazuhServerIP": "",
+      "ci_metric": 85
+    },
+    {
+      "id": 11,
+      "name": "garr_it",
+      "asn": 137,
+      "prefix": "11.0.0.0/16",
+      "v6prefix": "0:11::/64",
+      "hostMask": "0.0.255.255",
+      "subnets": [
+        "11.0.0.0/30"
+      ],
+      "v6subnets": [
+        "0:11::/64"
+      ],
+      "igp": "isis",
+      "bgp": true,
+      "extProp": "ibgp",
+      "edgeDevicesList": [
+        "garr_itr1"
+      ],
+      "devices": [
+        {
+          "name": "garr_itr1",
+          "type": "router",
+          "interfaces": [
+            {
+              "number": 0,
+              "domain": "garr_itdom1",
+              "subnet": "11.0.0.0/30",
+              "ip": "11.0.0.1/30",
+              "v6ip": "0:11::1/64",
+              "v6subnet": "0:11::/64",
+              "type": "internal"
+            },
+            {
+              "number": 1,
+              "domain": "net11net30bgp",
+              "subnet": "11.30.0.0/30",
+              "ip": "11.30.0.1/30",
+              "v6subnet": "0:0:b:1e::/64",
+              "v6ip": "0:0:b:1e::1/64",
+              "type": "bgp"
+            },
+            {
+              "number": 2,
+              "domain": "net11net29bgp",
+              "subnet": "11.29.0.0/30",
+              "ip": "11.29.0.1/30",
+              "v6subnet": "0:0:b:1d::/64",
+              "v6ip": "0:0:b:1d::1/64",
+              "type": "bgp"
+            },
+            {
+              "number": 3,
+              "domain": "net11net19bgp",
+              "subnet": "11.19.0.0/30",
+              "ip": "11.19.0.1/30",
+              "v6subnet": "0:0:b:13::/64",
+              "v6ip": "0:0:b:13::1/64",
+              "type": "bgp"
+            },
+            {
+              "number": 4,
+              "domain": "net11net17bgp",
+              "subnet": "11.17.0.0/30",
+              "ip": "11.17.0.1/30",
+              "v6subnet": "0:0:b:11::/64",
+              "v6ip": "0:0:b:11::1/64",
+              "type": "bgp"
+            },
+            {
+              "number": 5,
+              "domain": "net11net20bgp",
+              "subnet": "11.20.0.0/30",
+              "ip": "11.20.0.1/30",
+              "v6subnet": "0:0:b:14::/64",
+              "v6ip": "0:0:b:14::1/64",
+              "type": "bgp"
+            },
+            {
+              "number": 6,
+              "domain": "net2net11bgp",
+              "subnet": "2.11.0.0/30",
+              "ip": "2.11.0.2/30",
+              "v6subnet": "0:0:2:b::/64",
+              "v6ip": "0:0:2:b::2/64",
+              "type": "bgp"
+            },
+            {
+              "number": 7,
+              "domain": "net9net11bgp",
+              "subnet": "9.11.0.0/30",
+              "ip": "9.11.0.2/30",
+              "v6subnet": "0:0:9:b::/64",
+              "v6ip": "0:0:9:b::2/64",
+              "type": "bgp"
+            },
+            {
+              "number": 8,
+              "domain": "net10net11bgp",
+              "subnet": "10.11.0.0/30",
+              "ip": "10.11.0.2/30",
+              "v6subnet": "0:0:a:b::/64",
+              "v6ip": "0:0:a:b::2/64",
+              "type": "bgp"
+            }
+          ],
+          "loopback": "11.0.255.255",
+          "v6loopback": "0:11:ffff:ffff::1",
+          "nsap": "49.0001.0110.0025.5255.00",
+          "neighbors": [
+            {
+              "remote-id": 30,
+              "remote-name": "aconet_at",
+              "remote-asn": 1853,
+              "remote-ip": "11.30.0.2/30",
+              "remote-v6-ip": "0:0:b:1e::2/64",
+              "remote-prefix": "30.0.0.0/16",
+              "remote-v6-prefix": "0:30::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            },
+            {
+              "remote-id": 29,
+              "remote-name": "arnes_si",
+              "remote-asn": 2107,
+              "remote-ip": "11.29.0.2/30",
+              "remote-v6-ip": "0:0:b:1d::2/64",
+              "remote-prefix": "29.0.0.0/16",
+              "remote-v6-prefix": "0:29::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            },
+            {
+              "remote-id": 19,
+              "remote-name": "machba_il",
+              "remote-asn": 378,
+              "remote-ip": "11.19.0.2/30",
+              "remote-v6-ip": "0:0:b:13::2/64",
+              "remote-prefix": "19.0.0.0/16",
+              "remote-v6-prefix": "0:19::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            },
+            {
+              "remote-id": 17,
+              "remote-name": "grnet_gr",
+              "remote-asn": 5408,
+              "remote-ip": "11.17.0.2/30",
+              "remote-v6-ip": "0:0:b:11::2/64",
+              "remote-prefix": "17.0.0.0/16",
+              "remote-v6-prefix": "0:17::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            },
+            {
+              "remote-id": 20,
+              "remote-name": "uom_mt",
+              "remote-asn": 12046,
+              "remote-ip": "11.20.0.2/30",
+              "remote-v6-ip": "0:0:b:14::2/64",
+              "remote-prefix": "20.0.0.0/16",
+              "remote-v6-prefix": "0:20::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            },
+            {
+              "remote-id": 2,
+              "remote-name": "rash_al",
+              "remote-asn": 57961,
+              "remote-ip": "2.11.0.1/30",
+              "remote-v6-ip": "0:0:2:b::1/64",
+              "remote-prefix": "2.0.0.0/16",
+              "remote-v6-prefix": "0:2::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            },
+            {
+              "remote-id": 9,
+              "remote-name": "renater_fr",
+              "remote-asn": 2200,
+              "remote-ip": "9.11.0.1/30",
+              "remote-v6-ip": "0:0:9:b::1/64",
+              "remote-prefix": "9.0.0.0/16",
+              "remote-v6-prefix": "0:9::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            },
+            {
+              "remote-id": 10,
+              "remote-name": "switch_ch",
+              "remote-asn": 559,
+              "remote-ip": "10.11.0.1/30",
+              "remote-v6-ip": "0:0:a:b::1/64",
+              "remote-prefix": "10.0.0.0/16",
+              "remote-v6-prefix": "0:10::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            }
+          ]
+        },
+        {
+          "name": "garr_itr2",
+          "type": "router",
+          "interfaces": [
+            {
+              "number": 0,
+              "domain": "garr_itdom1",
+              "subnet": "11.0.0.0/30",
+              "ip": "11.0.0.2/30",
+              "v6ip": "0:11::2/64",
+              "v6subnet": "0:11::/64",
+              "type": "internal"
+            }
+          ],
+          "loopback": "11.0.255.254",
+          "v6loopback": "0:11:ffff:ffff::2",
+          "nsap": "49.0001.0110.0025.5254.00"
+        }
+      ],
+      "pullData": true,
+      "ixpConnections": {
+        "ixpPeers": [],
+        "ixpCustomers": [],
+        "ixpProviders": [],
+        "ixpNoRelationship": []
+      },
+      "routingSuite": "kathara/frr",
+      "extASes": [
+        "1853",
+        "2107",
+        "378",
+        "5408",
+        "12046",
+        "57961",
+        "2200",
+        "559"
+      ],
+      "wazuhServerIP": "",
+      "ci_metric": 183
+    },
+    {
+      "id": 12,
+      "name": "uran_ua",
+      "asn": 12687,
+      "prefix": "12.0.0.0/16",
+      "v6prefix": "0:12::/64",
+      "hostMask": "0.0.255.255",
+      "subnets": [
+        "12.0.0.0/30"
+      ],
+      "v6subnets": [
+        "0:12::/64"
+      ],
+      "igp": "isis",
+      "bgp": true,
+      "extProp": "ibgp",
+      "edgeDevicesList": [
+        "uran_uar1"
+      ],
+      "devices": [
+        {
+          "name": "uran_uar1",
+          "type": "router",
+          "interfaces": [
+            {
+              "number": 0,
+              "domain": "uran_uadom1",
+              "subnet": "12.0.0.0/30",
+              "ip": "12.0.0.1/30",
+              "v6ip": "0:12::1/64",
+              "v6subnet": "0:12::/64",
+              "type": "internal"
+            },
+            {
+              "number": 1,
+              "domain": "net12net13bgp",
+              "subnet": "12.13.0.0/30",
+              "ip": "12.13.0.1/30",
+              "v6subnet": "0:0:c:d::/64",
+              "v6ip": "0:0:c:d::1/64",
+              "type": "bgp"
+            },
+            {
+              "number": 2,
+              "domain": "net5net12bgp",
+              "subnet": "5.12.0.0/30",
+              "ip": "5.12.0.2/30",
+              "v6subnet": "0:0:5:c::/64",
+              "v6ip": "0:0:5:c::2/64",
+              "type": "bgp"
+            }
+          ],
+          "loopback": "12.0.255.255",
+          "v6loopback": "0:12:ffff:ffff::1",
+          "nsap": "49.0001.0120.0025.5255.00",
+          "neighbors": [
+            {
+              "remote-id": 13,
+              "remote-name": "renam_md",
+              "remote-asn": 9199,
+              "remote-ip": "12.13.0.2/30",
+              "remote-v6-ip": "0:0:c:d::2/64",
+              "remote-prefix": "13.0.0.0/16",
+              "remote-v6-prefix": "0:13::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            },
+            {
+              "remote-id": 5,
+              "remote-name": "pozman_pl",
+              "remote-asn": 9112,
+              "remote-ip": "5.12.0.1/30",
+              "remote-v6-ip": "0:0:5:c::1/64",
+              "remote-prefix": "5.0.0.0/16",
+              "remote-v6-prefix": "0:5::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            }
+          ]
+        },
+        {
+          "name": "uran_uar2",
+          "type": "router",
+          "interfaces": [
+            {
+              "number": 0,
+              "domain": "uran_uadom1",
+              "subnet": "12.0.0.0/30",
+              "ip": "12.0.0.2/30",
+              "v6ip": "0:12::2/64",
+              "v6subnet": "0:12::/64",
+              "type": "internal"
+            }
+          ],
+          "loopback": "12.0.255.254",
+          "v6loopback": "0:12:ffff:ffff::2",
+          "nsap": "49.0001.0120.0025.5254.00"
+        }
+      ],
+      "pullData": true,
+      "ixpConnections": {
+        "ixpPeers": [],
+        "ixpCustomers": [],
+        "ixpProviders": [],
+        "ixpNoRelationship": []
+      },
+      "routingSuite": "kathara/frr",
+      "extASes": [
+        "9199",
+        "9112"
+      ],
+      "wazuhServerIP": "",
+      "ci_metric": 1000
+    },
+    {
+      "id": 13,
+      "name": "renam_md",
+      "asn": 9199,
+      "prefix": "13.0.0.0/16",
+      "v6prefix": "0:13::/64",
+      "hostMask": "0.0.255.255",
+      "subnets": [
+        "13.0.0.0/30"
+      ],
+      "v6subnets": [
+        "0:13::/64"
+      ],
+      "igp": "isis",
+      "bgp": true,
+      "extProp": "ibgp",
+      "edgeDevicesList": [
+        "renam_mdr1"
+      ],
+      "devices": [
+        {
+          "name": "renam_mdr1",
+          "type": "router",
+          "interfaces": [
+            {
+              "number": 0,
+              "domain": "renam_mddom1",
+              "subnet": "13.0.0.0/30",
+              "ip": "13.0.0.1/30",
+              "v6ip": "0:13::1/64",
+              "v6subnet": "0:13::/64",
+              "type": "internal"
+            },
+            {
+              "number": 1,
+              "domain": "net13net15bgp",
+              "subnet": "13.15.0.0/30",
+              "ip": "13.15.0.1/30",
+              "v6subnet": "0:0:d:f::/64",
+              "v6ip": "0:0:d:f::1/64",
+              "type": "bgp"
+            },
+            {
+              "number": 2,
+              "domain": "net12net13bgp",
+              "subnet": "12.13.0.0/30",
+              "ip": "12.13.0.2/30",
+              "v6subnet": "0:0:c:d::/64",
+              "v6ip": "0:0:c:d::2/64",
+              "type": "bgp"
+            }
+          ],
+          "loopback": "13.0.255.255",
+          "v6loopback": "0:13:ffff:ffff::1",
+          "nsap": "49.0001.0130.0025.5255.00",
+          "neighbors": [
+            {
+              "remote-id": 15,
+              "remote-name": "roedunet_ro",
+              "remote-asn": 2614,
+              "remote-ip": "13.15.0.2/30",
+              "remote-v6-ip": "0:0:d:f::2/64",
+              "remote-prefix": "15.0.0.0/16",
+              "remote-v6-prefix": "0:15::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            },
+            {
+              "remote-id": 12,
+              "remote-name": "uran_ua",
+              "remote-asn": 12687,
+              "remote-ip": "12.13.0.1/30",
+              "remote-v6-ip": "0:0:c:d::1/64",
+              "remote-prefix": "12.0.0.0/16",
+              "remote-v6-prefix": "0:12::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            }
+          ]
+        },
+        {
+          "name": "renam_mdr2",
+          "type": "router",
+          "interfaces": [
+            {
+              "number": 0,
+              "domain": "renam_mddom1",
+              "subnet": "13.0.0.0/30",
+              "ip": "13.0.0.2/30",
+              "v6ip": "0:13::2/64",
+              "v6subnet": "0:13::/64",
+              "type": "internal"
+            }
+          ],
+          "loopback": "13.0.255.254",
+          "v6loopback": "0:13:ffff:ffff::2",
+          "nsap": "49.0001.0130.0025.5254.00"
+        }
+      ],
+      "pullData": true,
+      "ixpConnections": {
+        "ixpPeers": [],
+        "ixpCustomers": [],
+        "ixpProviders": [],
+        "ixpNoRelationship": []
+      },
+      "routingSuite": "kathara/frr",
+      "extASes": [
+        "2614",
+        "12687"
+      ],
+      "wazuhServerIP": "",
+      "ci_metric": 401
+    },
+    {
+      "id": 14,
+      "name": "unicom_bg",
+      "asn": 6802,
+      "prefix": "14.0.0.0/16",
+      "v6prefix": "0:14::/64",
+      "hostMask": "0.0.255.255",
+      "subnets": [
+        "14.0.0.0/30"
+      ],
+      "v6subnets": [
+        "0:14::/64"
+      ],
+      "igp": "isis",
+      "bgp": true,
+      "extProp": "ibgp",
+      "edgeDevicesList": [
+        "unicom_bgr1"
+      ],
+      "devices": [
+        {
+          "name": "unicom_bgr1",
+          "type": "router",
+          "interfaces": [
+            {
+              "number": 0,
+              "domain": "unicom_bgdom1",
+              "subnet": "14.0.0.0/30",
+              "ip": "14.0.0.1/30",
+              "v6ip": "0:14::1/64",
+              "v6subnet": "0:14::/64",
+              "type": "internal"
+            },
+            {
+              "number": 1,
+              "domain": "net14net27bgp",
+              "subnet": "14.27.0.0/30",
+              "ip": "14.27.0.1/30",
+              "v6subnet": "0:0:e:1b::/64",
+              "v6ip": "0:0:e:1b::1/64",
+              "type": "bgp"
+            },
+            {
+              "number": 2,
+              "domain": "net14net17bgp",
+              "subnet": "14.17.0.0/30",
+              "ip": "14.17.0.1/30",
+              "v6subnet": "0:0:e:11::/64",
+              "v6ip": "0:0:e:11::1/64",
+              "type": "bgp"
+            },
+            {
+              "number": 3,
+              "domain": "net14net21bgp",
+              "subnet": "14.21.0.0/30",
+              "ip": "14.21.0.1/30",
+              "v6subnet": "0:0:e:15::/64",
+              "v6ip": "0:0:e:15::1/64",
+              "type": "bgp"
+            },
+            {
+              "number": 4,
+              "domain": "net14net16bgp",
+              "subnet": "14.16.0.0/30",
+              "ip": "14.16.0.1/30",
+              "v6subnet": "0:0:e:10::/64",
+              "v6ip": "0:0:e:10::1/64",
+              "type": "bgp"
+            },
+            {
+              "number": 5,
+              "domain": "net14net15bgp",
+              "subnet": "14.15.0.0/30",
+              "ip": "14.15.0.1/30",
+              "v6subnet": "0:0:e:f::/64",
+              "v6ip": "0:0:e:f::1/64",
+              "type": "bgp"
+            },
+            {
+              "number": 6,
+              "domain": "net2net14bgp",
+              "subnet": "2.14.0.0/30",
+              "ip": "2.14.0.2/30",
+              "v6subnet": "0:0:2:e::/64",
+              "v6ip": "0:0:2:e::2/64",
+              "type": "bgp"
+            }
+          ],
+          "loopback": "14.0.255.255",
+          "v6loopback": "0:14:ffff:ffff::1",
+          "nsap": "49.0001.0140.0025.5255.00",
+          "neighbors": [
+            {
+              "remote-id": 27,
+              "remote-name": "amres_rs",
+              "remote-asn": 13092,
+              "remote-ip": "14.27.0.2/30",
+              "remote-v6-ip": "0:0:e:1b::2/64",
+              "remote-prefix": "27.0.0.0/16",
+              "remote-v6-prefix": "0:27::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            },
+            {
+              "remote-id": 17,
+              "remote-name": "grnet_gr",
+              "remote-asn": 5408,
+              "remote-ip": "14.17.0.2/30",
+              "remote-v6-ip": "0:0:e:11::2/64",
+              "remote-prefix": "17.0.0.0/16",
+              "remote-v6-prefix": "0:17::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            },
+            {
+              "remote-id": 21,
+              "remote-name": "ukim_mk",
+              "remote-asn": 5379,
+              "remote-ip": "14.21.0.2/30",
+              "remote-v6-ip": "0:0:e:15::2/64",
+              "remote-prefix": "21.0.0.0/16",
+              "remote-v6-prefix": "0:21::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            },
+            {
+              "remote-id": 16,
+              "remote-name": "metunet_tr",
+              "remote-asn": 1967,
+              "remote-ip": "14.16.0.2/30",
+              "remote-v6-ip": "0:0:e:10::2/64",
+              "remote-prefix": "16.0.0.0/16",
+              "remote-v6-prefix": "0:16::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            },
+            {
+              "remote-id": 15,
+              "remote-name": "roedunet_ro",
+              "remote-asn": 2614,
+              "remote-ip": "14.15.0.2/30",
+              "remote-v6-ip": "0:0:e:f::2/64",
+              "remote-prefix": "15.0.0.0/16",
+              "remote-v6-prefix": "0:15::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            },
+            {
+              "remote-id": 2,
+              "remote-name": "rash_al",
+              "remote-asn": 57961,
+              "remote-ip": "2.14.0.1/30",
+              "remote-v6-ip": "0:0:2:e::1/64",
+              "remote-prefix": "2.0.0.0/16",
+              "remote-v6-prefix": "0:2::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            }
+          ]
+        },
+        {
+          "name": "unicom_bgr2",
+          "type": "router",
+          "interfaces": [
+            {
+              "number": 0,
+              "domain": "unicom_bgdom1",
+              "subnet": "14.0.0.0/30",
+              "ip": "14.0.0.2/30",
+              "v6ip": "0:14::2/64",
+              "v6subnet": "0:14::/64",
+              "type": "internal"
+            }
+          ],
+          "loopback": "14.0.255.254",
+          "v6loopback": "0:14:ffff:ffff::2",
+          "nsap": "49.0001.0140.0025.5254.00"
+        }
+      ],
+      "pullData": true,
+      "ixpConnections": {
+        "ixpPeers": [],
+        "ixpCustomers": [],
+        "ixpProviders": [],
+        "ixpNoRelationship": []
+      },
+      "routingSuite": "kathara/frr",
+      "extASes": [
+        "13092",
+        "5408",
+        "5379",
+        "1967",
+        "2614",
+        "57961"
+      ],
+      "wazuhServerIP": "",
+      "ci_metric": 270
+    },
+    {
+      "id": 15,
+      "name": "roedunet_ro",
+      "asn": 2614,
+      "prefix": "15.0.0.0/16",
+      "v6prefix": "0:15::/64",
+      "hostMask": "0.0.255.255",
+      "subnets": [
+        "15.0.0.0/30"
+      ],
+      "v6subnets": [
+        "0:15::/64"
+      ],
+      "igp": "isis",
+      "bgp": true,
+      "extProp": "ibgp",
+      "edgeDevicesList": [
+        "roedunet_ror1"
+      ],
+      "devices": [
+        {
+          "name": "roedunet_ror1",
+          "type": "router",
+          "interfaces": [
+            {
+              "number": 0,
+              "domain": "roedunet_rodom1",
+              "subnet": "15.0.0.0/30",
+              "ip": "15.0.0.1/30",
+              "v6ip": "0:15::1/64",
+              "v6subnet": "0:15::/64",
+              "type": "internal"
+            },
+            {
+              "number": 1,
+              "domain": "net15net23bgp",
+              "subnet": "15.23.0.0/30",
+              "ip": "15.23.0.1/30",
+              "v6subnet": "0:0:f:17::/64",
+              "v6ip": "0:0:f:17::1/64",
+              "type": "bgp"
+            },
+            {
+              "number": 2,
+              "domain": "net13net15bgp",
+              "subnet": "13.15.0.0/30",
+              "ip": "13.15.0.2/30",
+              "v6subnet": "0:0:d:f::/64",
+              "v6ip": "0:0:d:f::2/64",
+              "type": "bgp"
+            },
+            {
+              "number": 3,
+              "domain": "net14net15bgp",
+              "subnet": "14.15.0.0/30",
+              "ip": "14.15.0.2/30",
+              "v6subnet": "0:0:e:f::/64",
+              "v6ip": "0:0:e:f::2/64",
+              "type": "bgp"
+            }
+          ],
+          "loopback": "15.0.255.255",
+          "v6loopback": "0:15:ffff:ffff::1",
+          "nsap": "49.0001.0150.0025.5255.00",
+          "neighbors": [
+            {
+              "remote-id": 23,
+              "remote-name": "kifu_hu",
+              "remote-asn": 1955,
+              "remote-ip": "15.23.0.2/30",
+              "remote-v6-ip": "0:0:f:17::2/64",
+              "remote-prefix": "23.0.0.0/16",
+              "remote-v6-prefix": "0:23::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            },
+            {
+              "remote-id": 13,
+              "remote-name": "renam_md",
+              "remote-asn": 9199,
+              "remote-ip": "13.15.0.1/30",
+              "remote-v6-ip": "0:0:d:f::1/64",
+              "remote-prefix": "13.0.0.0/16",
+              "remote-v6-prefix": "0:13::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            },
+            {
+              "remote-id": 14,
+              "remote-name": "unicom_bg",
+              "remote-asn": 6802,
+              "remote-ip": "14.15.0.1/30",
+              "remote-v6-ip": "0:0:e:f::1/64",
+              "remote-prefix": "14.0.0.0/16",
+              "remote-v6-prefix": "0:14::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            }
+          ]
+        },
+        {
+          "name": "roedunet_ror2",
+          "type": "router",
+          "interfaces": [
+            {
+              "number": 0,
+              "domain": "roedunet_rodom1",
+              "subnet": "15.0.0.0/30",
+              "ip": "15.0.0.2/30",
+              "v6ip": "0:15::2/64",
+              "v6subnet": "0:15::/64",
+              "type": "internal"
+            }
+          ],
+          "loopback": "15.0.255.254",
+          "v6loopback": "0:15:ffff:ffff::2",
+          "nsap": "49.0001.0150.0025.5254.00"
+        }
+      ],
+      "pullData": true,
+      "ixpConnections": {
+        "ixpPeers": [],
+        "ixpCustomers": [],
+        "ixpProviders": [],
+        "ixpNoRelationship": []
+      },
+      "routingSuite": "kathara/frr",
+      "extASes": [
+        "1955",
+        "9199",
+        "6802"
+      ],
+      "wazuhServerIP": "",
+      "ci_metric": 276
+    },
+    {
+      "id": 16,
+      "name": "metunet_tr",
+      "asn": 1967,
+      "prefix": "16.0.0.0/16",
+      "v6prefix": "0:16::/64",
+      "hostMask": "0.0.255.255",
+      "subnets": [
+        "16.0.0.0/30"
+      ],
+      "v6subnets": [
+        "0:16::/64"
+      ],
+      "igp": "isis",
+      "bgp": true,
+      "extProp": "ibgp",
+      "edgeDevicesList": [
+        "metunet_trr1"
+      ],
+      "devices": [
+        {
+          "name": "metunet_trr1",
+          "type": "router",
+          "interfaces": [
+            {
+              "number": 0,
+              "domain": "metunet_trdom1",
+              "subnet": "16.0.0.0/30",
+              "ip": "16.0.0.1/30",
+              "v6ip": "0:16::1/64",
+              "v6subnet": "0:16::/64",
+              "type": "internal"
+            },
+            {
+              "number": 1,
+              "domain": "net16net17bgp",
+              "subnet": "16.17.0.0/30",
+              "ip": "16.17.0.1/30",
+              "v6subnet": "0:0:10:11::/64",
+              "v6ip": "0:0:10:11::1/64",
+              "type": "bgp"
+            },
+            {
+              "number": 2,
+              "domain": "net14net16bgp",
+              "subnet": "14.16.0.0/30",
+              "ip": "14.16.0.2/30",
+              "v6subnet": "0:0:e:10::/64",
+              "v6ip": "0:0:e:10::2/64",
+              "type": "bgp"
+            }
+          ],
+          "loopback": "16.0.255.255",
+          "v6loopback": "0:16:ffff:ffff::1",
+          "nsap": "49.0001.0160.0025.5255.00",
+          "neighbors": [
+            {
+              "remote-id": 17,
+              "remote-name": "grnet_gr",
+              "remote-asn": 5408,
+              "remote-ip": "16.17.0.2/30",
+              "remote-v6-ip": "0:0:10:11::2/64",
+              "remote-prefix": "17.0.0.0/16",
+              "remote-v6-prefix": "0:17::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            },
+            {
+              "remote-id": 14,
+              "remote-name": "unicom_bg",
+              "remote-asn": 6802,
+              "remote-ip": "14.16.0.1/30",
+              "remote-v6-ip": "0:0:e:10::1/64",
+              "remote-prefix": "14.0.0.0/16",
+              "remote-v6-prefix": "0:14::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            }
+          ]
+        },
+        {
+          "name": "metunet_trr2",
+          "type": "router",
+          "interfaces": [
+            {
+              "number": 0,
+              "domain": "metunet_trdom1",
+              "subnet": "16.0.0.0/30",
+              "ip": "16.0.0.2/30",
+              "v6ip": "0:16::2/64",
+              "v6subnet": "0:16::/64",
+              "type": "internal"
+            }
+          ],
+          "loopback": "16.0.255.254",
+          "v6loopback": "0:16:ffff:ffff::2",
+          "nsap": "49.0001.0160.0025.5254.00"
+        }
+      ],
+      "pullData": true,
+      "ixpConnections": {
+        "ixpPeers": [],
+        "ixpCustomers": [],
+        "ixpProviders": [],
+        "ixpNoRelationship": []
+      },
+      "routingSuite": "kathara/frr",
+      "extASes": [
+        "5408",
+        "6802"
+      ],
+      "wazuhServerIP": "",
+      "ci_metric": 411
+    },
+    {
+      "id": 17,
+      "name": "grnet_gr",
+      "asn": 5408,
+      "prefix": "17.0.0.0/16",
+      "v6prefix": "0:17::/64",
+      "hostMask": "0.0.255.255",
+      "subnets": [
+        "17.0.0.0/30"
+      ],
+      "v6subnets": [
+        "0:17::/64"
+      ],
+      "igp": "isis",
+      "bgp": true,
+      "extProp": "ibgp",
+      "edgeDevicesList": [
+        "grnet_grr1"
+      ],
+      "devices": [
+        {
+          "name": "grnet_grr1",
+          "type": "router",
+          "interfaces": [
+            {
+              "number": 0,
+              "domain": "grnet_grdom1",
+              "subnet": "17.0.0.0/30",
+              "ip": "17.0.0.1/30",
+              "v6ip": "0:17::1/64",
+              "v6subnet": "0:17::/64",
+              "type": "internal"
+            },
+            {
+              "number": 1,
+              "domain": "net17net18bgp",
+              "subnet": "17.18.0.0/30",
+              "ip": "17.18.0.1/30",
+              "v6subnet": "0:0:11:12::/64",
+              "v6ip": "0:0:11:12::1/64",
+              "type": "bgp"
+            },
+            {
+              "number": 2,
+              "domain": "net17net21bgp",
+              "subnet": "17.21.0.0/30",
+              "ip": "17.21.0.1/30",
+              "v6subnet": "0:0:11:15::/64",
+              "v6ip": "0:0:11:15::1/64",
+              "type": "bgp"
+            },
+            {
+              "number": 3,
+              "domain": "net2net17bgp",
+              "subnet": "2.17.0.0/30",
+              "ip": "2.17.0.2/30",
+              "v6subnet": "0:0:2:11::/64",
+              "v6ip": "0:0:2:11::2/64",
+              "type": "bgp"
+            },
+            {
+              "number": 4,
+              "domain": "net11net17bgp",
+              "subnet": "11.17.0.0/30",
+              "ip": "11.17.0.2/30",
+              "v6subnet": "0:0:b:11::/64",
+              "v6ip": "0:0:b:11::2/64",
+              "type": "bgp"
+            },
+            {
+              "number": 5,
+              "domain": "net14net17bgp",
+              "subnet": "14.17.0.0/30",
+              "ip": "14.17.0.2/30",
+              "v6subnet": "0:0:e:11::/64",
+              "v6ip": "0:0:e:11::2/64",
+              "type": "bgp"
+            },
+            {
+              "number": 6,
+              "domain": "net16net17bgp",
+              "subnet": "16.17.0.0/30",
+              "ip": "16.17.0.2/30",
+              "v6subnet": "0:0:10:11::/64",
+              "v6ip": "0:0:10:11::2/64",
+              "type": "bgp"
+            }
+          ],
+          "loopback": "17.0.255.255",
+          "v6loopback": "0:17:ffff:ffff::1",
+          "nsap": "49.0001.0170.0025.5255.00",
+          "neighbors": [
+            {
+              "remote-id": 18,
+              "remote-name": "cynet_cy",
+              "remote-asn": 3268,
+              "remote-ip": "17.18.0.2/30",
+              "remote-v6-ip": "0:0:11:12::2/64",
+              "remote-prefix": "18.0.0.0/16",
+              "remote-v6-prefix": "0:18::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            },
+            {
+              "remote-id": 21,
+              "remote-name": "ukim_mk",
+              "remote-asn": 5379,
+              "remote-ip": "17.21.0.2/30",
+              "remote-v6-ip": "0:0:11:15::2/64",
+              "remote-prefix": "21.0.0.0/16",
+              "remote-v6-prefix": "0:21::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            },
+            {
+              "remote-id": 2,
+              "remote-name": "rash_al",
+              "remote-asn": 57961,
+              "remote-ip": "2.17.0.1/30",
+              "remote-v6-ip": "0:0:2:11::1/64",
+              "remote-prefix": "2.0.0.0/16",
+              "remote-v6-prefix": "0:2::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            },
+            {
+              "remote-id": 11,
+              "remote-name": "garr_it",
+              "remote-asn": 137,
+              "remote-ip": "11.17.0.1/30",
+              "remote-v6-ip": "0:0:b:11::1/64",
+              "remote-prefix": "11.0.0.0/16",
+              "remote-v6-prefix": "0:11::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            },
+            {
+              "remote-id": 14,
+              "remote-name": "unicom_bg",
+              "remote-asn": 6802,
+              "remote-ip": "14.17.0.1/30",
+              "remote-v6-ip": "0:0:e:11::1/64",
+              "remote-prefix": "14.0.0.0/16",
+              "remote-v6-prefix": "0:14::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            },
+            {
+              "remote-id": 16,
+              "remote-name": "metunet_tr",
+              "remote-asn": 1967,
+              "remote-ip": "16.17.0.1/30",
+              "remote-v6-ip": "0:0:10:11::1/64",
+              "remote-prefix": "16.0.0.0/16",
+              "remote-v6-prefix": "0:16::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            }
+          ]
+        },
+        {
+          "name": "grnet_grr2",
+          "type": "router",
+          "interfaces": [
+            {
+              "number": 0,
+              "domain": "grnet_grdom1",
+              "subnet": "17.0.0.0/30",
+              "ip": "17.0.0.2/30",
+              "v6ip": "0:17::2/64",
+              "v6subnet": "0:17::/64",
+              "type": "internal"
+            }
+          ],
+          "loopback": "17.0.255.254",
+          "v6loopback": "0:17:ffff:ffff::2",
+          "nsap": "49.0001.0170.0025.5254.00"
+        }
+      ],
+      "pullData": true,
+      "ixpConnections": {
+        "ixpPeers": [],
+        "ixpCustomers": [],
+        "ixpProviders": [],
+        "ixpNoRelationship": []
+      },
+      "routingSuite": "kathara/frr",
+      "extASes": [
+        "3268",
+        "5379",
+        "57961",
+        "137",
+        "6802",
+        "1967"
+      ],
+      "wazuhServerIP": "",
+      "ci_metric": 98
+    },
+    {
+      "id": 18,
+      "name": "cynet_cy",
+      "asn": 3268,
+      "prefix": "18.0.0.0/16",
+      "v6prefix": "0:18::/64",
+      "hostMask": "0.0.255.255",
+      "subnets": [
+        "18.0.0.0/30"
+      ],
+      "v6subnets": [
+        "0:18::/64"
+      ],
+      "igp": "isis",
+      "bgp": true,
+      "extProp": "ibgp",
+      "edgeDevicesList": [
+        "cynet_cyr1"
+      ],
+      "devices": [
+        {
+          "name": "cynet_cyr1",
+          "type": "router",
+          "interfaces": [
+            {
+              "number": 0,
+              "domain": "cynet_cydom1",
+              "subnet": "18.0.0.0/30",
+              "ip": "18.0.0.1/30",
+              "v6ip": "0:18::1/64",
+              "v6subnet": "0:18::/64",
+              "type": "internal"
+            },
+            {
+              "number": 1,
+              "domain": "net9net18bgp",
+              "subnet": "9.18.0.0/30",
+              "ip": "9.18.0.2/30",
+              "v6subnet": "0:0:9:12::/64",
+              "v6ip": "0:0:9:12::2/64",
+              "type": "bgp"
+            },
+            {
+              "number": 2,
+              "domain": "net17net18bgp",
+              "subnet": "17.18.0.0/30",
+              "ip": "17.18.0.2/30",
+              "v6subnet": "0:0:11:12::/64",
+              "v6ip": "0:0:11:12::2/64",
+              "type": "bgp"
+            }
+          ],
+          "loopback": "18.0.255.255",
+          "v6loopback": "0:18:ffff:ffff::1",
+          "nsap": "49.0001.0180.0025.5255.00",
+          "neighbors": [
+            {
+              "remote-id": 9,
+              "remote-name": "renater_fr",
+              "remote-asn": 2200,
+              "remote-ip": "9.18.0.1/30",
+              "remote-v6-ip": "0:0:9:12::1/64",
+              "remote-prefix": "9.0.0.0/16",
+              "remote-v6-prefix": "0:9::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            },
+            {
+              "remote-id": 17,
+              "remote-name": "grnet_gr",
+              "remote-asn": 5408,
+              "remote-ip": "17.18.0.1/30",
+              "remote-v6-ip": "0:0:11:12::1/64",
+              "remote-prefix": "17.0.0.0/16",
+              "remote-v6-prefix": "0:17::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            }
+          ]
+        },
+        {
+          "name": "cynet_cyr2",
+          "type": "router",
+          "interfaces": [
+            {
+              "number": 0,
+              "domain": "cynet_cydom1",
+              "subnet": "18.0.0.0/30",
+              "ip": "18.0.0.2/30",
+              "v6ip": "0:18::2/64",
+              "v6subnet": "0:18::/64",
+              "type": "internal"
+            }
+          ],
+          "loopback": "18.0.255.254",
+          "v6loopback": "0:18:ffff:ffff::2",
+          "nsap": "49.0001.0180.0025.5254.00"
+        }
+      ],
+      "pullData": true,
+      "ixpConnections": {
+        "ixpPeers": [],
+        "ixpCustomers": [],
+        "ixpProviders": [],
+        "ixpNoRelationship": []
+      },
+      "routingSuite": "kathara/frr",
+      "extASes": [
+        "2200",
+        "5408"
+      ],
+      "wazuhServerIP": "",
+      "ci_metric": 538
+    },
+    {
+      "id": 19,
+      "name": "machba_il",
+      "asn": 378,
+      "prefix": "19.0.0.0/16",
+      "v6prefix": "0:19::/64",
+      "hostMask": "0.0.255.255",
+      "subnets": [
+        "19.0.0.0/30"
+      ],
+      "v6subnets": [
+        "0:19::/64"
+      ],
+      "igp": "isis",
+      "bgp": true,
+      "extProp": "ibgp",
+      "edgeDevicesList": [
+        "machba_ilr1"
+      ],
+      "devices": [
+        {
+          "name": "machba_ilr1",
+          "type": "router",
+          "interfaces": [
+            {
+              "number": 0,
+              "domain": "machba_ildom1",
+              "subnet": "19.0.0.0/30",
+              "ip": "19.0.0.1/30",
+              "v6ip": "0:19::1/64",
+              "v6subnet": "0:19::/64",
+              "type": "internal"
+            },
+            {
+              "number": 1,
+              "domain": "net9net19bgp",
+              "subnet": "9.19.0.0/30",
+              "ip": "9.19.0.2/30",
+              "v6subnet": "0:0:9:13::/64",
+              "v6ip": "0:0:9:13::2/64",
+              "type": "bgp"
+            },
+            {
+              "number": 2,
+              "domain": "net11net19bgp",
+              "subnet": "11.19.0.0/30",
+              "ip": "11.19.0.2/30",
+              "v6subnet": "0:0:b:13::/64",
+              "v6ip": "0:0:b:13::2/64",
+              "type": "bgp"
+            }
+          ],
+          "loopback": "19.0.255.255",
+          "v6loopback": "0:19:ffff:ffff::1",
+          "nsap": "49.0001.0190.0025.5255.00",
+          "neighbors": [
+            {
+              "remote-id": 9,
+              "remote-name": "renater_fr",
+              "remote-asn": 2200,
+              "remote-ip": "9.19.0.1/30",
+              "remote-v6-ip": "0:0:9:13::1/64",
+              "remote-prefix": "9.0.0.0/16",
+              "remote-v6-prefix": "0:9::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            },
+            {
+              "remote-id": 11,
+              "remote-name": "garr_it",
+              "remote-asn": 137,
+              "remote-ip": "11.19.0.1/30",
+              "remote-v6-ip": "0:0:b:13::1/64",
+              "remote-prefix": "11.0.0.0/16",
+              "remote-v6-prefix": "0:11::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            }
+          ]
+        },
+        {
+          "name": "machba_ilr2",
+          "type": "router",
+          "interfaces": [
+            {
+              "number": 0,
+              "domain": "machba_ildom1",
+              "subnet": "19.0.0.0/30",
+              "ip": "19.0.0.2/30",
+              "v6ip": "0:19::2/64",
+              "v6subnet": "0:19::/64",
+              "type": "internal"
+            }
+          ],
+          "loopback": "19.0.255.254",
+          "v6loopback": "0:19:ffff:ffff::2",
+          "nsap": "49.0001.0190.0025.5254.00"
+        }
+      ],
+      "pullData": true,
+      "ixpConnections": {
+        "ixpPeers": [],
+        "ixpCustomers": [],
+        "ixpProviders": [],
+        "ixpNoRelationship": []
+      },
+      "routingSuite": "kathara/frr",
+      "extASes": [
+        "2200",
+        "137"
+      ],
+      "wazuhServerIP": "",
+      "ci_metric": 517
+    },
+    {
+      "id": 20,
+      "name": "uom_mt",
+      "asn": 12046,
+      "prefix": "20.0.0.0/16",
+      "v6prefix": "0:20::/64",
+      "hostMask": "0.0.255.255",
+      "subnets": [
+        "20.0.0.0/30"
+      ],
+      "v6subnets": [
+        "0:20::/64"
+      ],
+      "igp": "isis",
+      "bgp": true,
+      "extProp": "ibgp",
+      "edgeDevicesList": [
+        "uom_mtr1"
+      ],
+      "devices": [
+        {
+          "name": "uom_mtr1",
+          "type": "router",
+          "interfaces": [
+            {
+              "number": 0,
+              "domain": "uom_mtdom1",
+              "subnet": "20.0.0.0/30",
+              "ip": "20.0.0.1/30",
+              "v6ip": "0:20::1/64",
+              "v6subnet": "0:20::/64",
+              "type": "internal"
+            },
+            {
+              "number": 1,
+              "domain": "net9net20bgp",
+              "subnet": "9.20.0.0/30",
+              "ip": "9.20.0.2/30",
+              "v6subnet": "0:0:9:14::/64",
+              "v6ip": "0:0:9:14::2/64",
+              "type": "bgp"
+            },
+            {
+              "number": 2,
+              "domain": "net11net20bgp",
+              "subnet": "11.20.0.0/30",
+              "ip": "11.20.0.2/30",
+              "v6subnet": "0:0:b:14::/64",
+              "v6ip": "0:0:b:14::2/64",
+              "type": "bgp"
+            }
+          ],
+          "loopback": "20.0.255.255",
+          "v6loopback": "0:20:ffff:ffff::1",
+          "nsap": "49.0001.0200.0025.5255.00",
+          "neighbors": [
+            {
+              "remote-id": 9,
+              "remote-name": "renater_fr",
+              "remote-asn": 2200,
+              "remote-ip": "9.20.0.1/30",
+              "remote-v6-ip": "0:0:9:14::1/64",
+              "remote-prefix": "9.0.0.0/16",
+              "remote-v6-prefix": "0:9::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            },
+            {
+              "remote-id": 11,
+              "remote-name": "garr_it",
+              "remote-asn": 137,
+              "remote-ip": "11.20.0.1/30",
+              "remote-v6-ip": "0:0:b:14::1/64",
+              "remote-prefix": "11.0.0.0/16",
+              "remote-v6-prefix": "0:11::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            }
+          ]
+        },
+        {
+          "name": "uom_mtr2",
+          "type": "router",
+          "interfaces": [
+            {
+              "number": 0,
+              "domain": "uom_mtdom1",
+              "subnet": "20.0.0.0/30",
+              "ip": "20.0.0.2/30",
+              "v6ip": "0:20::2/64",
+              "v6subnet": "0:20::/64",
+              "type": "internal"
+            }
+          ],
+          "loopback": "20.0.255.254",
+          "v6loopback": "0:20:ffff:ffff::2",
+          "nsap": "49.0001.0200.0025.5254.00"
+        }
+      ],
+      "pullData": true,
+      "ixpConnections": {
+        "ixpPeers": [],
+        "ixpCustomers": [],
+        "ixpProviders": [],
+        "ixpNoRelationship": []
+      },
+      "routingSuite": "kathara/frr",
+      "extASes": [
+        "2200",
+        "137"
+      ],
+      "wazuhServerIP": "",
+      "ci_metric": 1000
+    },
+    {
+      "id": 21,
+      "name": "ukim_mk",
+      "asn": 5379,
+      "prefix": "21.0.0.0/16",
+      "v6prefix": "0:21::/64",
+      "hostMask": "0.0.255.255",
+      "subnets": [
+        "21.0.0.0/30"
+      ],
+      "v6subnets": [
+        "0:21::/64"
+      ],
+      "igp": "isis",
+      "bgp": true,
+      "extProp": "ibgp",
+      "edgeDevicesList": [
+        "ukim_mkr1"
+      ],
+      "devices": [
+        {
+          "name": "ukim_mkr1",
+          "type": "router",
+          "interfaces": [
+            {
+              "number": 0,
+              "domain": "ukim_mkdom1",
+              "subnet": "21.0.0.0/30",
+              "ip": "21.0.0.1/30",
+              "v6ip": "0:21::1/64",
+              "v6subnet": "0:21::/64",
+              "type": "internal"
+            },
+            {
+              "number": 1,
+              "domain": "net14net21bgp",
+              "subnet": "14.21.0.0/30",
+              "ip": "14.21.0.2/30",
+              "v6subnet": "0:0:e:15::/64",
+              "v6ip": "0:0:e:15::2/64",
+              "type": "bgp"
+            },
+            {
+              "number": 2,
+              "domain": "net17net21bgp",
+              "subnet": "17.21.0.0/30",
+              "ip": "17.21.0.2/30",
+              "v6subnet": "0:0:11:15::/64",
+              "v6ip": "0:0:11:15::2/64",
+              "type": "bgp"
+            }
+          ],
+          "loopback": "21.0.255.255",
+          "v6loopback": "0:21:ffff:ffff::1",
+          "nsap": "49.0001.0210.0025.5255.00",
+          "neighbors": [
+            {
+              "remote-id": 14,
+              "remote-name": "unicom_bg",
+              "remote-asn": 6802,
+              "remote-ip": "14.21.0.1/30",
+              "remote-v6-ip": "0:0:e:15::1/64",
+              "remote-prefix": "14.0.0.0/16",
+              "remote-v6-prefix": "0:14::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            },
+            {
+              "remote-id": 17,
+              "remote-name": "grnet_gr",
+              "remote-asn": 5408,
+              "remote-ip": "17.21.0.1/30",
+              "remote-v6-ip": "0:0:11:15::1/64",
+              "remote-prefix": "17.0.0.0/16",
+              "remote-v6-prefix": "0:17::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            }
+          ]
+        },
+        {
+          "name": "ukim_mkr2",
+          "type": "router",
+          "interfaces": [
+            {
+              "number": 0,
+              "domain": "ukim_mkdom1",
+              "subnet": "21.0.0.0/30",
+              "ip": "21.0.0.2/30",
+              "v6ip": "0:21::2/64",
+              "v6subnet": "0:21::/64",
+              "type": "internal"
+            }
+          ],
+          "loopback": "21.0.255.254",
+          "v6loopback": "0:21:ffff:ffff::2",
+          "nsap": "49.0001.0210.0025.5254.00"
+        }
+      ],
+      "pullData": true,
+      "ixpConnections": {
+        "ixpPeers": [],
+        "ixpCustomers": [],
+        "ixpProviders": [],
+        "ixpNoRelationship": []
+      },
+      "routingSuite": "kathara/frr",
+      "extASes": [
+        "6802",
+        "5408"
+      ],
+      "wazuhServerIP": "",
+      "ci_metric": 471
+    },
+    {
+      "id": 22,
+      "name": "mren_me",
+      "asn": 40981,
+      "prefix": "22.0.0.0/16",
+      "v6prefix": "0:22::/64",
+      "hostMask": "0.0.255.255",
+      "subnets": [
+        "22.0.0.0/30"
+      ],
+      "v6subnets": [
+        "0:22::/64"
+      ],
+      "igp": "isis",
+      "bgp": true,
+      "extProp": "ibgp",
+      "edgeDevicesList": [
+        "mren_mer1"
+      ],
+      "devices": [
+        {
+          "name": "mren_mer1",
+          "type": "router",
+          "interfaces": [
+            {
+              "number": 0,
+              "domain": "mren_medom1",
+              "subnet": "22.0.0.0/30",
+              "ip": "22.0.0.1/30",
+              "v6ip": "0:22::1/64",
+              "v6subnet": "0:22::/64",
+              "type": "internal"
+            },
+            {
+              "number": 1,
+              "domain": "net22net27bgp",
+              "subnet": "22.27.0.0/30",
+              "ip": "22.27.0.1/30",
+              "v6subnet": "0:0:16:1b::/64",
+              "v6ip": "0:0:16:1b::1/64",
+              "type": "bgp"
+            },
+            {
+              "number": 2,
+              "domain": "net2net22bgp",
+              "subnet": "2.22.0.0/30",
+              "ip": "2.22.0.2/30",
+              "v6subnet": "0:0:2:16::/64",
+              "v6ip": "0:0:2:16::2/64",
+              "type": "bgp"
+            }
+          ],
+          "loopback": "22.0.255.255",
+          "v6loopback": "0:22:ffff:ffff::1",
+          "nsap": "49.0001.0220.0025.5255.00",
+          "neighbors": [
+            {
+              "remote-id": 27,
+              "remote-name": "amres_rs",
+              "remote-asn": 13092,
+              "remote-ip": "22.27.0.2/30",
+              "remote-v6-ip": "0:0:16:1b::2/64",
+              "remote-prefix": "27.0.0.0/16",
+              "remote-v6-prefix": "0:27::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            },
+            {
+              "remote-id": 2,
+              "remote-name": "rash_al",
+              "remote-asn": 57961,
+              "remote-ip": "2.22.0.1/30",
+              "remote-v6-ip": "0:0:2:16::1/64",
+              "remote-prefix": "2.0.0.0/16",
+              "remote-v6-prefix": "0:2::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            }
+          ]
+        },
+        {
+          "name": "mren_mer2",
+          "type": "router",
+          "interfaces": [
+            {
+              "number": 0,
+              "domain": "mren_medom1",
+              "subnet": "22.0.0.0/30",
+              "ip": "22.0.0.2/30",
+              "v6ip": "0:22::2/64",
+              "v6subnet": "0:22::/64",
+              "type": "internal"
+            }
+          ],
+          "loopback": "22.0.255.254",
+          "v6loopback": "0:22:ffff:ffff::2",
+          "nsap": "49.0001.0220.0025.5254.00"
+        }
+      ],
+      "pullData": true,
+      "ixpConnections": {
+        "ixpPeers": [],
+        "ixpCustomers": [],
+        "ixpProviders": [],
+        "ixpNoRelationship": []
+      },
+      "routingSuite": "kathara/frr",
+      "extASes": [
+        "13092",
+        "57961"
+      ],
+      "wazuhServerIP": "",
+      "ci_metric": 561
+    },
+    {
+      "id": 23,
+      "name": "kifu_hu",
+      "asn": 1955,
+      "prefix": "23.0.0.0/16",
+      "v6prefix": "0:23::/64",
+      "hostMask": "0.0.255.255",
+      "subnets": [
+        "23.0.0.0/30"
+      ],
+      "v6subnets": [
+        "0:23::/64"
+      ],
+      "igp": "isis",
+      "bgp": true,
+      "extProp": "ibgp",
+      "edgeDevicesList": [
+        "kifu_hur1"
+      ],
+      "devices": [
+        {
+          "name": "kifu_hur1",
+          "type": "router",
+          "interfaces": [
+            {
+              "number": 0,
+              "domain": "kifu_hudom1",
+              "subnet": "23.0.0.0/30",
+              "ip": "23.0.0.1/30",
+              "v6ip": "0:23::1/64",
+              "v6subnet": "0:23::/64",
+              "type": "internal"
+            },
+            {
+              "number": 1,
+              "domain": "net23net28bgp",
+              "subnet": "23.28.0.0/30",
+              "ip": "23.28.0.1/30",
+              "v6subnet": "0:0:17:1c::/64",
+              "v6ip": "0:0:17:1c::1/64",
+              "type": "bgp"
+            },
+            {
+              "number": 2,
+              "domain": "net23net24bgp",
+              "subnet": "23.24.0.0/30",
+              "ip": "23.24.0.1/30",
+              "v6subnet": "0:0:17:18::/64",
+              "v6ip": "0:0:17:18::1/64",
+              "type": "bgp"
+            },
+            {
+              "number": 3,
+              "domain": "net15net23bgp",
+              "subnet": "15.23.0.0/30",
+              "ip": "15.23.0.2/30",
+              "v6subnet": "0:0:f:17::/64",
+              "v6ip": "0:0:f:17::2/64",
+              "type": "bgp"
+            }
+          ],
+          "loopback": "23.0.255.255",
+          "v6loopback": "0:23:ffff:ffff::1",
+          "nsap": "49.0001.0230.0025.5255.00",
+          "neighbors": [
+            {
+              "remote-id": 28,
+              "remote-name": "carnet_hr",
+              "remote-asn": 2108,
+              "remote-ip": "23.28.0.2/30",
+              "remote-v6-ip": "0:0:17:1c::2/64",
+              "remote-prefix": "28.0.0.0/16",
+              "remote-v6-prefix": "0:28::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            },
+            {
+              "remote-id": 24,
+              "remote-name": "sanet_sk",
+              "remote-asn": 2607,
+              "remote-ip": "23.24.0.2/30",
+              "remote-v6-ip": "0:0:17:18::2/64",
+              "remote-prefix": "24.0.0.0/16",
+              "remote-v6-prefix": "0:24::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            },
+            {
+              "remote-id": 15,
+              "remote-name": "roedunet_ro",
+              "remote-asn": 2614,
+              "remote-ip": "15.23.0.1/30",
+              "remote-v6-ip": "0:0:f:17::1/64",
+              "remote-prefix": "15.0.0.0/16",
+              "remote-v6-prefix": "0:15::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            }
+          ]
+        },
+        {
+          "name": "kifu_hur2",
+          "type": "router",
+          "interfaces": [
+            {
+              "number": 0,
+              "domain": "kifu_hudom1",
+              "subnet": "23.0.0.0/30",
+              "ip": "23.0.0.2/30",
+              "v6ip": "0:23::2/64",
+              "v6subnet": "0:23::/64",
+              "type": "internal"
+            }
+          ],
+          "loopback": "23.0.255.254",
+          "v6loopback": "0:23:ffff:ffff::2",
+          "nsap": "49.0001.0230.0025.5254.00"
+        }
+      ],
+      "pullData": true,
+      "ixpConnections": {
+        "ixpPeers": [],
+        "ixpCustomers": [],
+        "ixpProviders": [],
+        "ixpNoRelationship": []
+      },
+      "routingSuite": "kathara/frr",
+      "extASes": [
+        "2108",
+        "2607",
+        "2614"
+      ],
+      "wazuhServerIP": "",
+      "ci_metric": 121
+    },
+    {
+      "id": 24,
+      "name": "sanet_sk",
+      "asn": 2607,
+      "prefix": "24.0.0.0/16",
+      "v6prefix": "0:24::/64",
+      "hostMask": "0.0.255.255",
+      "subnets": [
+        "24.0.0.0/30"
+      ],
+      "v6subnets": [
+        "0:24::/64"
+      ],
+      "igp": "isis",
+      "bgp": true,
+      "extProp": "ibgp",
+      "edgeDevicesList": [
+        "sanet_skr1"
+      ],
+      "devices": [
+        {
+          "name": "sanet_skr1",
+          "type": "router",
+          "interfaces": [
+            {
+              "number": 0,
+              "domain": "sanet_skdom1",
+              "subnet": "24.0.0.0/30",
+              "ip": "24.0.0.1/30",
+              "v6ip": "0:24::1/64",
+              "v6subnet": "0:24::/64",
+              "type": "internal"
+            },
+            {
+              "number": 1,
+              "domain": "net24net30bgp",
+              "subnet": "24.30.0.0/30",
+              "ip": "24.30.0.1/30",
+              "v6subnet": "0:0:18:1e::/64",
+              "v6ip": "0:0:18:1e::1/64",
+              "type": "bgp"
+            },
+            {
+              "number": 2,
+              "domain": "net23net24bgp",
+              "subnet": "23.24.0.0/30",
+              "ip": "23.24.0.2/30",
+              "v6subnet": "0:0:17:18::/64",
+              "v6ip": "0:0:17:18::2/64",
+              "type": "bgp"
+            }
+          ],
+          "loopback": "24.0.255.255",
+          "v6loopback": "0:24:ffff:ffff::1",
+          "nsap": "49.0001.0240.0025.5255.00",
+          "neighbors": [
+            {
+              "remote-id": 30,
+              "remote-name": "aconet_at",
+              "remote-asn": 1853,
+              "remote-ip": "24.30.0.2/30",
+              "remote-v6-ip": "0:0:18:1e::2/64",
+              "remote-prefix": "30.0.0.0/16",
+              "remote-v6-prefix": "0:30::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            },
+            {
+              "remote-id": 23,
+              "remote-name": "kifu_hu",
+              "remote-asn": 1955,
+              "remote-ip": "23.24.0.1/30",
+              "remote-v6-ip": "0:0:17:18::1/64",
+              "remote-prefix": "23.0.0.0/16",
+              "remote-v6-prefix": "0:23::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            }
+          ]
+        },
+        {
+          "name": "sanet_skr2",
+          "type": "router",
+          "interfaces": [
+            {
+              "number": 0,
+              "domain": "sanet_skdom1",
+              "subnet": "24.0.0.0/30",
+              "ip": "24.0.0.2/30",
+              "v6ip": "0:24::2/64",
+              "v6subnet": "0:24::/64",
+              "type": "internal"
+            }
+          ],
+          "loopback": "24.0.255.254",
+          "v6loopback": "0:24:ffff:ffff::2",
+          "nsap": "49.0001.0240.0025.5254.00"
+        }
+      ],
+      "pullData": true,
+      "ixpConnections": {
+        "ixpPeers": [],
+        "ixpCustomers": [],
+        "ixpProviders": [],
+        "ixpNoRelationship": []
+      },
+      "routingSuite": "kathara/frr",
+      "extASes": [
+        "1853",
+        "1955"
+      ],
+      "wazuhServerIP": "",
+      "ci_metric": 162
+    },
+    {
+      "id": 25,
+      "name": "fccn_pt",
+      "asn": 1930,
+      "prefix": "25.0.0.0/16",
+      "v6prefix": "0:25::/64",
+      "hostMask": "0.0.255.255",
+      "subnets": [
+        "25.0.0.0/30"
+      ],
+      "v6subnets": [
+        "0:25::/64"
+      ],
+      "igp": "isis",
+      "bgp": true,
+      "extProp": "ibgp",
+      "edgeDevicesList": [
+        "fccn_ptr1"
+      ],
+      "devices": [
+        {
+          "name": "fccn_ptr1",
+          "type": "router",
+          "interfaces": [
+            {
+              "number": 0,
+              "domain": "fccn_ptdom1",
+              "subnet": "25.0.0.0/30",
+              "ip": "25.0.0.1/30",
+              "v6ip": "0:25::1/64",
+              "v6subnet": "0:25::/64",
+              "type": "internal"
+            },
+            {
+              "number": 1,
+              "domain": "net25net26bgp",
+              "subnet": "25.26.0.0/30",
+              "ip": "25.26.0.1/30",
+              "v6subnet": "0:0:19:1a::/64",
+              "v6ip": "0:0:19:1a::1/64",
+              "type": "bgp"
+            }
+          ],
+          "loopback": "25.0.255.255",
+          "v6loopback": "0:25:ffff:ffff::1",
+          "nsap": "49.0001.0250.0025.5255.00",
+          "neighbors": [
+            {
+              "remote-id": 26,
+              "remote-name": "rediris_es",
+              "remote-asn": 766,
+              "remote-ip": "25.26.0.2/30",
+              "remote-v6-ip": "0:0:19:1a::2/64",
+              "remote-prefix": "26.0.0.0/16",
+              "remote-v6-prefix": "0:26::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            }
+          ]
+        },
+        {
+          "name": "fccn_ptr2",
+          "type": "router",
+          "interfaces": [
+            {
+              "number": 0,
+              "domain": "fccn_ptdom1",
+              "subnet": "25.0.0.0/30",
+              "ip": "25.0.0.2/30",
+              "v6ip": "0:25::2/64",
+              "v6subnet": "0:25::/64",
+              "type": "internal"
+            }
+          ],
+          "loopback": "25.0.255.254",
+          "v6loopback": "0:25:ffff:ffff::2",
+          "nsap": "49.0001.0250.0025.5254.00"
+        }
+      ],
+      "pullData": true,
+      "ixpConnections": {
+        "ixpPeers": [],
+        "ixpCustomers": [],
+        "ixpProviders": [],
+        "ixpNoRelationship": []
+      },
+      "routingSuite": "kathara/frr",
+      "extASes": [
+        "766"
+      ],
+      "wazuhServerIP": "",
+      "ci_metric": 87
+    },
+    {
+      "id": 26,
+      "name": "rediris_es",
+      "asn": 766,
+      "prefix": "26.0.0.0/16",
+      "v6prefix": "0:26::/64",
+      "hostMask": "0.0.255.255",
+      "subnets": [
+        "26.0.0.0/30"
+      ],
+      "v6subnets": [
+        "0:26::/64"
+      ],
+      "igp": "isis",
+      "bgp": true,
+      "extProp": "ibgp",
+      "edgeDevicesList": [
+        "rediris_esr1"
+      ],
+      "devices": [
+        {
+          "name": "rediris_esr1",
+          "type": "router",
+          "interfaces": [
+            {
+              "number": 0,
+              "domain": "rediris_esdom1",
+              "subnet": "26.0.0.0/30",
+              "ip": "26.0.0.1/30",
+              "v6ip": "0:26::1/64",
+              "v6subnet": "0:26::/64",
+              "type": "internal"
+            },
+            {
+              "number": 1,
+              "domain": "net9net26bgp",
+              "subnet": "9.26.0.0/30",
+              "ip": "9.26.0.2/30",
+              "v6subnet": "0:0:9:1a::/64",
+              "v6ip": "0:0:9:1a::2/64",
+              "type": "bgp"
+            },
+            {
+              "number": 2,
+              "domain": "net25net26bgp",
+              "subnet": "25.26.0.0/30",
+              "ip": "25.26.0.2/30",
+              "v6subnet": "0:0:19:1a::/64",
+              "v6ip": "0:0:19:1a::2/64",
+              "type": "bgp"
+            }
+          ],
+          "loopback": "26.0.255.255",
+          "v6loopback": "0:26:ffff:ffff::1",
+          "nsap": "49.0001.0260.0025.5255.00",
+          "neighbors": [
+            {
+              "remote-id": 9,
+              "remote-name": "renater_fr",
+              "remote-asn": 2200,
+              "remote-ip": "9.26.0.1/30",
+              "remote-v6-ip": "0:0:9:1a::1/64",
+              "remote-prefix": "9.0.0.0/16",
+              "remote-v6-prefix": "0:9::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            },
+            {
+              "remote-id": 25,
+              "remote-name": "fccn_pt",
+              "remote-asn": 1930,
+              "remote-ip": "25.26.0.1/30",
+              "remote-v6-ip": "0:0:19:1a::1/64",
+              "remote-prefix": "25.0.0.0/16",
+              "remote-v6-prefix": "0:25::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            }
+          ]
+        },
+        {
+          "name": "rediris_esr2",
+          "type": "router",
+          "interfaces": [
+            {
+              "number": 0,
+              "domain": "rediris_esdom1",
+              "subnet": "26.0.0.0/30",
+              "ip": "26.0.0.2/30",
+              "v6ip": "0:26::2/64",
+              "v6subnet": "0:26::/64",
+              "type": "internal"
+            }
+          ],
+          "loopback": "26.0.255.254",
+          "v6loopback": "0:26:ffff:ffff::2",
+          "nsap": "49.0001.0260.0025.5254.00"
+        }
+      ],
+      "pullData": true,
+      "ixpConnections": {
+        "ixpPeers": [],
+        "ixpCustomers": [],
+        "ixpProviders": [],
+        "ixpNoRelationship": []
+      },
+      "routingSuite": "kathara/frr",
+      "extASes": [
+        "2200",
+        "1930"
+      ],
+      "wazuhServerIP": "",
+      "ci_metric": 97
+    },
+    {
+      "id": 27,
+      "name": "amres_rs",
+      "asn": 13092,
+      "prefix": "27.0.0.0/16",
+      "v6prefix": "0:27::/64",
+      "hostMask": "0.0.255.255",
+      "subnets": [
+        "27.0.0.0/30"
+      ],
+      "v6subnets": [
+        "0:27::/64"
+      ],
+      "igp": "isis",
+      "bgp": true,
+      "extProp": "ibgp",
+      "edgeDevicesList": [
+        "amres_rsr1"
+      ],
+      "devices": [
+        {
+          "name": "amres_rsr1",
+          "type": "router",
+          "interfaces": [
+            {
+              "number": 0,
+              "domain": "amres_rsdom1",
+              "subnet": "27.0.0.0/30",
+              "ip": "27.0.0.1/30",
+              "v6ip": "0:27::1/64",
+              "v6subnet": "0:27::/64",
+              "type": "internal"
+            },
+            {
+              "number": 1,
+              "domain": "net27net28bgp",
+              "subnet": "27.28.0.0/30",
+              "ip": "27.28.0.1/30",
+              "v6subnet": "0:0:1b:1c::/64",
+              "v6ip": "0:0:1b:1c::1/64",
+              "type": "bgp"
+            },
+            {
+              "number": 2,
+              "domain": "net14net27bgp",
+              "subnet": "14.27.0.0/30",
+              "ip": "14.27.0.2/30",
+              "v6subnet": "0:0:e:1b::/64",
+              "v6ip": "0:0:e:1b::2/64",
+              "type": "bgp"
+            },
+            {
+              "number": 3,
+              "domain": "net22net27bgp",
+              "subnet": "22.27.0.0/30",
+              "ip": "22.27.0.2/30",
+              "v6subnet": "0:0:16:1b::/64",
+              "v6ip": "0:0:16:1b::2/64",
+              "type": "bgp"
+            }
+          ],
+          "loopback": "27.0.255.255",
+          "v6loopback": "0:27:ffff:ffff::1",
+          "nsap": "49.0001.0270.0025.5255.00",
+          "neighbors": [
+            {
+              "remote-id": 28,
+              "remote-name": "carnet_hr",
+              "remote-asn": 2108,
+              "remote-ip": "27.28.0.2/30",
+              "remote-v6-ip": "0:0:1b:1c::2/64",
+              "remote-prefix": "28.0.0.0/16",
+              "remote-v6-prefix": "0:28::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            },
+            {
+              "remote-id": 14,
+              "remote-name": "unicom_bg",
+              "remote-asn": 6802,
+              "remote-ip": "14.27.0.1/30",
+              "remote-v6-ip": "0:0:e:1b::1/64",
+              "remote-prefix": "14.0.0.0/16",
+              "remote-v6-prefix": "0:14::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            },
+            {
+              "remote-id": 22,
+              "remote-name": "mren_me",
+              "remote-asn": 40981,
+              "remote-ip": "22.27.0.1/30",
+              "remote-v6-ip": "0:0:16:1b::1/64",
+              "remote-prefix": "22.0.0.0/16",
+              "remote-v6-prefix": "0:22::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            }
+          ]
+        },
+        {
+          "name": "amres_rsr2",
+          "type": "router",
+          "interfaces": [
+            {
+              "number": 0,
+              "domain": "amres_rsdom1",
+              "subnet": "27.0.0.0/30",
+              "ip": "27.0.0.2/30",
+              "v6ip": "0:27::2/64",
+              "v6subnet": "0:27::/64",
+              "type": "internal"
+            }
+          ],
+          "loopback": "27.0.255.254",
+          "v6loopback": "0:27:ffff:ffff::2",
+          "nsap": "49.0001.0270.0025.5254.00"
+        }
+      ],
+      "pullData": true,
+      "ixpConnections": {
+        "ixpPeers": [],
+        "ixpCustomers": [],
+        "ixpProviders": [],
+        "ixpNoRelationship": []
+      },
+      "routingSuite": "kathara/frr",
+      "extASes": [
+        "2108",
+        "6802",
+        "40981"
+      ],
+      "wazuhServerIP": "",
+      "ci_metric": 536
+    },
+    {
+      "id": 28,
+      "name": "carnet_hr",
+      "asn": 2108,
+      "prefix": "28.0.0.0/16",
+      "v6prefix": "0:28::/64",
+      "hostMask": "0.0.255.255",
+      "subnets": [
+        "28.0.0.0/30"
+      ],
+      "v6subnets": [
+        "0:28::/64"
+      ],
+      "igp": "isis",
+      "bgp": true,
+      "extProp": "ibgp",
+      "edgeDevicesList": [
+        "carnet_hrr1"
+      ],
+      "devices": [
+        {
+          "name": "carnet_hrr1",
+          "type": "router",
+          "interfaces": [
+            {
+              "number": 0,
+              "domain": "carnet_hrdom1",
+              "subnet": "28.0.0.0/30",
+              "ip": "28.0.0.1/30",
+              "v6ip": "0:28::1/64",
+              "v6subnet": "0:28::/64",
+              "type": "internal"
+            },
+            {
+              "number": 1,
+              "domain": "net28net29bgp",
+              "subnet": "28.29.0.0/30",
+              "ip": "28.29.0.1/30",
+              "v6subnet": "0:0:1c:1d::/64",
+              "v6ip": "0:0:1c:1d::1/64",
+              "type": "bgp"
+            },
+            {
+              "number": 2,
+              "domain": "net23net28bgp",
+              "subnet": "23.28.0.0/30",
+              "ip": "23.28.0.2/30",
+              "v6subnet": "0:0:17:1c::/64",
+              "v6ip": "0:0:17:1c::2/64",
+              "type": "bgp"
+            },
+            {
+              "number": 3,
+              "domain": "net27net28bgp",
+              "subnet": "27.28.0.0/30",
+              "ip": "27.28.0.2/30",
+              "v6subnet": "0:0:1b:1c::/64",
+              "v6ip": "0:0:1b:1c::2/64",
+              "type": "bgp"
+            }
+          ],
+          "loopback": "28.0.255.255",
+          "v6loopback": "0:28:ffff:ffff::1",
+          "nsap": "49.0001.0280.0025.5255.00",
+          "neighbors": [
+            {
+              "remote-id": 29,
+              "remote-name": "arnes_si",
+              "remote-asn": 2107,
+              "remote-ip": "28.29.0.2/30",
+              "remote-v6-ip": "0:0:1c:1d::2/64",
+              "remote-prefix": "29.0.0.0/16",
+              "remote-v6-prefix": "0:29::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            },
+            {
+              "remote-id": 23,
+              "remote-name": "kifu_hu",
+              "remote-asn": 1955,
+              "remote-ip": "23.28.0.1/30",
+              "remote-v6-ip": "0:0:17:1c::1/64",
+              "remote-prefix": "23.0.0.0/16",
+              "remote-v6-prefix": "0:23::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            },
+            {
+              "remote-id": 27,
+              "remote-name": "amres_rs",
+              "remote-asn": 13092,
+              "remote-ip": "27.28.0.1/30",
+              "remote-v6-ip": "0:0:1b:1c::1/64",
+              "remote-prefix": "27.0.0.0/16",
+              "remote-v6-prefix": "0:27::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            }
+          ]
+        },
+        {
+          "name": "carnet_hrr2",
+          "type": "router",
+          "interfaces": [
+            {
+              "number": 0,
+              "domain": "carnet_hrdom1",
+              "subnet": "28.0.0.0/30",
+              "ip": "28.0.0.2/30",
+              "v6ip": "0:28::2/64",
+              "v6subnet": "0:28::/64",
+              "type": "internal"
+            }
+          ],
+          "loopback": "28.0.255.254",
+          "v6loopback": "0:28:ffff:ffff::2",
+          "nsap": "49.0001.0280.0025.5254.00"
+        }
+      ],
+      "pullData": true,
+      "ixpConnections": {
+        "ixpPeers": [],
+        "ixpCustomers": [],
+        "ixpProviders": [],
+        "ixpNoRelationship": []
+      },
+      "routingSuite": "kathara/frr",
+      "extASes": [
+        "2107",
+        "1955",
+        "13092"
+      ],
+      "wazuhServerIP": "",
+      "ci_metric": 244
+    },
+    {
+      "id": 29,
+      "name": "arnes_si",
+      "asn": 2107,
+      "prefix": "29.0.0.0/16",
+      "v6prefix": "0:29::/64",
+      "hostMask": "0.0.255.255",
+      "subnets": [
+        "29.0.0.0/30"
+      ],
+      "v6subnets": [
+        "0:29::/64"
+      ],
+      "igp": "isis",
+      "bgp": true,
+      "extProp": "ibgp",
+      "edgeDevicesList": [
+        "arnes_sir1"
+      ],
+      "devices": [
+        {
+          "name": "arnes_sir1",
+          "type": "router",
+          "interfaces": [
+            {
+              "number": 0,
+              "domain": "arnes_sidom1",
+              "subnet": "29.0.0.0/30",
+              "ip": "29.0.0.1/30",
+              "v6ip": "0:29::1/64",
+              "v6subnet": "0:29::/64",
+              "type": "internal"
+            },
+            {
+              "number": 1,
+              "domain": "net11net29bgp",
+              "subnet": "11.29.0.0/30",
+              "ip": "11.29.0.2/30",
+              "v6subnet": "0:0:b:1d::/64",
+              "v6ip": "0:0:b:1d::2/64",
+              "type": "bgp"
+            },
+            {
+              "number": 2,
+              "domain": "net28net29bgp",
+              "subnet": "28.29.0.0/30",
+              "ip": "28.29.0.2/30",
+              "v6subnet": "0:0:1c:1d::/64",
+              "v6ip": "0:0:1c:1d::2/64",
+              "type": "bgp"
+            }
+          ],
+          "loopback": "29.0.255.255",
+          "v6loopback": "0:29:ffff:ffff::1",
+          "nsap": "49.0001.0290.0025.5255.00",
+          "neighbors": [
+            {
+              "remote-id": 11,
+              "remote-name": "garr_it",
+              "remote-asn": 137,
+              "remote-ip": "11.29.0.1/30",
+              "remote-v6-ip": "0:0:b:1d::1/64",
+              "remote-prefix": "11.0.0.0/16",
+              "remote-v6-prefix": "0:11::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            },
+            {
+              "remote-id": 28,
+              "remote-name": "carnet_hr",
+              "remote-asn": 2108,
+              "remote-ip": "28.29.0.1/30",
+              "remote-v6-ip": "0:0:1c:1d::1/64",
+              "remote-prefix": "28.0.0.0/16",
+              "remote-v6-prefix": "0:28::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            }
+          ]
+        },
+        {
+          "name": "arnes_sir2",
+          "type": "router",
+          "interfaces": [
+            {
+              "number": 0,
+              "domain": "arnes_sidom1",
+              "subnet": "29.0.0.0/30",
+              "ip": "29.0.0.2/30",
+              "v6ip": "0:29::2/64",
+              "v6subnet": "0:29::/64",
+              "type": "internal"
+            }
+          ],
+          "loopback": "29.0.255.254",
+          "v6loopback": "0:29:ffff:ffff::2",
+          "nsap": "49.0001.0290.0025.5254.00"
+        }
+      ],
+      "pullData": true,
+      "ixpConnections": {
+        "ixpPeers": [],
+        "ixpCustomers": [],
+        "ixpProviders": [],
+        "ixpNoRelationship": []
+      },
+      "routingSuite": "kathara/frr",
+      "extASes": [
+        "137",
+        "2108"
+      ],
+      "wazuhServerIP": "",
+      "ci_metric": 206
+    },
+    {
+      "id": 30,
+      "name": "aconet_at",
+      "asn": 1853,
+      "prefix": "30.0.0.0/16",
+      "v6prefix": "0:30::/64",
+      "hostMask": "0.0.255.255",
+      "subnets": [
+        "30.0.0.0/30"
+      ],
+      "v6subnets": [
+        "0:30::/64"
+      ],
+      "igp": "isis",
+      "bgp": true,
+      "extProp": "ibgp",
+      "edgeDevicesList": [
+        "aconet_atr1"
+      ],
+      "devices": [
+        {
+          "name": "aconet_atr1",
+          "type": "router",
+          "interfaces": [
+            {
+              "number": 0,
+              "domain": "aconet_atdom1",
+              "subnet": "30.0.0.0/30",
+              "ip": "30.0.0.1/30",
+              "v6ip": "0:30::1/64",
+              "v6subnet": "0:30::/64",
+              "type": "internal"
+            },
+            {
+              "number": 1,
+              "domain": "net11net30bgp",
+              "subnet": "11.30.0.0/30",
+              "ip": "11.30.0.2/30",
+              "v6subnet": "0:0:b:1e::/64",
+              "v6ip": "0:0:b:1e::2/64",
+              "type": "bgp"
+            },
+            {
+              "number": 2,
+              "domain": "net24net30bgp",
+              "subnet": "24.30.0.0/30",
+              "ip": "24.30.0.2/30",
+              "v6subnet": "0:0:18:1e::/64",
+              "v6ip": "0:0:18:1e::2/64",
+              "type": "bgp"
+            }
+          ],
+          "loopback": "30.0.255.255",
+          "v6loopback": "0:30:ffff:ffff::1",
+          "nsap": "49.0001.0300.0025.5255.00",
+          "neighbors": [
+            {
+              "remote-id": 11,
+              "remote-name": "garr_it",
+              "remote-asn": 137,
+              "remote-ip": "11.30.0.1/30",
+              "remote-v6-ip": "0:0:b:1e::1/64",
+              "remote-prefix": "11.0.0.0/16",
+              "remote-v6-prefix": "0:11::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            },
+            {
+              "remote-id": 24,
+              "remote-name": "sanet_sk",
+              "remote-asn": 2607,
+              "remote-ip": "24.30.0.1/30",
+              "remote-v6-ip": "0:0:18:1e::1/64",
+              "remote-prefix": "24.0.0.0/16",
+              "remote-v6-prefix": "0:24::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            }
+          ]
+        },
+        {
+          "name": "aconet_atr2",
+          "type": "router",
+          "interfaces": [
+            {
+              "number": 0,
+              "domain": "aconet_atdom1",
+              "subnet": "30.0.0.0/30",
+              "ip": "30.0.0.2/30",
+              "v6ip": "0:30::2/64",
+              "v6subnet": "0:30::/64",
+              "type": "internal"
+            }
+          ],
+          "loopback": "30.0.255.254",
+          "v6loopback": "0:30:ffff:ffff::2",
+          "nsap": "49.0001.0300.0025.5254.00"
+        }
+      ],
+      "pullData": true,
+      "ixpConnections": {
+        "ixpPeers": [],
+        "ixpCustomers": [],
+        "ixpProviders": [],
+        "ixpNoRelationship": []
+      },
+      "routingSuite": "kathara/frr",
+      "extASes": [
+        "137",
+        "2607"
+      ],
+      "wazuhServerIP": "",
+      "ci_metric": 89
+    },
+    {
+      "id": 31,
+      "name": "litnet_lt",
+      "asn": 2847,
+      "prefix": "31.0.0.0/16",
+      "v6prefix": "0:31::/64",
+      "hostMask": "0.0.255.255",
+      "subnets": [
+        "31.0.0.0/30"
+      ],
+      "v6subnets": [
+        "0:31::/64"
+      ],
+      "igp": "isis",
+      "bgp": true,
+      "extProp": "ibgp",
+      "edgeDevicesList": [
+        "litnet_ltr1"
+      ],
+      "devices": [
+        {
+          "name": "litnet_ltr1",
+          "type": "router",
+          "interfaces": [
+            {
+              "number": 0,
+              "domain": "litnet_ltdom1",
+              "subnet": "31.0.0.0/30",
+              "ip": "31.0.0.1/30",
+              "v6ip": "0:31::1/64",
+              "v6subnet": "0:31::/64",
+              "type": "internal"
+            },
+            {
+              "number": 1,
+              "domain": "net31net39bgp",
+              "subnet": "31.39.0.0/30",
+              "ip": "31.39.0.1/30",
+              "v6subnet": "0:0:1f:27::/64",
+              "v6ip": "0:0:1f:27::1/64",
+              "type": "bgp"
+            },
+            {
+              "number": 2,
+              "domain": "net5net31bgp",
+              "subnet": "5.31.0.0/30",
+              "ip": "5.31.0.2/30",
+              "v6subnet": "0:0:5:1f::/64",
+              "v6ip": "0:0:5:1f::2/64",
+              "type": "bgp"
+            }
+          ],
+          "loopback": "31.0.255.255",
+          "v6loopback": "0:31:ffff:ffff::1",
+          "nsap": "49.0001.0310.0025.5255.00",
+          "neighbors": [
+            {
+              "remote-id": 39,
+              "remote-name": "sigmanet_lv",
+              "remote-asn": 5538,
+              "remote-ip": "31.39.0.2/30",
+              "remote-v6-ip": "0:0:1f:27::2/64",
+              "remote-prefix": "39.0.0.0/16",
+              "remote-v6-prefix": "0:39::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            },
+            {
+              "remote-id": 5,
+              "remote-name": "pozman_pl",
+              "remote-asn": 9112,
+              "remote-ip": "5.31.0.1/30",
+              "remote-v6-ip": "0:0:5:1f::1/64",
+              "remote-prefix": "5.0.0.0/16",
+              "remote-v6-prefix": "0:5::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            }
+          ]
+        },
+        {
+          "name": "litnet_ltr2",
+          "type": "router",
+          "interfaces": [
+            {
+              "number": 0,
+              "domain": "litnet_ltdom1",
+              "subnet": "31.0.0.0/30",
+              "ip": "31.0.0.2/30",
+              "v6ip": "0:31::2/64",
+              "v6subnet": "0:31::/64",
+              "type": "internal"
+            }
+          ],
+          "loopback": "31.0.255.254",
+          "v6loopback": "0:31:ffff:ffff::2",
+          "nsap": "49.0001.0310.0025.5254.00"
+        }
+      ],
+      "pullData": true,
+      "ixpConnections": {
+        "ixpPeers": [],
+        "ixpCustomers": [],
+        "ixpProviders": [],
+        "ixpNoRelationship": []
+      },
+      "routingSuite": "kathara/frr",
+      "extASes": [
+        "5538",
+        "9112"
+      ],
+      "wazuhServerIP": "",
+      "ci_metric": 115
+    },
+    {
+      "id": 32,
+      "name": "rhnet_is",
+      "asn": 15474,
+      "prefix": "32.0.0.0/16",
+      "v6prefix": "0:32::/64",
+      "hostMask": "0.0.255.255",
+      "subnets": [
+        "32.0.0.0/30"
+      ],
+      "v6subnets": [
+        "0:32::/64"
+      ],
+      "igp": "isis",
+      "bgp": true,
+      "extProp": "ibgp",
+      "edgeDevicesList": [
+        "rhnet_isr1"
+      ],
+      "devices": [
+        {
+          "name": "rhnet_isr1",
+          "type": "router",
+          "interfaces": [
+            {
+              "number": 0,
+              "domain": "rhnet_isdom1",
+              "subnet": "32.0.0.0/30",
+              "ip": "32.0.0.1/30",
+              "v6ip": "0:32::1/64",
+              "v6subnet": "0:32::/64",
+              "type": "internal"
+            },
+            {
+              "number": 1,
+              "domain": "net4net32bgp",
+              "subnet": "4.32.0.0/30",
+              "ip": "4.32.0.2/30",
+              "v6subnet": "0:0:4:20::/64",
+              "v6ip": "0:0:4:20::2/64",
+              "type": "bgp"
+            }
+          ],
+          "loopback": "32.0.255.255",
+          "v6loopback": "0:32:ffff:ffff::1",
+          "nsap": "49.0001.0320.0025.5255.00",
+          "neighbors": [
+            {
+              "remote-id": 4,
+              "remote-name": "fsknet_dk",
+              "remote-asn": 1835,
+              "remote-ip": "4.32.0.1/30",
+              "remote-v6-ip": "0:0:4:20::1/64",
+              "remote-prefix": "4.0.0.0/16",
+              "remote-v6-prefix": "0:4::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            }
+          ]
+        },
+        {
+          "name": "rhnet_isr2",
+          "type": "router",
+          "interfaces": [
+            {
+              "number": 0,
+              "domain": "rhnet_isdom1",
+              "subnet": "32.0.0.0/30",
+              "ip": "32.0.0.2/30",
+              "v6ip": "0:32::2/64",
+              "v6subnet": "0:32::/64",
+              "type": "internal"
+            }
+          ],
+          "loopback": "32.0.255.254",
+          "v6loopback": "0:32:ffff:ffff::2",
+          "nsap": "49.0001.0320.0025.5254.00"
+        }
+      ],
+      "pullData": true,
+      "ixpConnections": {
+        "ixpPeers": [],
+        "ixpCustomers": [],
+        "ixpProviders": [],
+        "ixpNoRelationship": []
+      },
+      "routingSuite": "kathara/frr",
+      "extASes": [
+        "1835"
+      ],
+      "wazuhServerIP": "",
+      "ci_metric": 28
+    },
+    {
+      "id": 33,
+      "name": "heanet_ie",
+      "asn": 1213,
+      "prefix": "33.0.0.0/16",
+      "v6prefix": "0:33::/64",
+      "hostMask": "0.0.255.255",
+      "subnets": [
+        "33.0.0.0/30"
+      ],
+      "v6subnets": [
+        "0:33::/64"
+      ],
+      "igp": "isis",
+      "bgp": true,
+      "extProp": "ibgp",
+      "edgeDevicesList": [
+        "heanet_ier1"
+      ],
+      "devices": [
+        {
+          "name": "heanet_ier1",
+          "type": "router",
+          "interfaces": [
+            {
+              "number": 0,
+              "domain": "heanet_iedom1",
+              "subnet": "33.0.0.0/30",
+              "ip": "33.0.0.1/30",
+              "v6ip": "0:33::1/64",
+              "v6subnet": "0:33::/64",
+              "type": "internal"
+            },
+            {
+              "number": 1,
+              "domain": "net33net34bgp",
+              "subnet": "33.34.0.0/30",
+              "ip": "33.34.0.1/30",
+              "v6subnet": "0:0:21:22::/64",
+              "v6ip": "0:0:21:22::1/64",
+              "type": "bgp"
+            },
+            {
+              "number": 2,
+              "domain": "net9net33bgp",
+              "subnet": "9.33.0.0/30",
+              "ip": "9.33.0.2/30",
+              "v6subnet": "0:0:9:21::/64",
+              "v6ip": "0:0:9:21::2/64",
+              "type": "bgp"
+            }
+          ],
+          "loopback": "33.0.255.255",
+          "v6loopback": "0:33:ffff:ffff::1",
+          "nsap": "49.0001.0330.0025.5255.00",
+          "neighbors": [
+            {
+              "remote-id": 34,
+              "remote-name": "janet_gb",
+              "remote-asn": 786,
+              "remote-ip": "33.34.0.2/30",
+              "remote-v6-ip": "0:0:21:22::2/64",
+              "remote-prefix": "34.0.0.0/16",
+              "remote-v6-prefix": "0:34::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            },
+            {
+              "remote-id": 9,
+              "remote-name": "renater_fr",
+              "remote-asn": 2200,
+              "remote-ip": "9.33.0.1/30",
+              "remote-v6-ip": "0:0:9:21::1/64",
+              "remote-prefix": "9.0.0.0/16",
+              "remote-v6-prefix": "0:9::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            }
+          ]
+        },
+        {
+          "name": "heanet_ier2",
+          "type": "router",
+          "interfaces": [
+            {
+              "number": 0,
+              "domain": "heanet_iedom1",
+              "subnet": "33.0.0.0/30",
+              "ip": "33.0.0.2/30",
+              "v6ip": "0:33::2/64",
+              "v6subnet": "0:33::/64",
+              "type": "internal"
+            }
+          ],
+          "loopback": "33.0.255.254",
+          "v6loopback": "0:33:ffff:ffff::2",
+          "nsap": "49.0001.0330.0025.5254.00"
+        }
+      ],
+      "pullData": true,
+      "ixpConnections": {
+        "ixpPeers": [],
+        "ixpCustomers": [],
+        "ixpProviders": [],
+        "ixpNoRelationship": []
+      },
+      "routingSuite": "kathara/frr",
+      "extASes": [
+        "786",
+        "2200"
+      ],
+      "wazuhServerIP": "",
+      "ci_metric": 362
+    },
+    {
+      "id": 34,
+      "name": "janet_gb",
+      "asn": 786,
+      "prefix": "34.0.0.0/16",
+      "v6prefix": "0:34::/64",
+      "hostMask": "0.0.255.255",
+      "subnets": [
+        "34.0.0.0/30"
+      ],
+      "v6subnets": [
+        "0:34::/64"
+      ],
+      "igp": "isis",
+      "bgp": true,
+      "extProp": "ibgp",
+      "edgeDevicesList": [
+        "janet_gbr1"
+      ],
+      "devices": [
+        {
+          "name": "janet_gbr1",
+          "type": "router",
+          "interfaces": [
+            {
+              "number": 0,
+              "domain": "janet_gbdom1",
+              "subnet": "34.0.0.0/30",
+              "ip": "34.0.0.1/30",
+              "v6ip": "0:34::1/64",
+              "v6subnet": "0:34::/64",
+              "type": "internal"
+            },
+            {
+              "number": 1,
+              "domain": "net1net34bgp",
+              "subnet": "1.34.0.0/30",
+              "ip": "1.34.0.2/30",
+              "v6subnet": "0:0:1:22::/64",
+              "v6ip": "0:0:1:22::2/64",
+              "type": "bgp"
+            },
+            {
+              "number": 2,
+              "domain": "net9net34bgp",
+              "subnet": "9.34.0.0/30",
+              "ip": "9.34.0.2/30",
+              "v6subnet": "0:0:9:22::/64",
+              "v6ip": "0:0:9:22::2/64",
+              "type": "bgp"
+            },
+            {
+              "number": 3,
+              "domain": "net33net34bgp",
+              "subnet": "33.34.0.0/30",
+              "ip": "33.34.0.2/30",
+              "v6subnet": "0:0:21:22::/64",
+              "v6ip": "0:0:21:22::2/64",
+              "type": "bgp"
+            }
+          ],
+          "loopback": "34.0.255.255",
+          "v6loopback": "0:34:ffff:ffff::1",
+          "nsap": "49.0001.0340.0025.5255.00",
+          "neighbors": [
+            {
+              "remote-id": 1,
+              "remote-name": "surfnet_nl",
+              "remote-asn": 1103,
+              "remote-ip": "1.34.0.1/30",
+              "remote-v6-ip": "0:0:1:22::1/64",
+              "remote-prefix": "1.0.0.0/16",
+              "remote-v6-prefix": "0:1::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            },
+            {
+              "remote-id": 9,
+              "remote-name": "renater_fr",
+              "remote-asn": 2200,
+              "remote-ip": "9.34.0.1/30",
+              "remote-v6-ip": "0:0:9:22::1/64",
+              "remote-prefix": "9.0.0.0/16",
+              "remote-v6-prefix": "0:9::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            },
+            {
+              "remote-id": 33,
+              "remote-name": "heanet_ie",
+              "remote-asn": 1213,
+              "remote-ip": "33.34.0.1/30",
+              "remote-v6-ip": "0:0:21:22::1/64",
+              "remote-prefix": "33.0.0.0/16",
+              "remote-v6-prefix": "0:33::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            }
+          ]
+        },
+        {
+          "name": "janet_gbr2",
+          "type": "router",
+          "interfaces": [
+            {
+              "number": 0,
+              "domain": "janet_gbdom1",
+              "subnet": "34.0.0.0/30",
+              "ip": "34.0.0.2/30",
+              "v6ip": "0:34::2/64",
+              "v6subnet": "0:34::/64",
+              "type": "internal"
+            }
+          ],
+          "loopback": "34.0.255.254",
+          "v6loopback": "0:34:ffff:ffff::2",
+          "nsap": "49.0001.0340.0025.5254.00"
+        }
+      ],
+      "pullData": true,
+      "ixpConnections": {
+        "ixpPeers": [],
+        "ixpCustomers": [],
+        "ixpProviders": [],
+        "ixpNoRelationship": []
+      },
+      "routingSuite": "kathara/frr",
+      "extASes": [
+        "1103",
+        "2200",
+        "1213"
+      ],
+      "wazuhServerIP": "",
+      "ci_metric": 88
+    },
+    {
+      "id": 35,
+      "name": "uninett_no",
+      "asn": 224,
+      "prefix": "35.0.0.0/16",
+      "v6prefix": "0:35::/64",
+      "hostMask": "0.0.255.255",
+      "subnets": [
+        "35.0.0.0/30"
+      ],
+      "v6subnets": [
+        "0:35::/64"
+      ],
+      "igp": "isis",
+      "bgp": true,
+      "extProp": "ibgp",
+      "edgeDevicesList": [
+        "uninett_nor1"
+      ],
+      "devices": [
+        {
+          "name": "uninett_nor1",
+          "type": "router",
+          "interfaces": [
+            {
+              "number": 0,
+              "domain": "uninett_nodom1",
+              "subnet": "35.0.0.0/30",
+              "ip": "35.0.0.1/30",
+              "v6ip": "0:35::1/64",
+              "v6subnet": "0:35::/64",
+              "type": "internal"
+            },
+            {
+              "number": 1,
+              "domain": "net35net36bgp",
+              "subnet": "35.36.0.0/30",
+              "ip": "35.36.0.1/30",
+              "v6subnet": "0:0:23:24::/64",
+              "v6ip": "0:0:23:24::1/64",
+              "type": "bgp"
+            },
+            {
+              "number": 2,
+              "domain": "net4net35bgp",
+              "subnet": "4.35.0.0/30",
+              "ip": "4.35.0.2/30",
+              "v6subnet": "0:0:4:23::/64",
+              "v6ip": "0:0:4:23::2/64",
+              "type": "bgp"
+            }
+          ],
+          "loopback": "35.0.255.255",
+          "v6loopback": "0:35:ffff:ffff::1",
+          "nsap": "49.0001.0350.0025.5255.00",
+          "neighbors": [
+            {
+              "remote-id": 36,
+              "remote-name": "nordunet_se",
+              "remote-asn": 2603,
+              "remote-ip": "35.36.0.2/30",
+              "remote-v6-ip": "0:0:23:24::2/64",
+              "remote-prefix": "36.0.0.0/16",
+              "remote-v6-prefix": "0:36::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            },
+            {
+              "remote-id": 4,
+              "remote-name": "fsknet_dk",
+              "remote-asn": 1835,
+              "remote-ip": "4.35.0.1/30",
+              "remote-v6-ip": "0:0:4:23::1/64",
+              "remote-prefix": "4.0.0.0/16",
+              "remote-v6-prefix": "0:4::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            }
+          ]
+        },
+        {
+          "name": "uninett_nor2",
+          "type": "router",
+          "interfaces": [
+            {
+              "number": 0,
+              "domain": "uninett_nodom1",
+              "subnet": "35.0.0.0/30",
+              "ip": "35.0.0.2/30",
+              "v6ip": "0:35::2/64",
+              "v6subnet": "0:35::/64",
+              "type": "internal"
+            }
+          ],
+          "loopback": "35.0.255.254",
+          "v6loopback": "0:35:ffff:ffff::2",
+          "nsap": "49.0001.0350.0025.5254.00"
+        }
+      ],
+      "pullData": true,
+      "ixpConnections": {
+        "ixpPeers": [],
+        "ixpCustomers": [],
+        "ixpProviders": [],
+        "ixpNoRelationship": []
+      },
+      "routingSuite": "kathara/frr",
+      "extASes": [
+        "2603",
+        "1835"
+      ],
+      "wazuhServerIP": "",
+      "ci_metric": 37
+    },
+    {
+      "id": 36,
+      "name": "nordunet_se",
+      "asn": 2603,
+      "prefix": "36.0.0.0/16",
+      "v6prefix": "0:36::/64",
+      "hostMask": "0.0.255.255",
+      "subnets": [
+        "36.0.0.0/30"
+      ],
+      "v6subnets": [
+        "0:36::/64"
+      ],
+      "igp": "isis",
+      "bgp": true,
+      "extProp": "ibgp",
+      "edgeDevicesList": [
+        "nordunet_ser1"
+      ],
+      "devices": [
+        {
+          "name": "nordunet_ser1",
+          "type": "router",
+          "interfaces": [
+            {
+              "number": 0,
+              "domain": "nordunet_sedom1",
+              "subnet": "36.0.0.0/30",
+              "ip": "36.0.0.1/30",
+              "v6ip": "0:36::1/64",
+              "v6subnet": "0:36::/64",
+              "type": "internal"
+            },
+            {
+              "number": 1,
+              "domain": "net36net37bgp",
+              "subnet": "36.37.0.0/30",
+              "ip": "36.37.0.1/30",
+              "v6subnet": "0:0:24:25::/64",
+              "v6ip": "0:0:24:25::1/64",
+              "type": "bgp"
+            },
+            {
+              "number": 2,
+              "domain": "net35net36bgp",
+              "subnet": "35.36.0.0/30",
+              "ip": "35.36.0.2/30",
+              "v6subnet": "0:0:23:24::/64",
+              "v6ip": "0:0:23:24::2/64",
+              "type": "bgp"
+            }
+          ],
+          "loopback": "36.0.255.255",
+          "v6loopback": "0:36:ffff:ffff::1",
+          "nsap": "49.0001.0360.0025.5255.00",
+          "neighbors": [
+            {
+              "remote-id": 37,
+              "remote-name": "funet_fi",
+              "remote-asn": 1741,
+              "remote-ip": "36.37.0.2/30",
+              "remote-v6-ip": "0:0:24:25::2/64",
+              "remote-prefix": "37.0.0.0/16",
+              "remote-v6-prefix": "0:37::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            },
+            {
+              "remote-id": 35,
+              "remote-name": "uninett_no",
+              "remote-asn": 224,
+              "remote-ip": "35.36.0.1/30",
+              "remote-v6-ip": "0:0:23:24::1/64",
+              "remote-prefix": "35.0.0.0/16",
+              "remote-v6-prefix": "0:35::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            }
+          ]
+        },
+        {
+          "name": "nordunet_ser2",
+          "type": "router",
+          "interfaces": [
+            {
+              "number": 0,
+              "domain": "nordunet_sedom1",
+              "subnet": "36.0.0.0/30",
+              "ip": "36.0.0.2/30",
+              "v6ip": "0:36::2/64",
+              "v6subnet": "0:36::/64",
+              "type": "internal"
+            }
+          ],
+          "loopback": "36.0.255.254",
+          "v6loopback": "0:36:ffff:ffff::2",
+          "nsap": "49.0001.0360.0025.5254.00"
+        }
+      ],
+      "pullData": true,
+      "ixpConnections": {
+        "ixpPeers": [],
+        "ixpCustomers": [],
+        "ixpProviders": [],
+        "ixpNoRelationship": []
+      },
+      "routingSuite": "kathara/frr",
+      "extASes": [
+        "1741",
+        "224"
+      ],
+      "wazuhServerIP": "",
+      "ci_metric": 17
+    },
+    {
+      "id": 37,
+      "name": "funet_fi",
+      "asn": 1741,
+      "prefix": "37.0.0.0/16",
+      "v6prefix": "0:37::/64",
+      "hostMask": "0.0.255.255",
+      "subnets": [
+        "37.0.0.0/30"
+      ],
+      "v6subnets": [
+        "0:37::/64"
+      ],
+      "igp": "isis",
+      "bgp": true,
+      "extProp": "ibgp",
+      "edgeDevicesList": [
+        "funet_fir1"
+      ],
+      "devices": [
+        {
+          "name": "funet_fir1",
+          "type": "router",
+          "interfaces": [
+            {
+              "number": 0,
+              "domain": "funet_fidom1",
+              "subnet": "37.0.0.0/30",
+              "ip": "37.0.0.1/30",
+              "v6ip": "0:37::1/64",
+              "v6subnet": "0:37::/64",
+              "type": "internal"
+            },
+            {
+              "number": 1,
+              "domain": "net37net38bgp",
+              "subnet": "37.38.0.0/30",
+              "ip": "37.38.0.1/30",
+              "v6subnet": "0:0:25:26::/64",
+              "v6ip": "0:0:25:26::1/64",
+              "type": "bgp"
+            },
+            {
+              "number": 2,
+              "domain": "net4net37bgp",
+              "subnet": "4.37.0.0/30",
+              "ip": "4.37.0.2/30",
+              "v6subnet": "0:0:4:25::/64",
+              "v6ip": "0:0:4:25::2/64",
+              "type": "bgp"
+            },
+            {
+              "number": 3,
+              "domain": "net36net37bgp",
+              "subnet": "36.37.0.0/30",
+              "ip": "36.37.0.2/30",
+              "v6subnet": "0:0:24:25::/64",
+              "v6ip": "0:0:24:25::2/64",
+              "type": "bgp"
+            }
+          ],
+          "loopback": "37.0.255.255",
+          "v6loopback": "0:37:ffff:ffff::1",
+          "nsap": "49.0001.0370.0025.5255.00",
+          "neighbors": [
+            {
+              "remote-id": 38,
+              "remote-name": "eenet_ee",
+              "remote-asn": 3221,
+              "remote-ip": "37.38.0.2/30",
+              "remote-v6-ip": "0:0:25:26::2/64",
+              "remote-prefix": "38.0.0.0/16",
+              "remote-v6-prefix": "0:38::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            },
+            {
+              "remote-id": 4,
+              "remote-name": "fsknet_dk",
+              "remote-asn": 1835,
+              "remote-ip": "4.37.0.1/30",
+              "remote-v6-ip": "0:0:4:25::1/64",
+              "remote-prefix": "4.0.0.0/16",
+              "remote-v6-prefix": "0:4::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            },
+            {
+              "remote-id": 36,
+              "remote-name": "nordunet_se",
+              "remote-asn": 2603,
+              "remote-ip": "36.37.0.1/30",
+              "remote-v6-ip": "0:0:24:25::1/64",
+              "remote-prefix": "36.0.0.0/16",
+              "remote-v6-prefix": "0:36::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            }
+          ]
+        },
+        {
+          "name": "funet_fir2",
+          "type": "router",
+          "interfaces": [
+            {
+              "number": 0,
+              "domain": "funet_fidom1",
+              "subnet": "37.0.0.0/30",
+              "ip": "37.0.0.2/30",
+              "v6ip": "0:37::2/64",
+              "v6subnet": "0:37::/64",
+              "type": "internal"
+            }
+          ],
+          "loopback": "37.0.255.254",
+          "v6loopback": "0:37:ffff:ffff::2",
+          "nsap": "49.0001.0370.0025.5254.00"
+        }
+      ],
+      "pullData": true,
+      "ixpConnections": {
+        "ixpPeers": [],
+        "ixpCustomers": [],
+        "ixpProviders": [],
+        "ixpNoRelationship": []
+      },
+      "routingSuite": "kathara/frr",
+      "extASes": [
+        "3221",
+        "1835",
+        "2603"
+      ],
+      "wazuhServerIP": "",
+      "ci_metric": 38
+    },
+    {
+      "id": 38,
+      "name": "eenet_ee",
+      "asn": 3221,
+      "prefix": "38.0.0.0/16",
+      "v6prefix": "0:38::/64",
+      "hostMask": "0.0.255.255",
+      "subnets": [
+        "38.0.0.0/30"
+      ],
+      "v6subnets": [
+        "0:38::/64"
+      ],
+      "igp": "isis",
+      "bgp": true,
+      "extProp": "ibgp",
+      "edgeDevicesList": [
+        "eenet_eer1"
+      ],
+      "devices": [
+        {
+          "name": "eenet_eer1",
+          "type": "router",
+          "interfaces": [
+            {
+              "number": 0,
+              "domain": "eenet_eedom1",
+              "subnet": "38.0.0.0/30",
+              "ip": "38.0.0.1/30",
+              "v6ip": "0:38::1/64",
+              "v6subnet": "0:38::/64",
+              "type": "internal"
+            },
+            {
+              "number": 1,
+              "domain": "net38net39bgp",
+              "subnet": "38.39.0.0/30",
+              "ip": "38.39.0.1/30",
+              "v6subnet": "0:0:26:27::/64",
+              "v6ip": "0:0:26:27::1/64",
+              "type": "bgp"
+            },
+            {
+              "number": 2,
+              "domain": "net37net38bgp",
+              "subnet": "37.38.0.0/30",
+              "ip": "37.38.0.2/30",
+              "v6subnet": "0:0:25:26::/64",
+              "v6ip": "0:0:25:26::2/64",
+              "type": "bgp"
+            }
+          ],
+          "loopback": "38.0.255.255",
+          "v6loopback": "0:38:ffff:ffff::1",
+          "nsap": "49.0001.0380.0025.5255.00",
+          "neighbors": [
+            {
+              "remote-id": 39,
+              "remote-name": "sigmanet_lv",
+              "remote-asn": 5538,
+              "remote-ip": "38.39.0.2/30",
+              "remote-v6-ip": "0:0:26:27::2/64",
+              "remote-prefix": "39.0.0.0/16",
+              "remote-v6-prefix": "0:39::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            },
+            {
+              "remote-id": 37,
+              "remote-name": "funet_fi",
+              "remote-asn": 1741,
+              "remote-ip": "37.38.0.1/30",
+              "remote-v6-ip": "0:0:25:26::1/64",
+              "remote-prefix": "37.0.0.0/16",
+              "remote-v6-prefix": "0:37::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            }
+          ]
+        },
+        {
+          "name": "eenet_eer2",
+          "type": "router",
+          "interfaces": [
+            {
+              "number": 0,
+              "domain": "eenet_eedom1",
+              "subnet": "38.0.0.0/30",
+              "ip": "38.0.0.2/30",
+              "v6ip": "0:38::2/64",
+              "v6subnet": "0:38::/64",
+              "type": "internal"
+            }
+          ],
+          "loopback": "38.0.255.254",
+          "v6loopback": "0:38:ffff:ffff::2",
+          "nsap": "49.0001.0380.0025.5254.00"
+        }
+      ],
+      "pullData": true,
+      "ixpConnections": {
+        "ixpPeers": [],
+        "ixpCustomers": [],
+        "ixpProviders": [],
+        "ixpNoRelationship": []
+      },
+      "routingSuite": "kathara/frr",
+      "extASes": [
+        "5538",
+        "1741"
+      ],
+      "wazuhServerIP": "",
+      "ci_metric": 76
+    },
+    {
+      "id": 39,
+      "name": "sigmanet_lv",
+      "asn": 5538,
+      "prefix": "39.0.0.0/16",
+      "v6prefix": "0:39::/64",
+      "hostMask": "0.0.255.255",
+      "subnets": [
+        "39.0.0.0/30"
+      ],
+      "v6subnets": [
+        "0:39::/64"
+      ],
+      "igp": "isis",
+      "bgp": true,
+      "extProp": "ibgp",
+      "edgeDevicesList": [
+        "sigmanet_lvr1"
+      ],
+      "devices": [
+        {
+          "name": "sigmanet_lvr1",
+          "type": "router",
+          "interfaces": [
+            {
+              "number": 0,
+              "domain": "sigmanet_lvdom1",
+              "subnet": "39.0.0.0/30",
+              "ip": "39.0.0.1/30",
+              "v6ip": "0:39::1/64",
+              "v6subnet": "0:39::/64",
+              "type": "internal"
+            },
+            {
+              "number": 1,
+              "domain": "net31net39bgp",
+              "subnet": "31.39.0.0/30",
+              "ip": "31.39.0.2/30",
+              "v6subnet": "0:0:1f:27::/64",
+              "v6ip": "0:0:1f:27::2/64",
+              "type": "bgp"
+            },
+            {
+              "number": 2,
+              "domain": "net38net39bgp",
+              "subnet": "38.39.0.0/30",
+              "ip": "38.39.0.2/30",
+              "v6subnet": "0:0:26:27::/64",
+              "v6ip": "0:0:26:27::2/64",
+              "type": "bgp"
+            }
+          ],
+          "loopback": "39.0.255.255",
+          "v6loopback": "0:39:ffff:ffff::1",
+          "nsap": "49.0001.0390.0025.5255.00",
+          "neighbors": [
+            {
+              "remote-id": 31,
+              "remote-name": "litnet_lt",
+              "remote-asn": 2847,
+              "remote-ip": "31.39.0.1/30",
+              "remote-v6-ip": "0:0:1f:27::1/64",
+              "remote-prefix": "31.0.0.0/16",
+              "remote-v6-prefix": "0:31::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            },
+            {
+              "remote-id": 38,
+              "remote-name": "eenet_ee",
+              "remote-asn": 3221,
+              "remote-ip": "38.39.0.1/30",
+              "remote-v6-ip": "0:0:26:27::1/64",
+              "remote-prefix": "38.0.0.0/16",
+              "remote-v6-prefix": "0:38::/64",
+              "relationship": "",
+              "isBackup": false,
+              "isIXP": false
+            }
+          ]
+        },
+        {
+          "name": "sigmanet_lvr2",
+          "type": "router",
+          "interfaces": [
+            {
+              "number": 0,
+              "domain": "sigmanet_lvdom1",
+              "subnet": "39.0.0.0/30",
+              "ip": "39.0.0.2/30",
+              "v6ip": "0:39::2/64",
+              "v6subnet": "0:39::/64",
+              "type": "internal"
+            }
+          ],
+          "loopback": "39.0.255.254",
+          "v6loopback": "0:39:ffff:ffff::2",
+          "nsap": "49.0001.0390.0025.5254.00"
+        }
+      ],
+      "pullData": true,
+      "ixpConnections": {
+        "ixpPeers": [],
+        "ixpCustomers": [],
+        "ixpProviders": [],
+        "ixpNoRelationship": []
+      },
+      "routingSuite": "kathara/frr",
+      "extASes": [
+        "2847",
+        "3221"
+      ],
+      "wazuhServerIP": "",
+      "ci_metric": 139
+    }
+  ]
+}
